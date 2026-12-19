@@ -1,0 +1,12 @@
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+node_modules/
+candidate*.json
+library.tmp
+Crosswise.zip
+drafts/*
+!drafts/.gitkeep

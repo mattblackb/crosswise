@@ -1,0 +1,543 @@
+[
+  {
+    "grid": [
+      ".....#...",
+      ".#.#.#.#.",
+      ".........",
+      "##.#.###.",
+      ".........",
+      ".###.#.##",
+      ".........",
+      ".#.#.#.#.",
+      "...#....."
+    ],
+    "words": [
+      [
+        "CREAM",
+        "Dairy product concealed in screamed order",
+        "Hidden word",
+        "Find a dairy product inside screamed.",
+        "sCREAMed contains CREAM."
+      ],
+      [
+        "ZOO",
+        "Animal park from zebra\u2019s head and two rings",
+        "Charade",
+        "Take the first letter of zebra and two round letters.",
+        "Z + O + O gives ZOO."
+      ],
+      [
+        "PRINCIPLE",
+        "Rule for a school head, we hear",
+        "Homophone",
+        "Say another word for the head of a school aloud.",
+        "PRINCIPAL sounds like PRINCIPLE, a rule."
+      ],
+      [
+        "PHENOMENA",
+        "Remarkable events in phone, name scrambled",
+        "Anagram",
+        "Scrambled applies to PHONE NAME.",
+        "PHONE NAME becomes PHENOMENA."
+      ],
+      [
+        "EXTRACTED",
+        "Pulled out as former partner took rum initially, then performed",
+        "Charade",
+        "Use a former partner, the initials of took rum and a verb meaning performed.",
+        "EX + TR + ACTED gives EXTRACTED."
+      ],
+      [
+        "SIN",
+        "Wrong in missing funds",
+        "Hidden word",
+        "Look inside missing for a wrong.",
+        "misSINg contains SIN."
+      ],
+      [
+        "ERASE",
+        "Rub out part of what the camera sees",
+        "Hidden word",
+        "Look across the space in camera sees.",
+        "camERA SEes hides ERASE."
+      ],
+      [
+        "CUP",
+        "Trophy seen in Arctic uplands",
+        "Hidden word",
+        "Read across the last two words.",
+        "ArctiC UPlands contains CUP."
+      ],
+      [
+        "EXILE",
+        "Banish former partner with a scrambled lie",
+        "Charade and anagram",
+        "Follow a short word for former partner with a mix of LIE.",
+        "EX + ILE gives EXILE."
+      ],
+      [
+        "MICROWAVE",
+        "Cook quickly with tiny gesture of greeting",
+        "Charade",
+        "Join a prefix meaning very small to a hand greeting.",
+        "MICRO + WAVE gives MICROWAVE."
+      ],
+      [
+        "ZIP",
+        "Fastener from zebra in pyjamas, initially",
+        "Initials",
+        "Use the first letters of the three words before initially.",
+        "Zebra In Pyjamas gives ZIP."
+      ],
+      [
+        "OPERA",
+        "Musical drama from a rope tangled",
+        "Anagram",
+        "Tangled signals a mix of A ROPE.",
+        "A ROPE becomes OPERA."
+      ],
+      [
+        "PRESS",
+        "Push the newspapers",
+        "Double definition",
+        "One meaning is a verb. The other refers to journalists and newspapers.",
+        "To PRESS is to push. The PRESS covers the news."
+      ],
+      [
+        "EXTRA",
+        "Additional actor in the background",
+        "Double definition",
+        "Think of a word for additional and a person on a film set.",
+        "EXTRA means additional or a background performer."
+      ],
+      [
+        "TEN",
+        "Number caught in a net going backwards",
+        "Reversal",
+        "Read NET backwards.",
+        "NET reversed gives TEN."
+      ],
+      [
+        "DIE",
+        "Perish in audience, in part",
+        "Hidden word",
+        "Find three consecutive letters inside audience.",
+        "auDIEnce hides DIE."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".......#...",
+      ".#.#.#.#.#.",
+      "...#.......",
+      ".#.###.###.",
+      ".......#...",
+      "##.#.#.#.##",
+      "...#.......",
+      ".###.###.#.",
+      ".......#...",
+      ".#.#.#.#.#.",
+      "...#......."
+    ],
+    "words": [
+      [
+        "DEFICIT",
+        "Shortfall as fit dice tumble",
+        "Anagram",
+        "Tumble suggests rearranging FIT DICE.",
+        "FIT DICE becomes DEFICIT."
+      ],
+      [
+        "JAM",
+        "Preserve a traffic hold-up",
+        "Double definition",
+        "Think of something spread on toast and a queue of cars.",
+        "JAM is a fruit preserve or a traffic blockage."
+      ],
+      [
+        "EAT",
+        "Consume tea brewed",
+        "Anagram",
+        "Brewed indicates a new order for TEA.",
+        "TEA becomes EAT."
+      ],
+      [
+        "PATHWAY",
+        "Route in a footpath waymarked yesterday",
+        "Hidden word",
+        "Look across the join between footpath and waymarked.",
+        "footPATH WAYmarked hides PATHWAY."
+      ],
+      [
+        "SPECIAL",
+        "Unusual blend of spice with a little lemon",
+        "Anagram",
+        "Mix SPICE, A and the first letter of lemon.",
+        "SPICE + A + L becomes SPECIAL."
+      ],
+      [
+        "LIE",
+        "Untruth buried in a belief",
+        "Hidden word",
+        "Look inside belief for something false.",
+        "beLIEf hides LIE."
+      ],
+      [
+        "BUS",
+        "Coach found in club usually",
+        "Hidden word",
+        "Read through the space between club and usually.",
+        "cluB USually hides BUS."
+      ],
+      [
+        "STYLISH",
+        "Fashionable as sly hits circulate",
+        "Anagram",
+        "Circulate tells you to reorder SLY HITS.",
+        "SLY HITS becomes STYLISH."
+      ],
+      [
+        "CONNECT",
+        "Link prisoner with cent in circulation",
+        "Charade and anagram",
+        "A slang term for prisoner comes before a mix of CENT.",
+        "CON + NECT gives CONNECT."
+      ],
+      [
+        "URN",
+        "Vessel from which a turn has lost its head",
+        "Deletion",
+        "Remove the initial letter of TURN.",
+        "TURN without T gives URN."
+      ],
+      [
+        "NUT",
+        "Enthusiast turning barrel around",
+        "Reversal",
+        "Reverse an old three-letter word for a large barrel.",
+        "TUN reversed gives NUT, an enthusiast."
+      ],
+      [
+        "DIOCESE",
+        "Bishop\u2019s territory where I see cod swimming",
+        "Anagram",
+        "Swimming applies to I SEE COD.",
+        "I SEE COD becomes DIOCESE."
+      ],
+      [
+        "DRESS",
+        "Put on clothes for a frock",
+        "Double definition",
+        "Think of the act of clothing yourself and a garment.",
+        "To DRESS is to put on clothes. A DRESS is a frock."
+      ],
+      [
+        "FITNESS",
+        "Suitability of fine sites under reconstruction with new start",
+        "Anagram",
+        "Combine F for fine, SITES and the first letter of new.",
+        "F + SITES + N rearranges to FITNESS."
+      ],
+      [
+        "CAP",
+        "Limit placed on a bottle",
+        "Double definition",
+        "One meaning is a maximum. The other is a closure.",
+        "A CAP limits an amount or closes a bottle."
+      ],
+      [
+        "TOTALLY",
+        "Completely in order to count",
+        "Charade",
+        "Keep TO and add a verb meaning count.",
+        "TO + TALLY gives TOTALLY."
+      ],
+      [
+        "JAW",
+        "Chat about a part of the face",
+        "Double definition",
+        "Think of a chatty verb and the part that moves when you talk.",
+        "To JAW is to chatter. A JAW is part of the face."
+      ],
+      [
+        "MAYBE",
+        "Perhaps the fifth month will exist",
+        "Charade",
+        "Join a spring month and a verb meaning exist.",
+        "MAY + BE gives MAYBE."
+      ],
+      [
+        "INSTEAD",
+        "Alternatively, sainted in disguise",
+        "Anagram",
+        "Reform the letters of SAINTED.",
+        "SAINTED becomes INSTEAD."
+      ],
+      [
+        "LEISURE",
+        "Free time as I lure English sailors, initially, off course",
+        "Anagram",
+        "Mix I LURE with the initials of English sailors.",
+        "I LURE + E + S becomes LEISURE."
+      ],
+      [
+        "BACON",
+        "Breakfast meat from graduate and convict",
+        "Charade",
+        "Use a two-letter arts degree and a slang word for convict.",
+        "BA + CON gives BACON."
+      ],
+      [
+        "HENCE",
+        "Therefore chicken starts cooking eggs",
+        "Charade",
+        "Follow a female chicken with the first letters of cooking eggs.",
+        "HEN + C + E gives HENCE."
+      ],
+      [
+        "NET",
+        "Clear profit from ten in reverse",
+        "Reversal",
+        "Read TEN backwards. Clear means after deductions.",
+        "TEN reversed gives NET."
+      ],
+      [
+        "TWO",
+        "Pair heard as well",
+        "Homophone",
+        "Say a short word meaning as well.",
+        "TOO sounds like TWO."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".......#.....",
+      ".#.#.#.#.#.#.",
+      ".....#.......",
+      ".#.#.###.#.#.",
+      ".....#.......",
+      "######.#.#.#.",
+      "...#.....#...",
+      ".#.#.#.######",
+      ".......#.....",
+      ".#.#.###.#.#.",
+      ".......#.....",
+      ".#.#.#.#.#.#.",
+      ".....#......."
+    ],
+    "words": [
+      [
+        "VANILLA",
+        "Plain vehicle carrying sick American leader alongside",
+        "Charade",
+        "A delivery vehicle precedes a word for sick and the first of American.",
+        "VAN + ILL + A gives VANILLA, plain."
+      ],
+      [
+        "SPECS",
+        "Glasses for short, or detailed requirements for short",
+        "Double definition",
+        "Both senses abbreviate longer words, one optical and one technical.",
+        "SPECS is short for spectacles or specifications."
+      ],
+      [
+        "SIGMA",
+        "Letter from students initially getting marks abroad, primarily",
+        "Initials",
+        "Take the first letters of the five words after from.",
+        "Students Initially Getting Marks Abroad gives SIGMA."
+      ],
+      [
+        "COMPETE",
+        "Vie with company politician, European team entering initially",
+        "Charade",
+        "Join the abbreviations for company and member of parliament to the initials of three words.",
+        "CO + MP + ETE gives COMPETE."
+      ],
+      [
+        "TITLE",
+        "Crown for little, losing one pound in exchange",
+        "Deletion and anagram",
+        "Remove one L for pound from LITTLE and mix.",
+        "LITTLE without one L rearranges to TITLE."
+      ],
+      [
+        "LEOPARD",
+        "Spotted hunter in a red plot losing time, troubled",
+        "Deletion and anagram",
+        "Take T out of A RED PLOT and rearrange.",
+        "A RED PLOT minus T gives LEOPARD."
+      ],
+      [
+        "DIM",
+        "Slow going back in midwinter, partly",
+        "Reversal",
+        "Reverse the first three letters of midwinter.",
+        "MID reversed gives DIM, slow to understand."
+      ],
+      [
+        "SPITE",
+        "Malice shown by pit within limits of stance",
+        "Container",
+        "Put PIT between the outside letters of stance.",
+        "S + PIT + E gives SPITE."
+      ],
+      [
+        "TAR",
+        "Rating rodent on the return journey",
+        "Reversal",
+        "Rating here is a sailor. Reverse a rodent.",
+        "RAT reversed gives TAR, a sailor."
+      ],
+      [
+        "SINKING",
+        "Going under with wrongdoing by monarch",
+        "Charade",
+        "A moral offence precedes a male sovereign.",
+        "SIN + KING gives SINKING."
+      ],
+      [
+        "SAVED",
+        "Kept safe as Dave\u2019s upset",
+        "Anagram",
+        "Ignore the apostrophe and rearrange DAVE\u2019S.",
+        "DAVES becomes SAVED."
+      ],
+      [
+        "UNHAPPY",
+        "Blue as pun, hay and opening of pantomime go awry",
+        "Anagram",
+        "Mix PUN and HAY with the first letter of pantomime.",
+        "PUN + HAY + P becomes UNHAPPY."
+      ],
+      [
+        "ENDED",
+        "Finished as weekend editor takes over in part",
+        "Hidden word",
+        "Look across the join between weekend and editor.",
+        "weekEND EDitor hides ENDED."
+      ],
+      [
+        "BUYER",
+        "Customer bringing unusually young explorers round, initially",
+        "Initials",
+        "Take the first letters from five consecutive words.",
+        "Bringing Unusually Young Explorers Round gives BUYER."
+      ],
+      [
+        "SUPPOSE",
+        "Assume drink before striking a position",
+        "Charade",
+        "A verb for taking a drink precedes a position held for an artist.",
+        "SUP + POSE gives SUPPOSE."
+      ],
+      [
+        "VISIT",
+        "Call on six to take a seat",
+        "Charade",
+        "Write six in Roman numerals before a command to a dog.",
+        "VI + SIT gives VISIT."
+      ],
+      [
+        "NIGHT",
+        "Dark period for a mounted man losing his head",
+        "Deletion",
+        "Remove the first letter of an armoured rider.",
+        "KNIGHT without K gives NIGHT."
+      ],
+      [
+        "LEAVE",
+        "Permission to go",
+        "Double definition",
+        "One sense is a noun for permission. The other is a verb of departure.",
+        "LEAVE means permission or to depart."
+      ],
+      [
+        "ARC",
+        "Curve described by polar circles in part",
+        "Hidden word",
+        "Trace a short curve through the space between two words.",
+        "polAR Circles contains ARC."
+      ],
+      [
+        "SOMEONE",
+        "Person of importance, a few followed by a single individual",
+        "Charade",
+        "A word for an unspecified number precedes a single unit.",
+        "SOME + ONE gives SOMEONE, a person of consequence."
+      ],
+      [
+        "ELEGANT",
+        "Refined English member with a worker",
+        "Charade",
+        "Use E, a bodily member and a worker insect.",
+        "E + LEG + ANT gives ELEGANT."
+      ],
+      [
+        "SLENDER",
+        "Slight son of a banker perhaps",
+        "Charade",
+        "Abbreviate son, then consider what a bank does with money.",
+        "S + LENDER gives SLENDER."
+      ],
+      [
+        "LYING",
+        "In bed telling stories",
+        "Double definition",
+        "One meaning describes posture. The other concerns truthfulness.",
+        "LYING can mean reclining or telling untruths."
+      ],
+      [
+        "DISTURB",
+        "Upset birds flying about university and start of term",
+        "Anagram",
+        "Mix BIRDS with U for university and T for term\u2019s start.",
+        "BIRDS + U + T becomes DISTURB."
+      ],
+      [
+        "MONTHLY",
+        "Regular publication from holy man losing a, with time, in confusion",
+        "Anagram",
+        "Drop A from HOLY MAN, add T and mix.",
+        "HOLY MAN minus A plus T becomes MONTHLY."
+      ],
+      [
+        "SKIPPER",
+        "Captain to pass over for each",
+        "Charade",
+        "Put a verb meaning miss before a preposition meaning for each.",
+        "SKIP + PER gives SKIPPER."
+      ],
+      [
+        "SWEEP",
+        "Brush and cry after son",
+        "Charade",
+        "An abbreviation for son goes before a verb meaning cry.",
+        "S + WEEP gives SWEEP."
+      ],
+      [
+        "VIDEO",
+        "Recording of six with ode arranged",
+        "Charade and anagram",
+        "Roman six precedes a rearrangement of ODE.",
+        "VI + DEO gives VIDEO."
+      ],
+      [
+        "DODGE",
+        "Evade party with empty dog going east",
+        "Charade",
+        "Use a two-letter party and the first and last of dog, then east.",
+        "DO + DG + E gives DODGE."
+      ],
+      [
+        "YES",
+        "Agreement from first three of yesterday",
+        "Deletion",
+        "Retain the first three letters of yesterday.",
+        "YESterday begins with YES."
+      ]
+    ]
+  }
+]

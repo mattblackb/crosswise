@@ -1,0 +1,41 @@
+BEST|Finest bets rearranged|Anagram|Rearrange BETS to mean finest.|BETS becomes BEST.
+GOAL|Target hidden in Chicago alley|Hidden word|Look across the space between the last two words.|ChicaGO ALley conceals GOAL.
+READ|Study a confused dear|Anagram|Confused tells you to mix DEAR.|DEAR becomes READ, to study.
+LEAF|Part of a plant from flea jumping|Anagram|Jumping suggests rearranging FLEA.|FLEA becomes LEAF.
+HEADLIGHT|Car lamp from chief and illumination|Charade|Put a word for chief before a word for illumination.|HEAD + LIGHT gives a car lamp.
+ALES|Beers in a sale sign|Hidden word|Look across the last two words for beers.|sALE Sign hides ALES.
+ROOM|Space on a moor going backwards|Reversal|Read MOOR from right to left.|MOOR reversed gives ROOM.
+EAST|Direction from scattered teas|Anagram|Scattered tells you to mix TEAS.|TEAS becomes EAST.
+ENDS|Finishes inside weekend shifts|Hidden word|Read across the space in weekend shifts.|weekEND Shifts contains ENDS.
+BIRTHRATE|Population statistic from arrival of a baby and speed|Charade|Join a baby's arrival to a word for speed.|BIRTH + RATE measures births relative to population.
+SEAFARERS|Sailors fear seas, wildly embracing river|Anagram and insertion|Mix FEAR SEAS with the abbreviation for river.|FEAR SEAS + R rearranges to SEAFARERS.
+OVERGROWN|Choked with weeds, finished and fully developed|Charade|Join a word for finished to one meaning mature.|OVER + GROWN describes a neglected garden.
+LIFETIMES|Entire spans of existence from biography and newspaper|Charade|Join a word for biography to the name of a British newspaper.|LIFE + TIMES gives LIFETIMES.
+
+BASE|Foundation for a military station|Double definition|Think of a supporting structure and the place troops operate from.|BASE is both a foundation and a military station.
+DRAG|Pull guard away from university, confused|Deletion and anagram|Drop the abbreviation for university from GUARD and mix what remains.|GUARD without U gives GARD, rearranged to DRAG.
+CROP|Harvest a little of the macro picture|Hidden word|A little of points to a run of letters across two words.|maCRO Picture gives CROP.
+FIRE|Dismiss a blaze|Double definition|One sense is a verb an employer might use.|To FIRE is to dismiss. A FIRE is a blaze.
+WASHBASIN|Sink was hard by a hollow|Charade|Keep WAS, abbreviate hard and add a geographical hollow.|WAS + H + BASIN gives a sink.
+TRIO|Three in riot, confused|Anagram|Look for a group of three by rearranging RIOT.|RIOT becomes TRIO.
+ROSE|Flower came up|Double definition|Try a bloom and the past tense of a verb of motion.|A ROSE is a flower. ROSE also means came up.
+REED|Plant animal on the way back|Reversal|Reverse the name of an animal with antlers.|DEER reversed gives REED.
+EMIT|Give off time in retreat|Reversal|Read TIME backwards.|TIME reversed gives EMIT.
+BACKWATER|Quiet spot where one might support a liquid|Charade|Use a verb meaning support followed by a familiar liquid.|BACK + WATER gives a quiet, isolated place.
+SHOESHINE|Polish treatment for Oxford and glow|Charade|An Oxford is a type of footwear. Follow it with a word for glow.|SHOE + SHINE gives a polishing treatment.
+RAINSTORM|Downpour as trains and first three of morning run wild|Anagram and initial|Mix TRAINS with three letters from the start of morning.|TRAINS + MOR rearranges to RAINSTORM.
+GREENBELT|Protected land for inexperienced champion’s trophy|Charade|Follow a word for inexperienced with a boxing prize.|GREEN + BELT gives land kept open around a town.
+
+LOOT|Booty from implement returned|Reversal|Read a general term for an implement backwards.|TOOL reversed gives LOOT.
+ECHO|Repeat European cold call for attention|Charade|Start with abbreviations for European and cold, then an old call for attention.|E + C + HO gives ECHO, to repeat.
+FACE|Confront a court card’s feature|Double definition|One meaning is a verb. Think of the portrait on a playing card.|To FACE is to confront. A court card shows a FACE.
+VOLE|Bank resident in love, unsettled|Anagram|The bank here is beside water. Mix LOVE.|LOVE becomes VOLE, a small mammal.
+GREENHORN|Raw recruit from party with a brass instrument|Charade|Think of an environmental party and a member of the brass section.|GREEN + HORN gives an inexperienced person.
+ACTS|Performs in parts of a play|Double definition|A verb for performs is also a noun for dramatic divisions.|An actor ACTS in the ACTS of a play.
+RING|Call a band|Double definition|Think of a telephone and a finger.|To RING is to call. A RING is a band.
+DEAR|Costly animal by the sound of it|Homophone|The animal might be a stag. Listen to its name.|DEER sounds like DEAR, expensive.
+TENT|Shelter number before time starts|Charade|Use the number after nine and the first letter of time.|TEN + T gives a shelter.
+LIFEGUARD|Rescuer given sentence and watch|Charade|Take a prison sentence and a verb meaning watch over.|LIFE + GUARD gives a poolside rescuer.
+ORCHESTRA|Players reorganising carthorse|Anagram|Reorganise CARTHORSE alone to find a body of players.|CARTHORSE becomes ORCHESTRA.
+CROCODILE|Reptile from cold rice cooked with a dash of oil|Anagram|Cook COLD RICE with the first letter of oil.|COLD RICE + O rearranges to CROCODILE.
+OVERNIGHT|Suddenly finished before darkness|Charade|Put a synonym of finished before a period of darkness.|OVER + NIGHT gives OVERNIGHT, suddenly.
