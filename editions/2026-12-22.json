@@ -1,0 +1,543 @@
+[
+  {
+    "grid": [
+      ".....#...",
+      ".#.#.#.#.",
+      ".....#...",
+      "##.#.#.#.",
+      ".........",
+      ".#.#.#.##",
+      "...#.....",
+      ".#.#.#.#.",
+      "...#....."
+    ],
+    "words": [
+      [
+        "SCRUB",
+        "Clean thoroughly or cancel",
+        "Double definition",
+        "Think of a brush in one sense and a cancelled mission in the other.",
+        "You can SCRUB a floor or SCRUB a planned launch."
+      ],
+      [
+        "BUS",
+        "Coach partly hidden in club usually",
+        "Hidden word",
+        "Read consecutive letters in \u201cclub usually\u201d, ignoring spaces.",
+        "cluB USually conceals BUS. The vehicle crosses the word break."
+      ],
+      [
+        "PUPIL",
+        "Student in the centre of the eye",
+        "Double definition",
+        "Think of a classroom and a part of the eye.",
+        "A PUPIL is a student or the opening in the iris."
+      ],
+      [
+        "TEA",
+        "Drink a serving of white ale",
+        "Hidden word",
+        "Read consecutive letters in \u201cwhite ale\u201d, ignoring spaces.",
+        "whiTE Ale conceals TEA. The drink spans two words."
+      ],
+      [
+        "TREATMENT",
+        "Medical care when ten met rat in confusion",
+        "Anagram",
+        "\u201cin confusion\u201d asks you to rearrange TEN MET RAT.",
+        "TEN MET RAT rearranges to TREATMENT."
+      ],
+      [
+        "ICE",
+        "Frozen water found in a nice drink",
+        "Hidden word",
+        "Read consecutive letters in \u201cnice drink\u201d, ignoring spaces.",
+        "nICE drink conceals ICE. The frozen water is in the first word."
+      ],
+      [
+        "RIFLE",
+        "Gun made from flier in a spin",
+        "Anagram",
+        "\u201cin a spin\u201d asks you to rearrange FLIER.",
+        "FLIER rearranges to RIFLE."
+      ],
+      [
+        "DOT",
+        "Point hidden in red otters",
+        "Hidden word",
+        "Read consecutive letters in \u201cred otters\u201d, ignoring spaces.",
+        "reD OTters conceals DOT. The point crosses a word boundary."
+      ],
+      [
+        "LOYAL",
+        "Faithful, like a king switching right for left",
+        "Deletion and insertion",
+        "Take a word meaning regal and change right to left.",
+        "ROYAL with R replaced by L gives LOYAL."
+      ],
+      [
+        "SAP",
+        "Tree fluid found in this apple",
+        "Hidden word",
+        "Read consecutive letters in \u201cthis apple\u201d, ignoring spaces.",
+        "thiS APple conceals SAP. The fluid runs across the space."
+      ],
+      [
+        "REPRESENT",
+        "Speak for sales agent, then feel bitter about",
+        "Charade",
+        "Join a short form of sales representative to a verb meaning feel bitter about.",
+        "REP + RESENT gives REPRESENT."
+      ],
+      [
+        "BILATERAL",
+        "On both sides as a tall brie crumbles",
+        "Anagram",
+        "\u201ccrumbles\u201d asks you to rearrange A TALL BRIE.",
+        "A TALL BRIE rearranges to BILATERAL."
+      ],
+      [
+        "BUTTERFLY",
+        "Insect made of a spread and a smaller insect",
+        "Charade",
+        "Put a dairy spread before a common winged pest.",
+        "BUTTER + FLY gives BUTTERFLY."
+      ],
+      [
+        "START",
+        "Begin as tarts crumble",
+        "Anagram",
+        "\u201ccrumble\u201d asks you to rearrange TARTS.",
+        "TARTS rearranges to START."
+      ],
+      [
+        "TRIED",
+        "Attempted to get tired out",
+        "Anagram",
+        "\u201cout\u201d asks you to rearrange TIRED.",
+        "TIRED rearranges to TRIED."
+      ],
+      [
+        "EEL",
+        "Fish lurking in the elephant pool",
+        "Hidden word",
+        "Read consecutive letters in \u201cthe elephant\u201d, ignoring spaces.",
+        "thE ELephant conceals EEL. The fish spans two words."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      "...#.......",
+      ".#.#.#.#.#.",
+      ".....#.....",
+      "##.#.#.#.#.",
+      ".....#.....",
+      ".#########.",
+      ".....#.....",
+      ".#.#.#.#.##",
+      ".....#.....",
+      ".#.#.#.#.#.",
+      ".......#..."
+    ],
+    "words": [
+      [
+        "TIP",
+        "Gratuity for a useful suggestion",
+        "Double definition",
+        "Think of a waiter and a helpful piece of advice.",
+        "A TIP is extra money for service or a useful suggestion."
+      ],
+      [
+        "KEEPING",
+        "Retaining stronghold before invasion, no guns initially",
+        "Charade",
+        "Follow a castle\u2019s stronghold with the initials of invasion, no and guns.",
+        "KEEP + I + N + G gives KEEPING."
+      ],
+      [
+        "YEAST",
+        "Raising agent sneaking into grey Easter eggs",
+        "Hidden word",
+        "Read consecutive letters in \u201cgrey easter\u201d, ignoring spaces.",
+        "greY EASTer conceals YEAST. This makes bread rise."
+      ],
+      [
+        "BATON",
+        "Stick with club on",
+        "Charade",
+        "A club used in sport precedes ON.",
+        "BAT + ON gives BATON."
+      ],
+      [
+        "HONEY",
+        "Sweetheart\u2019s sweet stuff",
+        "Double definition",
+        "Look for a term of affection and a product of bees.",
+        "HONEY can be a loved one or a sweet substance made by bees."
+      ],
+      [
+        "WORKS",
+        "Factory functions",
+        "Double definition",
+        "One meaning is an industrial site. The other is a verb.",
+        "A steel WORKS is a factory. A clock that WORKS functions."
+      ],
+      [
+        "ADMIT",
+        "Confess commercial before Massachusetts institute",
+        "Charade",
+        "Take a short commercial and the initials of a famous Massachusetts technology institute.",
+        "AD + MIT gives ADMIT."
+      ],
+      [
+        "GROSS",
+        "Disgusting number of twelve dozen",
+        "Double definition",
+        "Try a word for revolting that can also mean 144.",
+        "A GROSS is twelve dozen. GROSS can also mean disgusting."
+      ],
+      [
+        "INDEX",
+        "Guide to contents from mixed dine and a kiss",
+        "Anagram and charade",
+        "Mix DINE, then put the symbol for a kiss at the end.",
+        "DINE becomes INDE. Add X to get INDEX."
+      ],
+      [
+        "ELDER",
+        "Senior member of the family tree?",
+        "Double definition",
+        "The tree may have dark berries.",
+        "An ELDER is a senior person and a tree with sprays of small flowers."
+      ],
+      [
+        "GUARDED",
+        "Cautious sentry followed by editor",
+        "Charade",
+        "A sentry precedes the short form of editor.",
+        "GUARD + ED gives GUARDED."
+      ],
+      [
+        "RAW",
+        "Uncooked conflict brought back",
+        "Reversal",
+        "Reverse a three-letter word for armed conflict.",
+        "WAR read backwards gives RAW."
+      ],
+      [
+        "TOY",
+        "Plaything in a photo yesterday",
+        "Hidden word",
+        "Read consecutive letters in \u201cphoto yesterday\u201d, ignoring spaces.",
+        "phoTO Yesterday conceals TOY. The plaything spans the space."
+      ],
+      [
+        "PLAIN",
+        "Simple aircraft, by the sound of it",
+        "Homophone",
+        "Say a common word for an aircraft aloud.",
+        "PLANE sounds like PLAIN, meaning simple."
+      ],
+      [
+        "KITTY",
+        "Pool for a young cat",
+        "Double definition",
+        "One sense involves money contributed by a group.",
+        "A KITTY is a shared fund or a little cat."
+      ],
+      [
+        "ELBOW",
+        "Joint seen when below is rewritten",
+        "Anagram",
+        "\u201crewritten\u201d asks you to rearrange BELOW.",
+        "BELOW rearranges to ELBOW."
+      ],
+      [
+        "INTER",
+        "Bury in winter without its opening",
+        "Deletion",
+        "Remove the first letter of the cold season.",
+        "WINTER loses W to give INTER, to bury."
+      ],
+      [
+        "GENESIS",
+        "Beginning as I sense change around good",
+        "Anagram",
+        "Mix I SENSE with G for good.",
+        "I SENSE + G rearranges to GENESIS."
+      ],
+      [
+        "HEALING",
+        "Recovery from hospital followed by London district",
+        "Charade",
+        "Abbreviate hospital on a map and add a district in west London.",
+        "H + EALING gives HEALING."
+      ],
+      [
+        "MEDIA",
+        "Press from a dime circulating",
+        "Anagram",
+        "\u201ccirculating\u201d asks you to rearrange A DIME.",
+        "A DIME rearranges to MEDIA."
+      ],
+      [
+        "TAXED",
+        "Strained as time comes before dismissed",
+        "Charade",
+        "Use T for time followed by a word meaning dismissed from a job.",
+        "T + AXED gives TAXED."
+      ],
+      [
+        "GREED",
+        "Excessive desire when agreed to lose its head",
+        "Deletion",
+        "Remove the opening letter of agreed.",
+        "AGREED without A gives GREED."
+      ],
+      [
+        "ORDER",
+        "Command a sequence",
+        "Double definition",
+        "Try an instruction and the arrangement of items.",
+        "An ORDER is a command or a sequence."
+      ],
+      [
+        "ROW",
+        "Quarrel in a line",
+        "Double definition",
+        "The two senses have different pronunciations.",
+        "A ROW can be an argument or a line of seats."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".......#.....",
+      ".#.#.#.#.#.#.",
+      ".......#.....",
+      ".#.#.###.#.#.",
+      ".....#.......",
+      "####.#.###.#.",
+      "...#.....#...",
+      ".#.###.#.####",
+      ".......#.....",
+      ".#.#.###.#.#.",
+      ".....#.......",
+      ".#.#.#.#.#.#.",
+      ".....#......."
+    ],
+    "words": [
+      [
+        "BRUSHED",
+        "Grazed black, then hurried",
+        "Charade",
+        "Use B for black followed by a verb for hurried.",
+        "B + RUSHED gives BRUSHED."
+      ],
+      [
+        "PEDAL",
+        "Lever from which pale driver initially slipped",
+        "Anagram",
+        "Mix PALE with the first letter of driver.",
+        "PALE + D becomes PEDAL."
+      ],
+      [
+        "INTERIM",
+        "Temporary \u2013 bury, then I\u2019m next",
+        "Charade",
+        "Begin with a verb meaning bury, then add the contracted form of I am without punctuation.",
+        "INTER + IM gives INTERIM."
+      ],
+      [
+        "LEAST",
+        "Smallest slate smashed",
+        "Anagram",
+        "\u201csmashed\u201d asks you to rearrange SLATE.",
+        "SLATE rearranges to LEAST."
+      ],
+      [
+        "SOLVE",
+        "Crack loves in turmoil",
+        "Anagram",
+        "\u201cin turmoil\u201d asks you to rearrange LOVES.",
+        "LOVES rearranges to SOLVE."
+      ],
+      [
+        "STRANGE",
+        "Odd street leading to mountains",
+        "Charade",
+        "Follow a street abbreviation with a chain of mountains.",
+        "ST + RANGE gives STRANGE."
+      ],
+      [
+        "WIT",
+        "Humour found in new item",
+        "Hidden word",
+        "Read consecutive letters in \u201cnew item\u201d, ignoring spaces.",
+        "neW ITem conceals WIT. The joke lies across the word break."
+      ],
+      [
+        "FRUIT",
+        "Result of French university taking it",
+        "Charade",
+        "Use abbreviations for French and university followed by IT.",
+        "FR + U + IT gives FRUIT."
+      ],
+      [
+        "DRY",
+        "Wry doctor\u2019s last bit of irony",
+        "Charade",
+        "Follow a doctor\u2019s title with the final letter of irony.",
+        "DR + Y gives DRY."
+      ],
+      [
+        "TRIUMPH",
+        "Victory as hurt imp reels",
+        "Anagram",
+        "\u201creels\u201d asks you to rearrange HURT IMP.",
+        "HURT IMP rearranges to TRIUMPH."
+      ],
+      [
+        "ETHIC",
+        "Code in the thick of battle",
+        "Hidden word",
+        "Read consecutive letters in \u201cthe thick\u201d, ignoring spaces.",
+        "thE THICk conceals ETHIC. A moral code bridges the words."
+      ],
+      [
+        "OUGHT",
+        "Should nothing lose its head?",
+        "Deletion",
+        "Take the first letter off a word for zero.",
+        "NOUGHT without N gives OUGHT."
+      ],
+      [
+        "ADMIRAL",
+        "Officer from damaged rail following publicity and start of mission",
+        "Charade and anagram",
+        "Follow a short advertisement and M with a rearrangement of RAIL.",
+        "AD + M + IRAL gives ADMIRAL."
+      ],
+      [
+        "TURBO",
+        "Booster from bout with right thrown in",
+        "Anagram",
+        "Mix BOUT with R for right.",
+        "BOUT + R becomes TURBO."
+      ],
+      [
+        "DOLPHIN",
+        "Swimmer from old pin with hard, all at sea",
+        "Anagram",
+        "Mix OLD PIN with the pencil abbreviation for hard.",
+        "OLD PIN + H becomes DOLPHIN."
+      ],
+      [
+        "BLISS",
+        "Joy as British girl exchanges a for one",
+        "Charade",
+        "Follow B with a Scottish girl whose A becomes I.",
+        "B + LASS with I replacing A gives BLISS."
+      ],
+      [
+        "UNTIL",
+        "Up to the time when unit breaks before left",
+        "Anagram and charade",
+        "Mix UNIT, then append the abbreviation for left.",
+        "UNIT becomes UNTI. Add L to give UNTIL."
+      ],
+      [
+        "HERSELF",
+        "That very woman in another self-portrait",
+        "Hidden word",
+        "Read consecutive letters in \u201canother self-portrait\u201d, ignoring spaces.",
+        "anotHER SELF-portrait conceals HERSELF. The pronoun spans two words."
+      ],
+      [
+        "DAM",
+        "Barrier that\u2019s crazy looking back",
+        "Reversal",
+        "Reverse an adjective for crazy.",
+        "MAD read backwards gives DAM."
+      ],
+      [
+        "POLAR",
+        "Of the far north or south, a roll missing one pound, with power, in turmoil",
+        "Deletion and anagram",
+        "Take one L from A ROLL, add P and mix.",
+        "A ROLL minus L plus P becomes POLAR."
+      ],
+      [
+        "DRAINED",
+        "Exhausted as red and I stagger",
+        "Anagram",
+        "\u201cstagger\u201d asks you to rearrange RED AND I.",
+        "RED AND I rearranges to DRAINED."
+      ],
+      [
+        "LOTTERY",
+        "Draw animal into extremes of luxury",
+        "Container",
+        "Put a river mammal between the outside letters of luxury.",
+        "L + OTTER + Y gives LOTTERY."
+      ],
+      [
+        "SOUTH",
+        "Direction hidden in this outhouse",
+        "Hidden word",
+        "Read consecutive letters in \u201cthis outhouse\u201d, ignoring spaces.",
+        "thiS OUTHouse conceals SOUTH. The compass point spans two words."
+      ],
+      [
+        "WITHOUT",
+        "Lacking intelligence, hard and dismissed",
+        "Charade",
+        "Join mental sharpness, H for hard and a cricketing term for dismissed.",
+        "WIT + H + OUT gives WITHOUT."
+      ],
+      [
+        "TRIGGER",
+        "Set off time before sailor fitting ropes",
+        "Charade",
+        "Start with the abbreviation for time and add someone who fits a ship\u2019s ropes.",
+        "T + RIGGER gives TRIGGER."
+      ],
+      [
+        "THERMAL",
+        "Rising current from the arm, left twisting",
+        "Anagram",
+        "Mix THE ARM with L for left.",
+        "THE ARM + L gives THERMAL."
+      ],
+      [
+        "MOTTO",
+        "Maxim from first of March and a German emperor",
+        "Charade",
+        "Follow the first letter of March with the name of a Holy Roman Emperor.",
+        "M + OTTO gives MOTTO."
+      ],
+      [
+        "HARSH",
+        "Severe winter finally caught in hash",
+        "Container",
+        "Place the final letter of winter inside HASH.",
+        "HA + R + SH gives HARSH."
+      ],
+      [
+        "COLON",
+        "Punctuation mark from officer on",
+        "Charade",
+        "A short military rank precedes ON.",
+        "COL + ON gives COLON."
+      ],
+      [
+        "ADD",
+        "Total a pair of diamonds",
+        "Charade",
+        "Take A and two copies of the card abbreviation for diamonds.",
+        "A + D + D gives ADD."
+      ]
+    ]
+  }
+]
