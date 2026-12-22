@@ -1,0 +1,543 @@
+[
+  {
+    "grid": [
+      "...#.....",
+      ".#.#.#.#.",
+      ".........",
+      ".#.#.####",
+      ".........",
+      "####.#.#.",
+      ".........",
+      ".#.#.#.#.",
+      ".....#..."
+    ],
+    "words": [
+      [
+        "VAN",
+        "Delivery vehicle hidden in a caravan",
+        "Hidden word",
+        "Read consecutive letters in \u201ccaravan\u201d, ignoring spaces.",
+        "caraVAN conceals VAN. The vehicle is at the end."
+      ],
+      [
+        "ALPHA",
+        "First Greek letter hidden in local pharmacy",
+        "Hidden word",
+        "Read consecutive letters in \u201clocal pharmacy\u201d, ignoring spaces.",
+        "locAL PHArmacy conceals ALPHA. The letter spans the two words."
+      ],
+      [
+        "CLEARANCE",
+        "Permission for a sale of remaining stock",
+        "Double definition",
+        "Think of official approval and emptying a shop.",
+        "CLEARANCE is authorisation or a sale to clear stock."
+      ],
+      [
+        "LISTENING",
+        "Paying attention to silent gin being mixed",
+        "Anagram",
+        "\u201cbeing mixed\u201d asks you to rearrange SILENT GIN.",
+        "SILENT GIN rearranges to LISTENING."
+      ],
+      [
+        "PRESEASON",
+        "Before the campaign starts, one spares wrongly",
+        "Anagram",
+        "\u201cwrongly\u201d asks you to rearrange ONE SPARES.",
+        "ONE SPARES rearranges to PRESEASON."
+      ],
+      [
+        "WORST",
+        "Most dreadful rows erupting before tea starts",
+        "Charade",
+        "Mix four letters and add the first letter of a drink.",
+        "ROWS rearranged gives WORS, then T from tea makes WORST, most dreadful."
+      ],
+      [
+        "EYE",
+        "I hear \u201cI\u201d is an organ of sight",
+        "Homophone",
+        "Say the first-person subject pronoun aloud.",
+        "I sounds like EYE, the organ of sight."
+      ],
+      [
+        "VOCAL",
+        "Outspoken volume opener followed by coal in disarray",
+        "Charade",
+        "Take the first letter of volume and shuffle the fuel.",
+        "V from volume + OCAL from COAL gives VOCAL, outspoken."
+      ],
+      [
+        "NEEDS",
+        "Requires seed scattered after noon",
+        "Charade",
+        "Start with the abbreviation for noon and mix the next four letters.",
+        "N (noon) + EEDS from SEED gives NEEDS, requires."
+      ],
+      [
+        "AGREEMENT",
+        "Deal made when green team breaks up",
+        "Anagram",
+        "\u201cbreaks up\u201d asks you to rearrange GREEN TEAM.",
+        "GREEN TEAM rearranges to AGREEMENT."
+      ],
+      [
+        "PAN",
+        "Cooking vessel or criticise severely",
+        "Double definition",
+        "Think of a kitchen and a scathing review.",
+        "A PAN is a cooking vessel. To PAN a film is to criticise it harshly."
+      ],
+      [
+        "ACE",
+        "Playing card concealed in a cereal box",
+        "Hidden word",
+        "Read consecutive letters in \u201ca cereal\u201d, ignoring spaces.",
+        "A CEreal conceals ACE. The card spans two words."
+      ],
+      [
+        "ISSUE",
+        "Problem or edition of a magazine",
+        "Double definition",
+        "Look for a difficulty and something published periodically.",
+        "An ISSUE can be a problem or a single edition."
+      ],
+      [
+        "GENRE",
+        "Category of fiction found in oxygen report",
+        "Hidden word",
+        "Read consecutive letters in \u201coxygen report\u201d, ignoring spaces.",
+        "oxyGEN REport conceals GENRE. The category crosses the gap."
+      ],
+      [
+        "PAW",
+        "Animal\u2019s foot found in spa water",
+        "Hidden word",
+        "Read consecutive letters in \u201cspa water\u201d, ignoring spaces.",
+        "sPA Water conceals PAW. The foot spans the two words."
+      ],
+      [
+        "ERR",
+        "Make a mistake in ferry timetable",
+        "Hidden word",
+        "Read consecutive letters in \u201cferry\u201d, ignoring spaces.",
+        "fERRy conceals ERR. The verb is inside the boat."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      "...#.......",
+      ".#.#.#.#.#.",
+      ".......#...",
+      ".#.#.#.###.",
+      ".....#.....",
+      "##.#####.##",
+      ".....#.....",
+      ".###.#.#.#.",
+      "...#.......",
+      ".#.#.#.#.#.",
+      ".......#..."
+    ],
+    "words": [
+      [
+        "SIP",
+        "Take a little drink from this IPA",
+        "Hidden word",
+        "Read consecutive letters in \u201cthis ipa\u201d, ignoring spaces.",
+        "thiS IPA conceals SIP. The verb bridges the words."
+      ],
+      [
+        "HONESTY",
+        "Integrity shown by those NY characters in disarray",
+        "Anagram",
+        "\u201cin disarray\u201d asks you to rearrange THOSE NY.",
+        "THOSE NY rearranges to HONESTY."
+      ],
+      [
+        "ATTEMPT",
+        "Try to lure after a time",
+        "Charade",
+        "Start with the article and the abbreviation for time, then add a verb meaning lure.",
+        "A + T (time) + TEMPT (lure) gives ATTEMPT, try."
+      ],
+      [
+        "GEM",
+        "Jewel in large museum",
+        "Hidden word",
+        "Read consecutive letters in \u201clarge museum\u201d, ignoring spaces.",
+        "larGE Museum conceals GEM. The jewel straddles the gap."
+      ],
+      [
+        "STEER",
+        "Guide a young bullock",
+        "Double definition",
+        "Read the first word as a verb, then think of cattle.",
+        "To STEER is to guide. A STEER is a bullock."
+      ],
+      [
+        "DUSTY",
+        "Covered in powder after study disrupted",
+        "Anagram",
+        "\u201cdisrupted\u201d asks you to rearrange STUDY.",
+        "STUDY rearranges to DUSTY."
+      ],
+      [
+        "MAYOR",
+        "Civic leader might get gold in heraldry",
+        "Charade",
+        "Join a word expressing possibility to the heraldic term for gold.",
+        "MAY (might) + OR (gold) gives MAYOR, a civic leader."
+      ],
+      [
+        "TOPIC",
+        "Subject in photo picked at random",
+        "Hidden word",
+        "Read consecutive letters in \u201cphoto picked\u201d, ignoring spaces.",
+        "phoTO PICked conceals TOPIC. The subject crosses the gap."
+      ],
+      [
+        "NAP",
+        "Short sleep as cooking vessel turns over",
+        "Reversal",
+        "Reverse a three-letter kitchen item.",
+        "PAN read backwards gives NAP."
+      ],
+      [
+        "INSPECT",
+        "Examine insect swallowing last of soup",
+        "Container",
+        "Insert the final letter of soup into a six-letter creature.",
+        "INSECT takes P from soup after INS to give INSPECT, examine."
+      ],
+      [
+        "SENSORY",
+        "Relating to the senses, son\u2019s rye blended",
+        "Anagram",
+        "\u201cblended\u201d asks you to rearrange SON\u2019S RYE.",
+        "SON\u2019S RYE rearranges to SENSORY."
+      ],
+      [
+        "EAR",
+        "Grain head or hearing organ",
+        "Double definition",
+        "Think of wheat and anatomy.",
+        "An EAR is a head of grain or an organ of hearing."
+      ],
+      [
+        "SNAPS",
+        "Photographs of spans collapsing",
+        "Anagram",
+        "\u201ccollapsing\u201d asks you to rearrange SPANS.",
+        "SPANS rearranges to SNAPS."
+      ],
+      [
+        "POTTERY",
+        "Ceramics from penny, aquatic mammal and end of day",
+        "Charade",
+        "Use the symbol for a penny, a river animal and a final letter.",
+        "P (penny) + OTTER + Y (end of day) gives POTTERY, ceramics."
+      ],
+      [
+        "HOMER",
+        "Poet from home with last of liquor",
+        "Charade",
+        "Join a place of residence to a final letter.",
+        "HOME + R from liquor gives HOMER, the Greek poet."
+      ],
+      [
+        "NOTED",
+        "Famous or written down",
+        "Double definition",
+        "Think of reputation and keeping a record.",
+        "NOTED means well known or recorded in writing."
+      ],
+      [
+        "SAG",
+        "Droop as fuel rises",
+        "Reversal",
+        "In this down clue, send a fuel upwards.",
+        "GAS read backwards gives SAG."
+      ],
+      [
+        "YUMMY",
+        "Delicious starter of yoghurt with mother losing her head",
+        "Charade",
+        "Use the first letter of yoghurt and drop the first letter of a familiar term for mother.",
+        "Y + UMMY from MUMMY without M gives YUMMY, delicious."
+      ],
+      [
+        "SUPREME",
+        "Highest sum peer disputed",
+        "Anagram",
+        "\u201cdisputed\u201d asks you to rearrange SUM PEER.",
+        "SUM PEER rearranges to SUPREME."
+      ],
+      [
+        "MINES",
+        "Pits where explosives may be found",
+        "Double definition",
+        "Look for excavations and concealed weapons.",
+        "MINES are excavations or explosive devices."
+      ],
+      [
+        "RHINO",
+        "Animal with horn I fashioned",
+        "Anagram",
+        "\u201cfashioned\u201d asks you to rearrange HORN I.",
+        "HORN I rearranges to RHINO."
+      ],
+      [
+        "TASTY",
+        "Delicious tea at first, then stay for a change",
+        "Charade",
+        "Take the first letter of tea and mix the four letters that follow then.",
+        "T + ASTY from STAY gives TASTY, delicious."
+      ],
+      [
+        "CATER",
+        "Provide food for crate in transit",
+        "Anagram",
+        "\u201cin transit\u201d asks you to rearrange CRATE.",
+        "CRATE rearranges to CATER."
+      ],
+      [
+        "PEN",
+        "Write or enclosure for livestock",
+        "Double definition",
+        "One is a verb, the other a place for livestock.",
+        "To PEN is to write. A PEN is an enclosure."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".......#.....",
+      ".#.#.#.#.#.#.",
+      ".....#.......",
+      ".#.#.###.#.#.",
+      ".....#.......",
+      ".#.###.#.####",
+      "...#.....#...",
+      "####.#.###.#.",
+      ".......#.....",
+      ".#.#.###.#.#.",
+      ".......#.....",
+      ".#.#.#.#.#.#.",
+      ".....#......."
+    ],
+    "words": [
+      [
+        "GRENADE",
+        "Explosive weapon enraged criminal",
+        "Anagram",
+        "\u201ccriminal\u201d asks you to rearrange ENRAGED.",
+        "ENRAGED rearranges to GRENADE."
+      ],
+      [
+        "TALES",
+        "Stories turning stale",
+        "Anagram",
+        "\u201cturning\u201d asks you to rearrange STALE.",
+        "STALE rearranges to TALES."
+      ],
+      [
+        "IDEAL",
+        "Perfect agreement following one",
+        "Charade",
+        "Use a Roman numeral and a bargain.",
+        "I (one) + DEAL (agreement) gives IDEAL, perfect."
+      ],
+      [
+        "GRAMMAR",
+        "Rules of language damage following a measure of weight",
+        "Charade",
+        "Put a verb meaning spoil after a metric unit.",
+        "GRAM (unit of mass) + MAR (damage) gives GRAMMAR, rules of language."
+      ],
+      [
+        "TRAIN",
+        "Coach bringing tea initially, then a shower",
+        "Charade",
+        "Take the opening letter of a drink and add precipitation.",
+        "T from tea + RAIN gives TRAIN, to coach."
+      ],
+      [
+        "CHIMNEY",
+        "Smoke outlet costing energy, millions, a compass bearing and yen",
+        "Charade",
+        "Combine vital energy with abbreviations for millions, north-east and yen.",
+        "CHI (vital energy) + M + NE + Y gives CHIMNEY, a smoke outlet."
+      ],
+      [
+        "RED",
+        "Revolutionary leader of rebels with editor",
+        "Charade",
+        "Use an initial and a newspaper abbreviation.",
+        "R from rebels + ED (editor) gives RED, a revolutionary."
+      ],
+      [
+        "GOING",
+        "Departure or condition of the racecourse",
+        "Double definition",
+        "Think of leaving and the ground under a racehorse.",
+        "GOING is departure or the state of the ground in racing."
+      ],
+      [
+        "BIB",
+        "Baby\u2019s protection provided by British intelligence bureau initially",
+        "Initials",
+        "Take the heads of three consecutive words.",
+        "British Intelligence Bureau gives BIB, worn to protect a baby\u2019s clothes."
+      ],
+      [
+        "OUTLOOK",
+        "Prospect of public appearance",
+        "Charade",
+        "Join a word meaning openly known to a word for appearance.",
+        "OUT (public, as news) + LOOK (appearance) gives OUTLOOK, a prospect."
+      ],
+      [
+        "OFFER",
+        "Proposal from officer dismissing one Conservative",
+        "Deletion",
+        "Remove two consecutive abbreviations from a rank holder.",
+        "OFFICER loses I (one) and C (Conservative) to give OFFER, a proposal."
+      ],
+      [
+        "TRUMPET",
+        "Publicise winning card with alien visitor",
+        "Charade",
+        "Combine a card that outranks others with a film alien.",
+        "TRUMP (winning card) + ET (film alien) gives TRUMPET, to publicise."
+      ],
+      [
+        "DRAKE",
+        "Duck from end of ruined garden tool",
+        "Charade",
+        "Put the final letter of ruined before a garden implement.",
+        "D from ruined + RAKE gives DRAKE, a male duck."
+      ],
+      [
+        "CREED",
+        "Belief held by civic reed cutters",
+        "Hidden word",
+        "Read consecutive letters in \u201ccivic reed\u201d, ignoring spaces.",
+        "civiC REED conceals CREED. The conviction runs across the gap."
+      ],
+      [
+        "NERVOUS",
+        "Anxious as \u201cSun Over\u201d is rewritten",
+        "Anagram",
+        "\u201crewritten\u201d asks you to rearrange SUN OVER.",
+        "SUN OVER rearranges to NERVOUS."
+      ],
+      [
+        "GLITTER",
+        "Sparkle of gold at first on discarded rubbish",
+        "Charade",
+        "Put the first letter of a precious metal above waste.",
+        "G from gold + LITTER (rubbish) gives GLITTER, sparkle."
+      ],
+      [
+        "EMERALD",
+        "Stone dealer shifting millions inside",
+        "Container",
+        "Shuffle the six letters of a trader and insert a financial abbreviation.",
+        "DEALER becomes EERALD. Insert M (millions) after the first E for EMERALD, a stone."
+      ],
+      [
+        "ALLAN",
+        "Boy among football analysts",
+        "Hidden word",
+        "Read consecutive letters in \u201cfootball analysts\u201d, ignoring spaces.",
+        "footbALL ANalysts conceals ALLAN. The boy\u2019s name straddles the words."
+      ],
+      [
+        "EGG",
+        "Encourage (with \u201con\u201d) or breakfast item",
+        "Double definition",
+        "One reading needs the particle on. The other belongs in a shell.",
+        "To EGG on is to encourage. An EGG is a breakfast food."
+      ],
+      [
+        "TRADING",
+        "Dealing with time, artist and the sound of a bell",
+        "Charade",
+        "Use two abbreviations and imitate a bell.",
+        "T (time) + RA (Royal Academician, an artist) + DING gives TRADING, dealing."
+      ],
+      [
+        "LEMON",
+        "Fruit the French put on Monday briefly",
+        "Charade",
+        "Put a French article above the shortened weekday.",
+        "LE (the in French) + MON (Monday) gives LEMON, fruit."
+      ],
+      [
+        "SPRAY",
+        "Mist from start of service, then ask earnestly",
+        "Charade",
+        "Follow an initial with a verb for saying prayers.",
+        "S from service + PRAY (ask earnestly) gives SPRAY, mist."
+      ],
+      [
+        "CLICK",
+        "Get on with Conservative given a taste",
+        "Charade",
+        "Use a political abbreviation followed by a taste of something.",
+        "C (Conservative) + LICK (a taste) gives CLICK, to get on well."
+      ],
+      [
+        "GROUPED",
+        "Sorted into sets, pure dog somehow",
+        "Anagram",
+        "\u201csomehow\u201d asks you to rearrange PURE DOG.",
+        "PURE DOG rearranges to GROUPED."
+      ],
+      [
+        "BUFFALO",
+        "Animal enthusiast with a cry of surprise",
+        "Charade",
+        "Join an enthusiast, an article and an old exclamation.",
+        "BUFF (enthusiast) + A + LO (look!) gives BUFFALO, an animal."
+      ],
+      [
+        "BURGESS",
+        "Freeman of a borough seen in Hamburg essay",
+        "Hidden word",
+        "Read consecutive letters in \u201chamburg essay\u201d, ignoring spaces.",
+        "HamBURG ESSay conceals BURGESS. The municipal freeman spans the two words."
+      ],
+      [
+        "OPTIC",
+        "Relating to sight of work followed by twitch",
+        "Charade",
+        "Combine the musical abbreviation for a work with an involuntary movement.",
+        "OP (opus) + TIC (twitch) gives OPTIC, relating to sight."
+      ],
+      [
+        "TRUCE",
+        "Armistice from end of court, cure revised",
+        "Charade",
+        "Start with the last letter of court, then shuffle four letters.",
+        "T at the end of court + RUCE from CURE gives TRUCE, an armistice."
+      ],
+      [
+        "OLDER",
+        "More senior holder losing head",
+        "Deletion",
+        "Remove the opening letter of a possessor.",
+        "HOLDER without H gives OLDER, more senior."
+      ],
+      [
+        "TIN",
+        "Metal container",
+        "Double definition",
+        "Read each word as a separate noun.",
+        "TIN is a metal and a container for food."
+      ]
+    ]
+  }
+]
