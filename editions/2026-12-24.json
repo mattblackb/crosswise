@@ -1,0 +1,543 @@
+[
+  {
+    "grid": [
+      "...#.....",
+      ".#.#.#.#.",
+      ".....#...",
+      ".###.#.#.",
+      ".........",
+      ".#.#.###.",
+      "...#.....",
+      ".#.#.#.#.",
+      ".....#..."
+    ],
+    "words": [
+      [
+        "FAT",
+        "Cooking ingredient hidden in loaf at lunch",
+        "Hidden word",
+        "Read consecutive letters in \u201cloaf at lunch\u201d, ignoring spaces.",
+        "loaF AT lunch conceals FAT, a cooking ingredient."
+      ],
+      [
+        "TOWER",
+        "Tall building or someone pulling a caravan?",
+        "Double definition",
+        "Think of a landmark and someone using a towbar.",
+        "A TOWER is a tall building. Someone who tows is playfully a TOWER too."
+      ],
+      [
+        "RANGE",
+        "Mountain chain formed by anger erupting",
+        "Anagram",
+        "Rearrange ANGER as signalled by \u201cerupting\u201d.",
+        "ANGER rearranges to RANGE."
+      ],
+      [
+        "GAS",
+        "Fuel from sag turning round",
+        "Reversal",
+        "Read a word for droop backwards.",
+        "SAG reversed gives GAS, a fuel."
+      ],
+      [
+        "OPPRESSED",
+        "Tyrannised by first two in opposition and pushed",
+        "Charade",
+        "Take the first two letters of opposition and add a verb meaning pushed.",
+        "OP from opposition + PRESSED (pushed) gives OPPRESSED, tyrannised."
+      ],
+      [
+        "TOP",
+        "Highest point of pot turned round",
+        "Reversal",
+        "Reverse a cooking vessel.",
+        "POT backwards is TOP, the highest point."
+      ],
+      [
+        "OFTEN",
+        "Frequently found in loft entrances",
+        "Hidden word",
+        "Read consecutive letters in \u201cloft entrances\u201d, ignoring spaces.",
+        "lOFT ENtrances conceals OFTEN, frequently."
+      ],
+      [
+        "NURSE",
+        "Carer seen when runes are scattered",
+        "Anagram",
+        "Rearrange RUNES as signalled by \u201cscattered\u201d.",
+        "RUNES rearranges to NURSE."
+      ],
+      [
+        "BOY",
+        "Lad originally bringing oranges yesterday?",
+        "Initials",
+        "Take the first letters of the three words following originally.",
+        "Bringing Oranges Yesterday gives BOY, a lad."
+      ],
+      [
+        "FORGOTTEN",
+        "No longer remembered four, we hear, received ten",
+        "Charade",
+        "Use a soundalike for a number, then a verb meaning received and another number.",
+        "FOR sounds like four. FOR + GOT (received) + TEN gives FORGOTTEN, no longer remembered."
+      ],
+      [
+        "TAN",
+        "Brown colour in tartan",
+        "Hidden word",
+        "Read consecutive letters in \u201ctartan\u201d, ignoring spaces.",
+        "tarTAN conceals TAN, a brown colour."
+      ],
+      [
+        "THEREFORE",
+        "Consequently in that place before the front",
+        "Charade",
+        "Join a phrase meaning in that place to a word meaning front.",
+        "THERE (in that place) + FORE (front) gives THEREFORE, consequently."
+      ],
+      [
+        "WAGES",
+        "Pay or conducts, as with war",
+        "Double definition",
+        "Think of earnings and a verb used with war.",
+        "WAGES are pay. Someone who WAGES war conducts it."
+      ],
+      [
+        "RESIDENCY",
+        "Period of residence as cider\u2019s yen is mixed",
+        "Anagram",
+        "Rearrange CIDER\u2019S YEN as signalled by \u201cmixed\u201d.",
+        "CIDER\u2019S YEN rearranges to RESIDENCY."
+      ],
+      [
+        "PAPER",
+        "Newspaper made from soft and a mimic",
+        "Charade",
+        "Start with the musical symbol for soft and add a mimic.",
+        "P (soft) + APER (mimic) gives PAPER, a newspaper."
+      ],
+      [
+        "TUB",
+        "Bath revealed when \u201cbut\u201d is overturned",
+        "Reversal",
+        "Read the three letters before overturned backwards.",
+        "BUT backwards gives TUB, a bath."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".....#.....",
+      ".#.#.#.#.#.",
+      "...#.......",
+      "##.#.###.#.",
+      ".....#.....",
+      ".###.#.###.",
+      ".....#.....",
+      ".#.###.#.##",
+      ".......#...",
+      ".#.#.#.#.#.",
+      ".....#....."
+    ],
+    "words": [
+      [
+        "LEASE",
+        "Rent out part of a flea settlement",
+        "Hidden word",
+        "Read consecutive letters in \u201cflea settlement\u201d, ignoring spaces.",
+        "fLEA SEttlement conceals LEASE, rent out."
+      ],
+      [
+        "BASES",
+        "Foundations for military stations",
+        "Double definition",
+        "Think of supports and places that house troops.",
+        "BASES are foundations or military stations."
+      ],
+      [
+        "PIG",
+        "Greedy person putting icing generously at first",
+        "Initials",
+        "Take the heads of the final three words before the indicator.",
+        "Putting Icing Generously gives PIG, a greedy person."
+      ],
+      [
+        "ARRIVAL",
+        "Appearance of a competitor carrying right",
+        "Container",
+        "Insert the abbreviation for right into a phrase for a competitor.",
+        "A RIVAL takes R after its first R to give ARRIVAL, an appearance."
+      ],
+      [
+        "SWEAT",
+        "Perspiration as waste is recycled",
+        "Anagram",
+        "Rearrange WASTE as signalled by \u201crecycled\u201d.",
+        "WASTE rearranges to SWEAT."
+      ],
+      [
+        "PANIC",
+        "Fear in camp initially after cooking vessel",
+        "Charade",
+        "Take the initials of two words after a kitchen utensil.",
+        "PAN (vessel) + I C (in camp initially) gives PANIC, fear."
+      ],
+      [
+        "MARRY",
+        "Wed head of mission with Harry losing his head",
+        "Charade",
+        "Take one initial and remove another from a name.",
+        "M from mission + ARRY from Harry without H gives MARRY, wed."
+      ],
+      [
+        "ADMIN",
+        "Office work in mad confusion",
+        "Anagram",
+        "Rearrange IN MAD as signalled by \u201cconfusion\u201d.",
+        "IN MAD rearranges to ADMIN."
+      ],
+      [
+        "HABITAT",
+        "Natural home of custom followed by at sea without sea",
+        "Charade",
+        "Join a routine and the preposition left when sea is removed from at sea.",
+        "HABIT (custom) + AT gives HABITAT, a natural home."
+      ],
+      [
+        "CUB",
+        "Young bear found in ice cube",
+        "Hidden word",
+        "Read consecutive letters in \u201cice cube\u201d, ignoring spaces.",
+        "ice CUBe conceals CUB, a young bear."
+      ],
+      [
+        "WRITE",
+        "Compose a ceremony for the audience",
+        "Homophone",
+        "Say a word for a formal ceremony aloud.",
+        "RITE sounds like WRITE, to compose."
+      ],
+      [
+        "MOODY",
+        "Temperamental cow\u2019s cry before day\u2019s boundaries",
+        "Charade",
+        "Follow a farmyard noise with the outer letters of day.",
+        "MOO + D and Y from day gives MOODY, temperamental."
+      ],
+      [
+        "LAP",
+        "Circuit on a seated spectator\u2019s knees",
+        "Double definition",
+        "Think of racing and a place to rest a book.",
+        "A LAP is a circuit or the area across a seated person\u2019s thighs."
+      ],
+      [
+        "ANGLE",
+        "Fish for a particular perspective",
+        "Double definition",
+        "One reading involves a rod, the other a point of view.",
+        "To ANGLE is to fish. An ANGLE is a perspective."
+      ],
+      [
+        "EXACTLY",
+        "Precisely former partner to perform with ends of loyalty",
+        "Charade",
+        "Use a former partner, a verb meaning perform and two outside letters.",
+        "EX + ACT + L and Y from loyalty gives EXACTLY, precisely."
+      ],
+      [
+        "BAR",
+        "Prohibit a counter serving drinks",
+        "Double definition",
+        "Think of a ban and a pub fitting.",
+        "To BAR is to prohibit. A BAR is a counter serving drinks."
+      ],
+      [
+        "SEVEN",
+        "Number of days in a week from Sunday\u2019s opening to level",
+        "Charade",
+        "Use the initial of Sunday followed by a word meaning level.",
+        "S + EVEN (level) gives SEVEN, the number of days in a week."
+      ],
+      [
+        "SILICON",
+        "Element in coils in disarray",
+        "Anagram",
+        "Rearrange COILS IN as signalled by \u201cdisarray\u201d.",
+        "COILS IN rearranges to SILICON."
+      ],
+      [
+        "SOMEHOW",
+        "In some way a little method",
+        "Charade",
+        "Join an unspecified quantity to a question about method.",
+        "SOME (a little) + HOW (by what method) gives SOMEHOW, in some way."
+      ],
+      [
+        "PHANTOM",
+        "Ghost of public house, an article and a male cat?",
+        "Charade",
+        "Join a map abbreviation for a pub, an article and a male cat.",
+        "PH (public house) + AN + TOM (male cat) gives PHANTOM, a ghost."
+      ],
+      [
+        "RABBI",
+        "Religious teacher with a small animal losing its tail",
+        "Deletion",
+        "Remove the final letter of a burrowing animal.",
+        "RABBIT without T gives RABBI, a religious teacher."
+      ],
+      [
+        "MICRO",
+        "Very small part of atomic rocket",
+        "Hidden word",
+        "Read consecutive letters in \u201catomic rocket\u201d, ignoring spaces.",
+        "atoMIC ROcket conceals MICRO, very small."
+      ],
+      [
+        "TOE",
+        "Digit in photo enlargement",
+        "Hidden word",
+        "Read consecutive letters in \u201cphoto enlargement\u201d, ignoring spaces.",
+        "phoTO Enlargement conceals TOE, a digit."
+      ],
+      [
+        "BAY",
+        "Inlet or reddish brown",
+        "Double definition",
+        "Think of a coastal feature and a horse\u2019s colour.",
+        "A BAY is an inlet. BAY describes a reddish-brown coat."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".......#.....",
+      ".#.#.#.#.#.#.",
+      ".....#.......",
+      ".#.#.###.#.#.",
+      ".......#.....",
+      ".#####.#.#.##",
+      "...#.....#...",
+      "##.#.#.#####.",
+      ".....#.......",
+      ".#.#.###.#.#.",
+      ".......#.....",
+      ".#.#.#.#.#.#.",
+      ".....#......."
+    ],
+    "words": [
+      [
+        "BROTHER",
+        "Relative of British king, different",
+        "Charade",
+        "Use the abbreviations for British and king before a word for different.",
+        "B (British) + R (king, rex) + OTHER (different) gives BROTHER, a relative."
+      ],
+      [
+        "STRAW",
+        "Drinking tube shows signs of warts returning",
+        "Reversal",
+        "Read a skin complaint backwards.",
+        "WARTS reversed gives STRAW, a drinking tube."
+      ],
+      [
+        "EAGER",
+        "Keen to agree afresh",
+        "Anagram",
+        "Rearrange AGREE as signalled by \u201cafresh\u201d.",
+        "AGREE rearranges to EAGER."
+      ],
+      [
+        "GRAZING",
+        "Feeding on grass, scraping the skin",
+        "Double definition",
+        "Think of sheep in a field and a fall on gravel.",
+        "GRAZING means eating grass or scraping the skin."
+      ],
+      [
+        "KINGDOM",
+        "Realm of monarch with party before midnight initially",
+        "Charade",
+        "Join a monarch, a short word for party and an initial.",
+        "KING + DO (party) + M from midnight gives KINGDOM, a realm."
+      ],
+      [
+        "UNION",
+        "Marriage of United Nations and charged particle",
+        "Charade",
+        "Use the initials of an international organisation followed by a charged atom.",
+        "UN + ION gives UNION, marriage."
+      ],
+      [
+        "PIT",
+        "Mine just a tip turned over",
+        "Reversal",
+        "Reverse a gratuity.",
+        "TIP backwards gives PIT, a mine."
+      ],
+      [
+        "WEDGE",
+        "Club on western boundary",
+        "Charade",
+        "Use a compass abbreviation and a boundary.",
+        "W (western) + EDGE (boundary) gives WEDGE, a golf club."
+      ],
+      [
+        "GOD",
+        "Deity returning pet",
+        "Reversal",
+        "Reverse a common household pet.",
+        "DOG reversed gives GOD, a deity."
+      ],
+      [
+        "OMEGA",
+        "Last Greek letter in some games",
+        "Hidden word",
+        "Read consecutive letters in \u201csome games\u201d, ignoring spaces.",
+        "sOME GAmes conceals OMEGA, the last Greek letter."
+      ],
+      [
+        "TIGHTEN",
+        "Make more secure with drunk bird",
+        "Charade",
+        "Use an informal adjective for drunk followed by a farm bird.",
+        "TIGHT (drunk) + HEN gives TIGHTEN, make more secure."
+      ],
+      [
+        "SNAPPED",
+        "Broke and took photographs",
+        "Double definition",
+        "Think of a twig and a camera.",
+        "SNAPPED means broke suddenly or took photos."
+      ],
+      [
+        "AWARE",
+        "Conscious of a conflict and East",
+        "Charade",
+        "Join an article, a conflict and a compass point.",
+        "A + WAR + E gives AWARE, conscious."
+      ],
+      [
+        "TREAD",
+        "Step on tyre\u2019s patterned surface",
+        "Double definition",
+        "Read the opening as a verb and the rest as a noun.",
+        "To TREAD is to step. TREAD is the patterned surface of a tyre."
+      ],
+      [
+        "WHEREIN",
+        "In which? Therein, with wife replacing time",
+        "Charade",
+        "Replace the first letter of a word for in that with a different abbreviation.",
+        "THEREIN loses T (time) for W (wife), giving WHEREIN, in which."
+      ],
+      [
+        "BREAKUP",
+        "Separation as pause precedes university president\u2019s opening",
+        "Charade",
+        "Follow a pause with an abbreviation and an initial.",
+        "BREAK (pause) + U (university) + P from president gives BREAKUP, separation."
+      ],
+      [
+        "ORGAN",
+        "Instrument of church or part of body",
+        "Double definition",
+        "Think of pipes and a kidney.",
+        "An ORGAN is a musical instrument or a body part with a function."
+      ],
+      [
+        "HIRED",
+        "Employed by head of hospital, angered",
+        "Charade",
+        "Put the first letter of hospital before a word meaning annoyed.",
+        "H + IRED (angered) gives HIRED, employed."
+      ],
+      [
+        "RUG",
+        "Floor covering for a bald patch?",
+        "Double definition",
+        "One meaning is slang for a hairpiece.",
+        "A RUG is a floor covering or, informally, a wig."
+      ],
+      [
+        "STATUTE",
+        "Law puts time into monument",
+        "Container",
+        "Insert the symbol for time into a sculpted figure.",
+        "STATUE takes T before the final E to give STATUTE, a law."
+      ],
+      [
+        "RAISING",
+        "Bringing up artist with first person to perform vocally",
+        "Charade",
+        "Combine an academician, a pronoun and a musical verb.",
+        "RA (Royal Academician) + I + SING gives RAISING, bringing up."
+      ],
+      [
+        "WAGON",
+        "Cart with a joker aboard",
+        "Charade",
+        "Join a witty person and a word meaning aboard.",
+        "WAG (joker) + ON (aboard) gives WAGON, a cart."
+      ],
+      [
+        "MIDST",
+        "Middle of timid students, partly",
+        "Hidden word",
+        "Read consecutive letters in \u201ctimid students\u201d, ignoring spaces.",
+        "tiMID STudents conceals MIDST, the middle."
+      ],
+      [
+        "TEENAGE",
+        "Adolescent ET A GENE in translation",
+        "Anagram",
+        "Rearrange ET A GENE as signalled by \u201cin translation\u201d.",
+        "ET A GENE rearranges to TEENAGE."
+      ],
+      [
+        "WRAPPED",
+        "Covered or knocked sharply, we hear",
+        "Homophone",
+        "Think of a verb for knocked sharply and say it aloud.",
+        "RAPPED sounds like WRAPPED, covered."
+      ],
+      [
+        "DUNGEON",
+        "Prison made from dung and one recycled",
+        "Charade",
+        "Use a word for manure followed by a shuffled number.",
+        "DUNG + EON from ONE gives DUNGEON, a prison."
+      ],
+      [
+        "ONSET",
+        "Beginning of trouble as notes circulate",
+        "Anagram",
+        "Rearrange NOTES as signalled by \u201ccirculate\u201d.",
+        "NOTES rearranges to ONSET."
+      ],
+      [
+        "GRAVE",
+        "Serious resting place",
+        "Double definition",
+        "Read one word as an adjective and the other two as a noun phrase.",
+        "GRAVE means serious and is a burial place."
+      ],
+      [
+        "TRADE",
+        "Deal in altered tread",
+        "Anagram",
+        "Rearrange TREAD as signalled by \u201caltered\u201d.",
+        "TREAD rearranges to TRADE."
+      ],
+      [
+        "DEW",
+        "Moisture expected, reportedly",
+        "Homophone",
+        "Say a word for expected in standard southern British English.",
+        "DUE sounds like DEW, moisture on grass."
+      ]
+    ]
+  }
+]
