@@ -1,0 +1,543 @@
+[
+  {
+    "grid": [
+      "...#.....",
+      ".#.#.#.#.",
+      ".....#...",
+      ".#.#.###.",
+      ".........",
+      ".###.#.#.",
+      "...#.....",
+      ".#.#.#.#.",
+      ".....#..."
+    ],
+    "words": [
+      [
+        "CAP",
+        "Hat or upper limit",
+        "Double definition",
+        "Think of headwear and a ceiling on spending.",
+        "A CAP is a hat or a limit."
+      ],
+      [
+        "EIGHT",
+        "Number reportedly consumed",
+        "Homophone",
+        "Listen to a past tense meaning consumed.",
+        "ATE sounds like EIGHT, a number."
+      ],
+      [
+        "IMAGE",
+        "Picture I made from game in a muddle",
+        "Charade",
+        "Keep the pronoun and shuffle the letters of GAME.",
+        "I + MAGE from GAME gives IMAGE, a picture."
+      ],
+      [
+        "PEA",
+        "Vegetable concealed in ripe apples",
+        "Hidden word",
+        "Read consecutive letters in \u201cripe apples\u201d, ignoring spaces.",
+        "riPE Apples conceals PEA, a vegetable."
+      ],
+      [
+        "DILIGENCE",
+        "Great care as ice led gin astray",
+        "Anagram",
+        "Rearrange ICE LED GIN as signalled by \u201castray\u201d.",
+        "ICE LED GIN rearranges to DILIGENCE."
+      ],
+      [
+        "OLD",
+        "Aged, originally offered last December",
+        "Initials",
+        "Take the heads of the last three words.",
+        "Offered Last December gives OLD, aged."
+      ],
+      [
+        "NAVAL",
+        "Of the fleet, sounding like a belly button",
+        "Homophone",
+        "Say the anatomical name for a belly button aloud.",
+        "NAVEL sounds like NAVAL, of the fleet."
+      ],
+      [
+        "DENSE",
+        "Thick ends tangled with east at last",
+        "Charade",
+        "Shuffle ENDS and add the abbreviation for east.",
+        "DENS from ENDS + E (east) gives DENSE, thick."
+      ],
+      [
+        "ROD",
+        "Pole in zero degrees",
+        "Hidden word",
+        "Read consecutive letters in \u201czero degrees\u201d, ignoring spaces.",
+        "zeRO Degrees conceals ROD, a pole."
+      ],
+      [
+        "CHILDHOOD",
+        "Early years of youngster in a cape\u2019s head covering",
+        "Charade",
+        "Join a young person to the part of a cape covering the head.",
+        "CHILD + HOOD gives CHILDHOOD, the early years."
+      ],
+      [
+        "PEARL",
+        "Gem from fruit and first of lemons",
+        "Charade",
+        "Follow a fruit with an initial.",
+        "PEAR + L from lemons gives PEARL, a gem."
+      ],
+      [
+        "EMERGENCE",
+        "Appearance of emergency with final year replaced by energy",
+        "Charade",
+        "Change the last abbreviation from year to energy.",
+        "EMERGENCY with E for final Y gives EMERGENCE, appearance."
+      ],
+      [
+        "GAP",
+        "Opening hidden in wrapping a present",
+        "Hidden word",
+        "Read consecutive letters in \u201cwrapping a present\u201d, ignoring spaces.",
+        "wrappinG A Present conceals GAP, an opening."
+      ],
+      [
+        "TRAVELLED",
+        "Journeyed with art level disrupted before start of December",
+        "Charade",
+        "Mix eight letters and add the first letter of the month.",
+        "ART LEVEL rearranges to TRAVELLE. Add D from December for TRAVELLED, journeyed."
+      ],
+      [
+        "NEVER",
+        "At no time in one version",
+        "Hidden word",
+        "Read consecutive letters in \u201cone version\u201d, ignoring spaces.",
+        "oNE VERsion conceals NEVER, at no time."
+      ],
+      [
+        "DIN",
+        "Racket hidden in pudding",
+        "Hidden word",
+        "Read consecutive letters in \u201cpudding\u201d, ignoring spaces.",
+        "pudDINg conceals DIN, a racket."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".......#...",
+      ".#.#.#.#.#.",
+      ".....#.....",
+      "##.###.#.#.",
+      "...#.......",
+      ".###.#.###.",
+      ".......#...",
+      ".#.#.###.##",
+      ".....#.....",
+      ".#.#.#.#.#.",
+      "...#......."
+    ],
+    "words": [
+      [
+        "INSTALL",
+        "Fit new equipment in stable compartment",
+        "Charade",
+        "Read the first preposition literally and add a space for one horse.",
+        "IN + STALL gives INSTALL, fit new equipment."
+      ],
+      [
+        "HUG",
+        "Embrace concealed in a huge coat",
+        "Hidden word",
+        "Read consecutive letters in \u201ca huge coat\u201d, ignoring spaces.",
+        "a HUGe coat conceals HUG, an embrace."
+      ],
+      [
+        "KNIFE",
+        "Blade from end of fork and life with new replacing left",
+        "Charade",
+        "Take a final letter and replace the first letter of LIFE with the abbreviation for new.",
+        "K from fork + NIFE from LIFE with N for L gives KNIFE, a blade."
+      ],
+      [
+        "TANGO",
+        "Dance as brown goes before green light",
+        "Charade",
+        "Put a colour before a signal to proceed.",
+        "TAN (brown) + GO (green light) gives TANGO, a dance."
+      ],
+      [
+        "MUG",
+        "Fool with a drinking vessel",
+        "Double definition",
+        "Think of a gullible person and a handle.",
+        "A MUG is a fool or a drinking vessel."
+      ],
+      [
+        "TSUNAMI",
+        "Huge wave as unit Sam disturbed",
+        "Anagram",
+        "Rearrange UNIT SAM as signalled by \u201cdisturbed\u201d.",
+        "UNIT SAM rearranges to TSUNAMI."
+      ],
+      [
+        "REMORSE",
+        "Regret about detective from Oxford",
+        "Charade",
+        "Join a prefix meaning concerning and a fictional inspector.",
+        "RE (about) + MORSE gives REMORSE, regret."
+      ],
+      [
+        "LAG",
+        "Fall behind or insulate pipes",
+        "Double definition",
+        "Consider a slow runner and a plumber.",
+        "To LAG is to fall behind or wrap pipes in insulation."
+      ],
+      [
+        "CIRCA",
+        "About a hundred, I and car in a spin",
+        "Charade",
+        "Use a Roman hundred, the pronoun and a shuffled vehicle.",
+        "C + I + RCA from CAR gives CIRCA, about."
+      ],
+      [
+        "POWER",
+        "Strength of quiet headless giant structure",
+        "Charade",
+        "Put a musical abbreviation before a tall structure without its first letter.",
+        "P (quiet) + OWER from TOWER gives POWER, strength."
+      ],
+      [
+        "ONE",
+        "A single unit in money",
+        "Hidden word",
+        "Read consecutive letters in \u201cmoney\u201d, ignoring spaces.",
+        "mONEy conceals ONE, a single unit."
+      ],
+      [
+        "ORDERED",
+        "Commanded or neatly arranged",
+        "Double definition",
+        "One meaning concerns authority, the other tidiness.",
+        "ORDERED means commanded or arranged systematically."
+      ],
+      [
+        "INK",
+        "Writing fluid from pink paper",
+        "Hidden word",
+        "Read consecutive letters in \u201cpink paper\u201d, ignoring spaces.",
+        "pINK paper conceals INK, writing fluid."
+      ],
+      [
+        "SWING",
+        "Move to and fro in southern part of building",
+        "Charade",
+        "Put a compass abbreviation before a section of a building.",
+        "S (southern) + WING gives SWING, move to and fro."
+      ],
+      [
+        "ATE",
+        "Consumed some chocolate truffles",
+        "Hidden word",
+        "Read consecutive letters in \u201cchocolate truffles\u201d, ignoring spaces.",
+        "chocolATE truffles conceals ATE, consumed."
+      ],
+      [
+        "LETTUCE",
+        "Salad vegetable allowed before cute mixture",
+        "Charade",
+        "Join a verb meaning allowed to a jumble of four letters.",
+        "LET (allowed) + TUCE from CUTE gives LETTUCE, a salad vegetable."
+      ],
+      [
+        "HONDA",
+        "Japanese car maker in marathon dash",
+        "Hidden word",
+        "Read consecutive letters in \u201cmarathon dash\u201d, ignoring spaces.",
+        "maratHON DAsh conceals HONDA, a Japanese car maker."
+      ],
+      [
+        "GLOWING",
+        "Radiant with good, deep sound of cattle",
+        "Charade",
+        "Use the abbreviation for good followed by a noise made by cows.",
+        "G + LOWING gives GLOWING, radiant."
+      ],
+      [
+        "MOROCCO",
+        "Country with room redesigned before two hundreds and nothing",
+        "Charade",
+        "Shuffle four letters and add two Roman hundreds and a round zero.",
+        "MORO from ROOM + C + C + O gives MOROCCO, a country."
+      ],
+      [
+        "TORNADO",
+        "Twister ripped a party",
+        "Charade",
+        "Join a word meaning ripped, an article and a party.",
+        "TORN + A + DO gives TORNADO, a twister."
+      ],
+      [
+        "MORSE",
+        "Detective in some remorse",
+        "Hidden word",
+        "Read consecutive letters in \u201cremorse\u201d, ignoring spaces.",
+        "reMORSE conceals MORSE, Inspector Morse."
+      ],
+      [
+        "LOWER",
+        "Reduce or look sullen",
+        "Double definition",
+        "Think of cutting prices and a threatening expression.",
+        "LOWER means reduce or scowl."
+      ],
+      [
+        "PAD",
+        "Cushion or walk softly",
+        "Double definition",
+        "Think of a protective layer and quiet footsteps.",
+        "A PAD is a cushion. To PAD is to walk softly."
+      ],
+      [
+        "RID",
+        "Free from grid without its top",
+        "Deletion",
+        "Remove the first letter of a four-letter lattice.",
+        "GRID without G gives RID, to free."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".....#.......",
+      ".#.#.#.#.#.#.",
+      ".....#.......",
+      ".#.#.###.#.#.",
+      ".....#.......",
+      "####.#.###.#.",
+      "...#.....#...",
+      ".#.###.#.####",
+      ".......#.....",
+      ".#.#.###.#.#.",
+      ".......#.....",
+      ".#.#.#.#.#.#.",
+      ".......#....."
+    ],
+    "words": [
+      [
+        "FOCUS",
+        "Concentrate on opening of festival, officer commanding and America",
+        "Charade",
+        "Use an initial followed by military and national abbreviations.",
+        "F from festival + OC (officer commanding) + US gives FOCUS, concentrate."
+      ],
+      [
+        "REPLICA",
+        "Copy of a clip reworked with right and energy",
+        "Anagram",
+        "Rearrange A CLIP together with the abbreviations for right and energy.",
+        "A CLIP + R + E rearranges to REPLICA, a copy."
+      ],
+      [
+        "ARIEL",
+        "Spirit of the air reportedly broadcast receiver",
+        "Homophone",
+        "Say the name of a rooftop receiver aloud.",
+        "AERIAL sounds like ARIEL, the spirit in The Tempest."
+      ],
+      [
+        "GRANDPA",
+        "Relative with impressive father",
+        "Charade",
+        "Join a word meaning impressive to an informal father.",
+        "GRAND + PA gives GRANDPA, a relative."
+      ],
+      [
+        "EXTRA",
+        "Additional performer in the background",
+        "Double definition",
+        "Think of a supplement and a crowd scene.",
+        "EXTRA means additional or a background actor."
+      ],
+      [
+        "ANALOGY",
+        "Comparison of an article, a journal and story\u2019s end",
+        "Charade",
+        "Start with the indefinite article used before vowels, then another article, a record and a final letter.",
+        "AN + A + LOG + Y from story gives ANALOGY, a comparison."
+      ],
+      [
+        "JAR",
+        "Container that may grate",
+        "Double definition",
+        "Think of marmalade and a discordant noise.",
+        "A JAR is a container. To JAR is to grate."
+      ],
+      [
+        "ESSAY",
+        "Attempt to write a short composition",
+        "Double definition",
+        "Read attempt as a verb and composition as a noun.",
+        "To ESSAY is to attempt. An ESSAY is a short composition."
+      ],
+      [
+        "SIT",
+        "Pose for artist in university",
+        "Hidden word",
+        "Read consecutive letters in \u201cuniversity\u201d, ignoring spaces.",
+        "univerSITy conceals SIT, pose for a portrait."
+      ],
+      [
+        "INSIGHT",
+        "Understanding fashionable view",
+        "Charade",
+        "Put a word meaning trendy before a view.",
+        "IN + SIGHT gives INSIGHT, understanding."
+      ],
+      [
+        "LEAVE",
+        "Permission to depart",
+        "Double definition",
+        "Think of official consent and going away.",
+        "LEAVE is permission or to depart."
+      ],
+      [
+        "ILLNESS",
+        "Complaint from sick headland",
+        "Charade",
+        "Follow a word for unwell with a geographical feature.",
+        "ILL + NESS (headland) gives ILLNESS, a complaint."
+      ],
+      [
+        "INPUT",
+        "Contribution from popular shot missing its finish",
+        "Charade",
+        "Use a fashionable adjective then shorten a golf stroke.",
+        "IN + PUT from PUTT without its last T gives INPUT, a contribution."
+      ],
+      [
+        "GREATLY",
+        "Very much good property overseas",
+        "Charade",
+        "Put the abbreviation for good before an American term for real estate.",
+        "G (good) + REALTY (property in US usage) gives GREATLY, very much."
+      ],
+      [
+        "GREEN",
+        "Inexperienced environmentalist",
+        "Double definition",
+        "Think of a novice and someone concerned for the planet.",
+        "GREEN means inexperienced or an environmentalist."
+      ],
+      [
+        "FLARE",
+        "Distress signal when fare admits learner",
+        "Container",
+        "Insert the driving abbreviation into a ticket price.",
+        "FARE holds L after F to give FLARE, a distress signal."
+      ],
+      [
+        "CLINT",
+        "Eastwood for one starts cutting logs in no time",
+        "Initials",
+        "Read the heads of the five words after starts.",
+        "Cutting Logs In No Time gives CLINT, Eastwood\u2019s first name."
+      ],
+      [
+        "SALVAGE",
+        "Rescue sage protecting a learner and five",
+        "Container",
+        "Put an article, a learner and a Roman numeral inside a herb.",
+        "SAGE takes ALV after S to give SALVAGE, rescue."
+      ],
+      [
+        "RAG",
+        "Tease a scrap of cloth",
+        "Double definition",
+        "One reading is a verb, the other a piece of fabric.",
+        "To RAG is to tease. A RAG is a scrap of cloth."
+      ],
+      [
+        "PLAZA",
+        "Square where parking meets Los Angeles, last and first letters",
+        "Charade",
+        "Join a parking sign, a Californian city\u2019s initials and the ends of the alphabet in reverse order.",
+        "P + LA + Z + A gives PLAZA, a square."
+      ],
+      [
+        "INDOORS",
+        "Inside fashionable entrances",
+        "Charade",
+        "Join a synonym for fashionable to several entrances.",
+        "IN + DOORS gives INDOORS, inside a building."
+      ],
+      [
+        "ANALYST",
+        "Expert in data, sly ant disturbed after a",
+        "Charade",
+        "Follow the article with a jumble of six letters.",
+        "A + NALYST from SLY ANT gives ANALYST, a data expert."
+      ],
+      [
+        "ASSET",
+        "Advantage as collection follows",
+        "Charade",
+        "Keep the first word after the definition and add a collection.",
+        "AS + SET gives ASSET, an advantage."
+      ],
+      [
+        "JOINING",
+        "Uniting Jack, nothing, twice at home and first of guests",
+        "Charade",
+        "Use the card abbreviation, a zero, two copies of a word for at home and an initial.",
+        "J + O + IN + IN + G from guests gives JOINING, uniting."
+      ],
+      [
+        "RESOLVE",
+        "Determination to solve again?",
+        "Double definition",
+        "Read the word a second time with a hyphen after the prefix.",
+        "RESOLVE is determination. RE-SOLVE would mean solve again."
+      ],
+      [
+        "YELLING",
+        "Shouting as short bark loses tail before fish",
+        "Charade",
+        "Take the last letter off a sharp cry and add a fish.",
+        "YELP without P + LING gives YELLING, shouting."
+      ],
+      [
+        "GUEST",
+        "Visitor making a guess with final second replaced by time",
+        "Charade",
+        "Change the last abbreviation for second to the one for time.",
+        "GUESS with final S replaced by T gives GUEST, a visitor."
+      ],
+      [
+        "AMPLE",
+        "More than enough maple stirred",
+        "Anagram",
+        "Rearrange MAPLE as signalled by \u201cstirred\u201d.",
+        "MAPLE rearranges to AMPLE."
+      ],
+      [
+        "EATEN",
+        "Consumed starter of egg, a number following",
+        "Charade",
+        "Use an initial, an article and a two-digit number.",
+        "E from egg + A + TEN gives EATEN, consumed."
+      ],
+      [
+        "SPY",
+        "Agent in grasp yesterday",
+        "Hidden word",
+        "Read consecutive letters in \u201cgrasp yesterday\u201d, ignoring spaces.",
+        "graSP Yesterday conceals SPY, an agent."
+      ]
+    ]
+  }
+]
