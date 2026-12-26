@@ -1,0 +1,543 @@
+[
+  {
+    "grid": [
+      ".....#...",
+      ".#.#.#.#.",
+      "...#.....",
+      ".###.#.#.",
+      ".........",
+      ".#.#.###.",
+      ".....#...",
+      ".#.#.#.#.",
+      "...#....."
+    ],
+    "words": [
+      [
+        "ROPES",
+        "Cords made from twisted prose",
+        "Anagram",
+        "Rearrange PROSE as signalled by \u201ctwisted\u201d.",
+        "PROSE rearranges to ROPES."
+      ],
+      [
+        "EAT",
+        "Consume tea prepared differently",
+        "Anagram",
+        "Rearrange TEA as signalled by \u201cprepared differently\u201d.",
+        "TEA rearranges to EAT."
+      ],
+      [
+        "HUT",
+        "Small shelter hidden in shut woodland",
+        "Hidden word",
+        "Read consecutive letters in \u201cshut woodland\u201d, ignoring spaces.",
+        "sHUT woodland conceals HUT, a small shelter."
+      ],
+      [
+        "ARENA",
+        "Stadium as near a collapses",
+        "Anagram",
+        "Rearrange NEAR A as signalled by \u201ccollapses\u201d.",
+        "NEAR A rearranges to ARENA."
+      ],
+      [
+        "APPARATUS",
+        "Equipment from a pup, a star in disarray",
+        "Anagram",
+        "Rearrange A PUP, A STAR as signalled by \u201cin disarray\u201d.",
+        "A PUP, A STAR rearranges to APPARATUS."
+      ],
+      [
+        "SIGMA",
+        "Greek letter from magi\u2019s travels",
+        "Anagram",
+        "Rearrange MAGI\u2019S as signalled by \u201ctravels\u201d.",
+        "MAGI\u2019S rearranges to SIGMA."
+      ],
+      [
+        "TWO",
+        "Number sounding like too",
+        "Homophone",
+        "Say a word meaning also.",
+        "TOO sounds like TWO, a number."
+      ],
+      [
+        "LAY",
+        "Put down a song",
+        "Double definition",
+        "Think of placing an object and a traditional ballad.",
+        "To LAY is to put down. A LAY is a song."
+      ],
+      [
+        "EXACT",
+        "Precise former partner\u2019s performance",
+        "Charade",
+        "Join a former partner to a stage performance.",
+        "EX + ACT gives EXACT, precise."
+      ],
+      [
+        "REHEARSAL",
+        "Practice as Lear hears differently",
+        "Anagram",
+        "Rearrange LEAR HEARS as signalled by \u201cdifferently\u201d.",
+        "LEAR HEARS rearranges to REHEARSAL."
+      ],
+      [
+        "PUT",
+        "Place hidden in computer",
+        "Hidden word",
+        "Read consecutive letters in \u201ccomputer\u201d, ignoring spaces.",
+        "comPUTer conceals PUT, place as a verb."
+      ],
+      [
+        "STAIRCASE",
+        "Flight of steps from stair and suitcase without suit",
+        "Charade",
+        "Keep the first noun and shorten the luggage.",
+        "STAIR + CASE from SUITCASE without SUIT gives STAIRCASE, a flight of steps."
+      ],
+      [
+        "ELECT",
+        "Choose from the lecture notes",
+        "Hidden word",
+        "Read consecutive letters in \u201cthe lecture\u201d, ignoring spaces.",
+        "thE LECTure conceals ELECT, choose by voting."
+      ],
+      [
+        "TRANSPORT",
+        "Carry sport rant rewritten",
+        "Anagram",
+        "Rearrange SPORT RANT as signalled by \u201crewritten\u201d.",
+        "SPORT RANT rearranges to TRANSPORT."
+      ],
+      [
+        "PEGGY",
+        "Girl\u2019s name from clip and ends of grey",
+        "Charade",
+        "Put a clothes fastener before the outside letters of a colour.",
+        "PEG + G and Y from grey gives PEGGY, a girl\u2019s name."
+      ],
+      [
+        "TEA",
+        "Drink in white apron",
+        "Hidden word",
+        "Read consecutive letters in \u201cwhite apron\u201d, ignoring spaces.",
+        "whiTE Apron conceals TEA, a drink."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".......#...",
+      ".#.#.#.#.#.",
+      ".....#.....",
+      ".#.###.#.##",
+      ".......#...",
+      ".###.#.###.",
+      "...#.......",
+      "##.#.###.#.",
+      ".....#.....",
+      ".#.#.#.#.#.",
+      "...#......."
+    ],
+    "words": [
+      [
+        "WORSHIP",
+        "Adore work cut short before vessel",
+        "Charade",
+        "Drop the last letter of work and append a boat.",
+        "WOR from WORK + SHIP gives WORSHIP, adore."
+      ],
+      [
+        "FEW",
+        "Not many in safe waters",
+        "Hidden word",
+        "Read consecutive letters in \u201csafe waters\u201d, ignoring spaces.",
+        "saFE Waters conceals FEW, not many."
+      ],
+      [
+        "DEPOT",
+        "Storehouse for supplies when opted is revised",
+        "Anagram",
+        "Rearrange OPTED as signalled by \u201crevised\u201d.",
+        "OPTED rearranges to DEPOT."
+      ],
+      [
+        "SCRUB",
+        "Clean vigorously or abandon",
+        "Double definition",
+        "Think of a dirty floor and a cancelled mission.",
+        "SCRUB means scour or cancel."
+      ],
+      [
+        "INDULGE",
+        "Pamper as guide takes in north and left, all at sea",
+        "Anagram",
+        "Mix GUIDE with abbreviations for north and left.",
+        "GUIDE + N + L rearranges to INDULGE, pamper."
+      ],
+      [
+        "YES",
+        "Agreement hidden in busy estate",
+        "Hidden word",
+        "Read consecutive letters in \u201cbusy estate\u201d, ignoring spaces.",
+        "busY EState conceals YES, an expression of agreement."
+      ],
+      [
+        "GUM",
+        "Sticky stuff in a big umbrella",
+        "Hidden word",
+        "Read consecutive letters in \u201cbig umbrella\u201d, ignoring spaces.",
+        "biG UMbrella conceals GUM, sticky stuff."
+      ],
+      [
+        "GESTURE",
+        "Signal as guest dances with Royal Engineers",
+        "Charade",
+        "Mix a visitor and add a military abbreviation.",
+        "GESTU from GUEST + RE gives GESTURE, a signal."
+      ],
+      [
+        "EXIST",
+        "Live with former partner, one son and time",
+        "Charade",
+        "Join a former partner to a Roman numeral and two abbreviations.",
+        "EX + I + S + T gives EXIST, live."
+      ],
+      [
+        "DEBIT",
+        "Charge to account when bidet is installed incorrectly",
+        "Anagram",
+        "Rearrange BIDET as signalled by \u201cincorrectly\u201d.",
+        "BIDET rearranges to DEBIT."
+      ],
+      [
+        "LET",
+        "Allow or rent out",
+        "Double definition",
+        "Think of permission and property.",
+        "LET means allow or rent out."
+      ],
+      [
+        "ROMANCE",
+        "Love story in capital missing last letter, with a new church",
+        "Charade",
+        "Shorten Italy\u2019s capital and add an article and two abbreviations.",
+        "ROM from ROME + A + N + CE gives ROMANCE, a love story."
+      ],
+      [
+        "WEDDING",
+        "Marriage on Wednesday briefly, followed by sound of bell",
+        "Charade",
+        "Join a shortened weekday to a bell sound.",
+        "WED + DING gives WEDDING, marriage."
+      ],
+      [
+        "RAPID",
+        "Fast run before paid is reorganised",
+        "Charade",
+        "Start with the cricket abbreviation for a run, then mix PAID.",
+        "R + APID from PAID gives RAPID, fast."
+      ],
+      [
+        "HOT",
+        "Stolen or very warm",
+        "Double definition",
+        "One sense concerns stolen goods and the other temperature.",
+        "HOT can mean stolen or very warm."
+      ],
+      [
+        "POSSESS",
+        "Own gang followed by steamship",
+        "Charade",
+        "Join a group of pursuers to a ship prefix.",
+        "POSSE + SS gives POSSESS, own."
+      ],
+      [
+        "FURRY",
+        "Hairy animal coat with railway behind",
+        "Charade",
+        "Use a pelt followed by a railway abbreviation.",
+        "FUR + RY gives FURRY, hairy."
+      ],
+      [
+        "WEB",
+        "Network initially welcoming every browser",
+        "Initials",
+        "Look at the opening letters of three consecutive words.",
+        "Welcoming Every Browser gives WEB, a network."
+      ],
+      [
+        "LIGHTER",
+        "Less heavy device for starting fires",
+        "Double definition",
+        "Compare weights and consider a smoker\u2019s accessory.",
+        "LIGHTER means less heavy or a device producing a flame."
+      ],
+      [
+        "SWEETIE",
+        "Darling dessert with that is in brief",
+        "Charade",
+        "Join a pudding to the Latin abbreviation for that is.",
+        "SWEET + IE gives SWEETIE, darling."
+      ],
+      [
+        "MOIST",
+        "Damp as mist surrounds nothing",
+        "Container",
+        "Put a round zero inside a weather phenomenon.",
+        "MIST takes O after M to give MOIST, damp."
+      ],
+      [
+        "URBAN",
+        "Of the city, ancient city with prohibition",
+        "Charade",
+        "Join a Mesopotamian city to a prohibition.",
+        "UR + BAN gives URBAN, of the city."
+      ],
+      [
+        "EEL",
+        "Fish caught in creel",
+        "Hidden word",
+        "Read consecutive letters in \u201ccreel\u201d, ignoring spaces.",
+        "crEEL conceals EEL, a fish."
+      ],
+      [
+        "DIM",
+        "Faint doctor in Madrid initially",
+        "Initials",
+        "Read the heads of the three words preceding initially.",
+        "Doctor In Madrid gives DIM, faint."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".......#.....",
+      ".#.#.#.#.#.#.",
+      ".......#.....",
+      ".#.#.###.#.#.",
+      ".......#.....",
+      "##.###.#.###.",
+      "...#.....#...",
+      ".###.#.###.##",
+      ".....#.......",
+      ".#.#.###.#.#.",
+      ".....#.......",
+      ".#.#.#.#.#.#.",
+      ".....#......."
+    ],
+    "words": [
+      [
+        "FEATURE",
+        "Characteristic article in a magazine",
+        "Double definition",
+        "Think of a distinguishing trait and a journalistic piece.",
+        "A FEATURE is a characteristic or a substantial magazine article."
+      ],
+      [
+        "SCREW",
+        "Twist fastener",
+        "Double definition",
+        "Think of twisting a lid on and a threaded fixing.",
+        "To SCREW is to twist. A SCREW is a fastener."
+      ],
+      [
+        "EXCITED",
+        "Thrilled former partner quoted in court",
+        "Charade",
+        "Join a former partner to a word for quoted.",
+        "EX + CITED gives EXCITED, thrilled."
+      ],
+      [
+        "ROGER",
+        "Message received from king with ogre dancing",
+        "Charade",
+        "Begin with the Latin abbreviation for king and mix a monster.",
+        "R + OGER from OGRE gives ROGER, radio acknowledgement."
+      ],
+      [
+        "DESPAIR",
+        "Lose hope as praise falls apart with end of world",
+        "Anagram",
+        "Mix PRAISE with the last letter of world.",
+        "PRAISE + D gives DESPAIR when rearranged, lose hope."
+      ],
+      [
+        "AUDIO",
+        "Sound of gold followed by god in Rome",
+        "Charade",
+        "Combine the chemical symbol for gold and the Italian word for god.",
+        "AU + DIO gives AUDIO, sound."
+      ],
+      [
+        "KID",
+        "Tease a young goat",
+        "Double definition",
+        "Look for a playful verb and a farm animal.",
+        "To KID is to tease. A KID is a young goat."
+      ],
+      [
+        "RIDGE",
+        "Crest of bridge losing head",
+        "Deletion",
+        "Remove the first letter of a crossing.",
+        "BRIDGE without B gives RIDGE, a crest."
+      ],
+      [
+        "ACT",
+        "Perform in part of play",
+        "Double definition",
+        "Consider what an actor does and a division of a drama.",
+        "To ACT is to perform. An ACT is part of a play."
+      ],
+      [
+        "STAFF",
+        "Employees or stick",
+        "Double definition",
+        "Think of a workforce and a walking aid.",
+        "STAFF means employees or a long stick."
+      ],
+      [
+        "ROBBERY",
+        "Theft of fruit after short rod",
+        "Charade",
+        "Cut the last letter from a stick and add a small fruit.",
+        "RO from ROD + BERRY gives ROBBERY, theft."
+      ],
+      [
+        "ICING",
+        "Cake covering from one cold gin cocktail",
+        "Charade",
+        "Use a Roman numeral and a temperature abbreviation before a mixed drink.",
+        "I + C + ING from GIN gives ICING, a cake covering."
+      ],
+      [
+        "MONTANA",
+        "State from \u201cman to an\u201d confused",
+        "Anagram",
+        "Rearrange MAN TO AN as signalled by \u201cconfused\u201d.",
+        "MAN TO AN rearranges to MONTANA."
+      ],
+      [
+        "GLOBE",
+        "World of good with part of ear attached",
+        "Charade",
+        "Use the abbreviation for good and part of an ear.",
+        "G + LOBE gives GLOBE, the world."
+      ],
+      [
+        "DESCENT",
+        "Fall of French perfume",
+        "Charade",
+        "Take the French word for of and add a fragrance.",
+        "DE + SCENT gives DESCENT, a fall."
+      ],
+      [
+        "FIELD",
+        "Catch ball in meadow",
+        "Double definition",
+        "Think of cricket and open countryside.",
+        "To FIELD is to stop or collect a ball. A FIELD is a meadow."
+      ],
+      [
+        "ACCUSED",
+        "Charged account with copper and disordered desk missing king",
+        "Charade",
+        "Join an account abbreviation and a chemical symbol to three shuffled letters.",
+        "AC + CU + SED from DESK without K gives ACCUSED, charged."
+      ],
+      [
+        "ULTRA",
+        "Extremist from end of Peru, left and art returning",
+        "Charade",
+        "Use a final letter and the abbreviation for left, then reverse ART.",
+        "U + L + TRA gives ULTRA, an extremist."
+      ],
+      [
+        "END",
+        "Finish in open discussion",
+        "Hidden word",
+        "Read consecutive letters in \u201copen discussion\u201d, ignoring spaces.",
+        "opEN Discussion conceals END, finish."
+      ],
+      [
+        "SURNAME",
+        "Family name from French on and English designation",
+        "Charade",
+        "Translate on into French and follow with a designation.",
+        "SUR + NAME gives SURNAME, a family name."
+      ],
+      [
+        "RIGID",
+        "Stiff outfit with identification",
+        "Charade",
+        "Combine a set of equipment with proof of identity.",
+        "RIG + ID gives RIGID, stiff."
+      ],
+      [
+        "WORKOUT",
+        "Exercise involving labour away from home",
+        "Charade",
+        "Join a noun for labour to a word meaning away from home.",
+        "WORK + OUT gives WORKOUT, an exercise session."
+      ],
+      [
+        "RYDER",
+        "Cup name from cyclist on the radio",
+        "Homophone",
+        "Say a word for someone on a bike.",
+        "RIDER sounds like RYDER, the name on golf\u2019s Ryder Cup."
+      ],
+      [
+        "KISSING",
+        "Touching lips as king is performing vocally",
+        "Charade",
+        "Use a chess abbreviation, IS and a musical verb.",
+        "K + IS + SING gives KISSING, touching lips."
+      ],
+      [
+        "REFUGEE",
+        "Person forced to flee shelter at end of siege",
+        "Charade",
+        "Add a final letter to a place of safety.",
+        "REFUGE + E from siege gives REFUGEE, a person forced to flee."
+      ],
+      [
+        "AVERAGE",
+        "Mean to declare years lived",
+        "Charade",
+        "Combine a verb meaning assert with a measure of years.",
+        "AVER + AGE gives AVERAGE, the mean."
+      ],
+      [
+        "AMINO",
+        "Relating to a chemical group, Oman I toured",
+        "Anagram",
+        "Rearrange OMAN I as signalled by \u201ctoured\u201d.",
+        "OMAN I rearranges to AMINO."
+      ],
+      [
+        "BONUS",
+        "Extra payment for good in French, American afterwards",
+        "Charade",
+        "Follow a French adjective with a national abbreviation.",
+        "BON + US gives BONUS, an extra payment."
+      ],
+      [
+        "YEAST",
+        "Raising agent from last of barley and a compass point",
+        "Charade",
+        "Use a final letter and a direction.",
+        "Y from barley + EAST gives YEAST, a raising agent."
+      ],
+      [
+        "MUD",
+        "Dirt brought up by silent character losing bottom",
+        "Reversal",
+        "Shorten a word meaning unable to speak and reverse it upwards.",
+        "DUMB loses B and DUM goes upwards to give MUD, dirt."
+      ]
+    ]
+  }
+]
