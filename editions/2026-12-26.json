@@ -1,0 +1,543 @@
+[
+  {
+    "grid": [
+      ".....#...",
+      ".#.#.#.#.",
+      ".........",
+      ".###.#.##",
+      ".........",
+      "##.#.###.",
+      ".........",
+      ".#.#.#.#.",
+      "...#....."
+    ],
+    "words": [
+      [
+        "BRASS",
+        "Metal or nerve",
+        "Double definition",
+        "Think of a trumpet and a cheeky request.",
+        "BRASS is a metal alloy or the nerve to do something cheeky."
+      ],
+      [
+        "SIN",
+        "Wrong concealed in gifts inside",
+        "Hidden word",
+        "Read consecutive letters in \u201cgifts inside\u201d, ignoring spaces.",
+        "giftS INside conceals SIN, a wrong."
+      ],
+      [
+        "RECIPIENT",
+        "Gift receiver from nice trip with energy, all mixed up",
+        "Anagram",
+        "Mix NICE TRIP with the symbol for energy.",
+        "NICE TRIP + E (energy) rearranges to RECIPIENT, a gift receiver."
+      ],
+      [
+        "NATURALLY",
+        "Of course, a run tally is jumbled",
+        "Anagram",
+        "Rearrange A RUN TALLY as signalled by \u201cjumbled\u201d.",
+        "A RUN TALLY rearranges to NATURALLY."
+      ],
+      [
+        "STRATEGIC",
+        "Planned with a long view as tragic set collapses",
+        "Anagram",
+        "Rearrange TRAGIC SET as signalled by \u201ccollapses\u201d.",
+        "TRAGIC SET rearranges to STRATEGIC."
+      ],
+      [
+        "DIE",
+        "Stop living or one of a pair of dice",
+        "Double definition",
+        "Think of a verb and a cube used in games.",
+        "To DIE is to stop living. A DIE is one gaming cube."
+      ],
+      [
+        "SPLIT",
+        "Divide spilt bananas",
+        "Anagram",
+        "Rearrange SPILT as signalled by \u201cbananas\u201d.",
+        "SPILT rearranges to SPLIT."
+      ],
+      [
+        "BARON",
+        "Nobleman puts pub before working",
+        "Charade",
+        "Join a place to drink to a word meaning switched on.",
+        "BAR + ON gives BARON, a nobleman."
+      ],
+      [
+        "ARC",
+        "Curve concealed in car chase",
+        "Hidden word",
+        "Read consecutive letters in \u201ccar chase\u201d, ignoring spaces.",
+        "cAR Chase conceals ARC, a curve."
+      ],
+      [
+        "SEPARATES",
+        "Divides as spare seat breaks",
+        "Anagram",
+        "Rearrange SPARE SEAT as signalled by \u201cbreaks\u201d.",
+        "SPARE SEAT rearranges to SEPARATES."
+      ],
+      [
+        "STEEL",
+        "Metal you can steal, reportedly",
+        "Homophone",
+        "Say a word for taking without permission.",
+        "STEAL sounds like STEEL, a metal alloy."
+      ],
+      [
+        "NET",
+        "Mesh found in pine tree",
+        "Hidden word",
+        "Read consecutive letters in \u201cpine tree\u201d, ignoring spaces.",
+        "piNE Tree conceals NET, mesh."
+      ],
+      [
+        "THREE",
+        "Number from there, rearranged",
+        "Anagram",
+        "Rearrange THERE as signalled by \u201crearranged\u201d.",
+        "THERE rearranges to THREE."
+      ],
+      [
+        "YACHT",
+        "Boat made from opening of yard and chat at sea",
+        "Charade",
+        "Take one initial and shuffle four letters.",
+        "Y from yard + ACHT from CHAT gives YACHT, a boat."
+      ],
+      [
+        "SAD",
+        "Unhappy, initially spending another December",
+        "Initials",
+        "Read the heads of the final three words.",
+        "Spending Another December gives SAD, unhappy."
+      ],
+      [
+        "GEL",
+        "Set a leg backwards",
+        "Reversal",
+        "Reverse a limb.",
+        "LEG backwards gives GEL, to set."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".....#.....",
+      ".#.#.#.#.#.",
+      ".....#.....",
+      ".#####.#.##",
+      "...#.......",
+      ".#.#.#.#.#.",
+      ".......#...",
+      "##.#.#####.",
+      ".....#.....",
+      ".#.#.#.#.#.",
+      ".....#....."
+    ],
+    "words": [
+      [
+        "RISKY",
+        "Dangerous gamble with last of money",
+        "Charade",
+        "Add a final letter to a gamble.",
+        "RISK + Y from money gives RISKY, dangerous."
+      ],
+      [
+        "AWFUL",
+        "Terrible law broken around football united initially",
+        "Container",
+        "Shuffle LAW around two initials.",
+        "AWL from LAW holds FU from football united to make AWFUL, terrible."
+      ],
+      [
+        "STEAK",
+        "Cut of meat at stake, we hear",
+        "Homophone",
+        "Listen for a wager.",
+        "STAKE sounds like STEAK, a cut of meat."
+      ],
+      [
+        "PROVE",
+        "Demonstrate how quietly to wander",
+        "Charade",
+        "Use the musical symbol for quietly and a verb for wander.",
+        "P + ROVE gives PROVE, demonstrate."
+      ],
+      [
+        "DEN",
+        "Study in garden",
+        "Hidden word",
+        "Read consecutive letters in \u201cgarden\u201d, ignoring spaces.",
+        "garDEN conceals DEN, a private study."
+      ],
+      [
+        "CUISINE",
+        "Cooking in ICU is unusual, with north-east following",
+        "Charade",
+        "Mix ICU IS and add a compass bearing.",
+        "CUISI from ICU IS + NE gives CUISINE, cooking."
+      ],
+      [
+        "EXTRACT",
+        "Passage from a book or pull out",
+        "Double definition",
+        "One sense is a noun, the other a verb.",
+        "An EXTRACT is a passage. To EXTRACT is to pull out."
+      ],
+      [
+        "HIP",
+        "Fashionable joint",
+        "Double definition",
+        "Think of trendiness and anatomy.",
+        "HIP means fashionable or the joint at the top of the leg."
+      ],
+      [
+        "HABIT",
+        "Custom worn by a nun",
+        "Double definition",
+        "Think of a routine and religious clothing.",
+        "A HABIT is a custom or a nun\u2019s garment."
+      ],
+      [
+        "COBRA",
+        "Snake from company with underwear",
+        "Charade",
+        "Combine a business abbreviation with a supportive garment.",
+        "CO + BRA gives COBRA, a snake."
+      ],
+      [
+        "ROYAL",
+        "Regal, like a loyal subject changing sides at first",
+        "Charade",
+        "Switch the initial abbreviation for left to its opposite.",
+        "LOYAL changes L to R to give ROYAL, regal."
+      ],
+      [
+        "PAGAN",
+        "Heathen father, good, a new beginning",
+        "Charade",
+        "Join a familiar father, the abbreviation for good, an article and an initial.",
+        "PA + G + A + N from new gives PAGAN, heathen."
+      ],
+      [
+        "RESIDUE",
+        "Remainder of due rise recalculated",
+        "Anagram",
+        "Rearrange DUE RISE as signalled by \u201crecalculated\u201d.",
+        "DUE RISE rearranges to RESIDUE."
+      ],
+      [
+        "SEE",
+        "Observe a bishop\u2019s territory",
+        "Double definition",
+        "Think of eyesight and church geography.",
+        "To SEE is to observe. A SEE is a bishop\u2019s jurisdiction."
+      ],
+      [
+        "YAK",
+        "Chat about a shaggy ox",
+        "Double definition",
+        "Think of informal conversation and a mountain animal.",
+        "To YAK is to chat. A YAK is a long-haired ox."
+      ],
+      [
+        "APPOINT",
+        "Choose a parking place by headland",
+        "Charade",
+        "Join an article, the parking symbol and a promontory.",
+        "A + P + POINT gives APPOINT, choose for a position."
+      ],
+      [
+        "FOOLISH",
+        "Silly fish swallowing pool without its head",
+        "Container",
+        "Insert a shortened swimming place into FISH.",
+        "FISH takes OOL from POOL after F to give FOOLISH, silly."
+      ],
+      [
+        "LIE",
+        "Untruth in a believable story",
+        "Hidden word",
+        "Read consecutive letters in \u201cbelievable\u201d, ignoring spaces.",
+        "beLIEvable conceals LIE, an untruth."
+      ],
+      [
+        "NOTABLY",
+        "Especially remarkable without end, then start of year",
+        "Charade",
+        "Shorten a synonym for remarkable and add an initial.",
+        "NOTABLE loses E and gains Y from year to give NOTABLY, especially."
+      ],
+      [
+        "COASTAL",
+        "By the sea, a colt as wild",
+        "Anagram",
+        "Rearrange A COLT AS as signalled by \u201cwild\u201d.",
+        "A COLT AS rearranges to COASTAL."
+      ],
+      [
+        "EXPLAIN",
+        "Make clear why former partner is ordinary",
+        "Charade",
+        "Join a former partner to a word for unadorned.",
+        "EX + PLAIN gives EXPLAIN, make clear."
+      ],
+      [
+        "HER",
+        "That woman in the room",
+        "Hidden word",
+        "Read consecutive letters in \u201cthe room\u201d, ignoring spaces.",
+        "tHE Room conceals HER, that woman as an object."
+      ],
+      [
+        "COP",
+        "Officer caught in operation briefly",
+        "Charade",
+        "Join the cricket abbreviation for caught to a shortened operation.",
+        "C + OP gives COP, a police officer."
+      ],
+      [
+        "BEG",
+        "Plead to start but leave home",
+        "Deletion",
+        "Remove a two-letter word for at home from the end of a verb meaning start.",
+        "BEGIN minus IN gives BEG, plead."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".....#.......",
+      ".#.#.#.#.#.#.",
+      ".....#.......",
+      ".#.#.###.#.#.",
+      ".......#.....",
+      "##.#.#.#####.",
+      "...#.....#...",
+      ".#####.#.#.##",
+      ".....#.......",
+      ".#.#.###.#.#.",
+      ".......#.....",
+      ".#.#.#.#.#.#.",
+      ".......#....."
+    ],
+    "words": [
+      [
+        "LARGE",
+        "Considerable glare in disorder",
+        "Anagram",
+        "Rearrange GLARE as signalled by \u201cin disorder\u201d.",
+        "GLARE rearranges to LARGE."
+      ],
+      [
+        "UNDERGO",
+        "Experience below board game",
+        "Charade",
+        "Join a preposition meaning beneath to a board game.",
+        "UNDER + GO gives UNDERGO, experience."
+      ],
+      [
+        "SMASH",
+        "Hit hard with small potato dish",
+        "Charade",
+        "Put a size before a dish of crushed potatoes.",
+        "S + MASH gives SMASH, hit hard."
+      ],
+      [
+        "NOTABLE",
+        "Distinguished but unable when divided",
+        "Charade",
+        "Split the answer into two words denying ability.",
+        "NOT + ABLE reads as unable. NOTABLE means distinguished."
+      ],
+      [
+        "RAINBOW",
+        "Arc of colour from shower before curtain call gesture",
+        "Charade",
+        "Follow precipitation with a sign of appreciation from an actor.",
+        "RAIN + BOW gives RAINBOW, a coloured arc."
+      ],
+      [
+        "HOTEL",
+        "Place to stay warm with Spanish article",
+        "Charade",
+        "Join a word meaning very warm and a Spanish definite article.",
+        "HOT + EL gives HOTEL, a place to stay."
+      ],
+      [
+        "HOG",
+        "Monopolise a pig",
+        "Double definition",
+        "One reading means keep everything to yourself.",
+        "To HOG is to monopolise. A HOG is a pig."
+      ],
+      [
+        "TITLE",
+        "Heading for entitlement",
+        "Double definition",
+        "Think of the name of a book and a legal right.",
+        "A TITLE is a heading or a right to something."
+      ],
+      [
+        "MAP",
+        "Chart showing woman returning",
+        "Reversal",
+        "Reverse a shortened female name.",
+        "PAM reversed gives MAP, a chart."
+      ],
+      [
+        "NICHE",
+        "Recess for November, one, church and east",
+        "Charade",
+        "Use a radio alphabet letter, a Roman numeral and two abbreviations.",
+        "N + I + CH + E gives NICHE, a recess."
+      ],
+      [
+        "REDUCED",
+        "Cut red cue badly before end of record",
+        "Anagram",
+        "Mix RED CUE and append a final letter.",
+        "RED CUE rearranges to REDUCE. Add D from record for REDUCED, cut."
+      ],
+      [
+        "INITIAL",
+        "First in trial after losing right, with one inserted",
+        "Container",
+        "Remove R from TRIAL and insert a Roman numeral before the remaining T.",
+        "IN + I + TIAL from TRIAL without R gives INITIAL, first."
+      ],
+      [
+        "RAISE",
+        "Lift sunbeams, reportedly",
+        "Homophone",
+        "Say the plural of a beam of light.",
+        "RAYS sounds like RAISE, lift."
+      ],
+      [
+        "GILBERT",
+        "Sullivan\u2019s partner in big, let R run wild",
+        "Anagram",
+        "Rearrange BIG, LET R as signalled by \u201crun wild\u201d.",
+        "BIG, LET R rearranges to GILBERT."
+      ],
+      [
+        "YIELD",
+        "Produce or give way",
+        "Double definition",
+        "Consider a harvest and a concession.",
+        "YIELD means produce or give way."
+      ],
+      [
+        "LASER",
+        "Beam from earls revolting",
+        "Anagram",
+        "Rearrange EARLS as signalled by \u201crevolting\u201d.",
+        "EARLS rearranges to LASER."
+      ],
+      [
+        "ROARING",
+        "Bellowing king at head of raging OAR GIN",
+        "Anagram",
+        "Put the Latin abbreviation for king before six jumbled letters.",
+        "R + OARING from OAR GIN gives ROARING, bellowing."
+      ],
+      [
+        "EXHIBIT",
+        "Display former partner greeting British sex appeal",
+        "Charade",
+        "Join a former partner, a greeting, an abbreviation for British and a term for sex appeal.",
+        "EX + HI + B + IT gives EXHIBIT, display."
+      ],
+      [
+        "URN",
+        "Vessel found in returning funeral procession",
+        "Hidden word",
+        "Read consecutive letters in \u201creturning\u201d, ignoring spaces.",
+        "retURNing conceals URN, a vessel."
+      ],
+      [
+        "DITCH",
+        "Abandon daughter with irritating sensation",
+        "Charade",
+        "Put a family abbreviation above a skin sensation.",
+        "D + ITCH gives DITCH, abandon."
+      ],
+      [
+        "ROBOT",
+        "Machine to rob old town initially",
+        "Charade",
+        "Keep the theft verb and add two initials.",
+        "ROB + O and T from old town gives ROBOT, a machine."
+      ],
+      [
+        "OVERLAP",
+        "Coincide in part after six balls and a circuit",
+        "Charade",
+        "Follow a cricket unit with a circuit.",
+        "OVER + LAP gives OVERLAP, coincide in part."
+      ],
+      [
+        "WATER",
+        "Liquid served by waiter dropping one",
+        "Deletion",
+        "Remove a Roman numeral from a server.",
+        "WAITER loses I to give WATER, a liquid."
+      ],
+      [
+        "HUNTING",
+        "Pursuing game as thing about university and north gets confused",
+        "Anagram",
+        "Mix THING with two abbreviations.",
+        "THING + U + N rearranges to HUNTING, pursuing game."
+      ],
+      [
+        "ELDERLY",
+        "Old tree beside cathedral city losing its head",
+        "Charade",
+        "Shorten the name of a three-letter cathedral city after a tree.",
+        "ELDER + LY from ELY gives ELDERLY, old."
+      ],
+      [
+        "MACHINE",
+        "Engine from mechanic missing last cold, rebuilt",
+        "Anagram",
+        "Remove the final C before mixing the remaining letters.",
+        "MECHANIC loses its final C and rearranges to MACHINE, an engine."
+      ],
+      [
+        "CHILL",
+        "Cold start to climb on rising ground",
+        "Charade",
+        "Take one initial followed by a rise.",
+        "C from climb + HILL gives CHILL, cold."
+      ],
+      [
+        "ELITE",
+        "Select group found in the literature",
+        "Hidden word",
+        "Read consecutive letters in \u201cthe literature\u201d, ignoring spaces.",
+        "thE LITErature conceals ELITE, a select group."
+      ],
+      [
+        "DREAD",
+        "Fear of dead swallowing right",
+        "Container",
+        "Insert a directional abbreviation into a word meaning lifeless.",
+        "DEAD takes R after D to give DREAD, fear."
+      ],
+      [
+        "LOT",
+        "Fate of an auction item",
+        "Double definition",
+        "Think of destiny and a numbered group for sale.",
+        "A LOT is one\u2019s fate or an auction item."
+      ]
+    ]
+  }
+]
