@@ -1,0 +1,543 @@
+[
+  {
+    "grid": [
+      ".....#...",
+      ".#.#.#.#.",
+      ".........",
+      "####.#.#.",
+      ".........",
+      ".#.#.####",
+      ".........",
+      ".#.#.#.#.",
+      "...#....."
+    ],
+    "words": [
+      [
+        "ATTIC",
+        "Loft hidden in flat ticket",
+        "Hidden word",
+        "Read consecutive letters in \u201cflat ticket\u201d, ignoring spaces.",
+        "flAT TICket conceals ATTIC, a loft."
+      ],
+      [
+        "GET",
+        "Obtain some orange tea",
+        "Hidden word",
+        "Read consecutive letters in \u201corange tea\u201d, ignoring spaces.",
+        "oranGE Tea conceals GET, obtain."
+      ],
+      [
+        "MINIATURE",
+        "Tiny car with a true makeover",
+        "Charade",
+        "Join a familiar small car to A and a jumble of TRUE.",
+        "MINI + A + TURE from TRUE gives MINIATURE, tiny."
+      ],
+      [
+        "DISAPPEAR",
+        "Vanish as a pair sped off",
+        "Anagram",
+        "Rearrange A PAIR SPED as signalled by \u201coff\u201d.",
+        "A PAIR SPED rearranges to DISAPPEAR."
+      ],
+      [
+        "IRREGULAR",
+        "Uneven rural rig rebuilt with energy",
+        "Anagram",
+        "Mix RURAL RIG and the abbreviation for energy.",
+        "RURAL RIG + E rearranges to IRREGULAR, uneven."
+      ],
+      [
+        "EYE",
+        "Watch part of a needle",
+        "Double definition",
+        "One reading is a verb, the other takes thread.",
+        "To EYE is to watch. The EYE is the opening in a needle."
+      ],
+      [
+        "ENDED",
+        "Finished, hidden in extended play",
+        "Hidden word",
+        "Read consecutive letters in \u201cextended play\u201d, ignoring spaces.",
+        "extENDED play conceals ENDED, finished."
+      ],
+      [
+        "AIM",
+        "Goal of Mia coming back",
+        "Reversal",
+        "Read the name backwards.",
+        "MIA reversed gives AIM, a goal."
+      ],
+      [
+        "TEN",
+        "Number in written note",
+        "Hidden word",
+        "Read consecutive letters in \u201cwritten note\u201d, ignoring spaces.",
+        "writTEN note conceals TEN, a number."
+      ],
+      [
+        "CHAMPAGNE",
+        "Bubbly champ with a gent confused after losing time",
+        "Charade",
+        "Keep the informal word for champion. Mix A GENT without T and add the result.",
+        "CHAMP + AGNE from A GENT without T gives CHAMPAGNE, bubbly."
+      ],
+      [
+        "GAUGE",
+        "Measure or width of railway track",
+        "Double definition",
+        "Think of assessing a mood and the spacing of rails.",
+        "To GAUGE is to measure. Track GAUGE is the distance between the rails."
+      ],
+      [
+        "THEIR",
+        "Belonging to them over there, we hear",
+        "Homophone",
+        "Say the word pointing to a place aloud.",
+        "THERE sounds like THEIR, belonging to them."
+      ],
+      [
+        "DRIVE",
+        "Operate a car on a private road",
+        "Double definition",
+        "Think of steering and a path up to a house.",
+        "To DRIVE is to operate a car. A DRIVE is a private road to a house."
+      ],
+      [
+        "SURGE",
+        "Sudden rush as urges erupt",
+        "Anagram",
+        "Rearrange URGES as signalled by \u201cerupt\u201d.",
+        "URGES rearranges to SURGE."
+      ],
+      [
+        "LID",
+        "Cover concealed in solid gold",
+        "Hidden word",
+        "Read consecutive letters in \u201csolid gold\u201d, ignoring spaces.",
+        "soLID gold conceals LID, a cover."
+      ],
+      [
+        "RED",
+        "Colour reportedly read yesterday",
+        "Homophone",
+        "Use the past tense of read.",
+        "READ in the past tense sounds like RED, a colour."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".....#.....",
+      ".#.#.#.#.#.",
+      ".....#.....",
+      "##.#.#.#.#.",
+      "...#.......",
+      ".#########.",
+      ".......#...",
+      ".#.#.#.#.##",
+      ".....#.....",
+      ".#.#.#.#.#.",
+      ".....#....."
+    ],
+    "words": [
+      [
+        "BASIL",
+        "Herb in a basin losing its end for fifty",
+        "Charade",
+        "Replace the final letter of a bowl with a Roman numeral.",
+        "BASIN exchanges N for L to make BASIL, a herb."
+      ],
+      [
+        "ALBUM",
+        "Record of aluminium and a loafer",
+        "Charade",
+        "Combine a chemical symbol with a word for a lazy person.",
+        "AL + BUM gives ALBUM, a record."
+      ],
+      [
+        "DRAWN",
+        "Sketched or tied",
+        "Double definition",
+        "Think of an artist and a match with no winner.",
+        "DRAWN can mean sketched or tied on points."
+      ],
+      [
+        "GOODS",
+        "Merchandise from dogs running round a ring",
+        "Container",
+        "Shuffle DOGS around a round letter.",
+        "DOGS becomes GODS. Put O inside to get GOODS, merchandise."
+      ],
+      [
+        "ORE",
+        "Mineral in a forest",
+        "Hidden word",
+        "Read consecutive letters in \u201cforest\u201d, ignoring spaces.",
+        "fOREst conceals ORE, a mineral deposit."
+      ],
+      [
+        "DILEMMA",
+        "Predicament as mild Mae turns wild",
+        "Anagram",
+        "Rearrange MILD MAE as signalled by \u201cturns wild\u201d.",
+        "MILD MAE rearranges to DILEMMA."
+      ],
+      [
+        "GETAWAY",
+        "Escape to secure a route",
+        "Charade",
+        "Join a verb meaning obtain to an article and a road.",
+        "GET + A + WAY gives GETAWAY, an escape."
+      ],
+      [
+        "LEG",
+        "Stage in cycle gets shorter, partly",
+        "Hidden word",
+        "Read consecutive letters in \u201ccycle gets\u201d, ignoring spaces.",
+        "cycLE Gets conceals LEG, a stage of a journey."
+      ],
+      [
+        "NOBLE",
+        "Aristocrat hiding in casino, blessed with luck",
+        "Hidden word",
+        "Read consecutive letters in \u201ccasino, blessed\u201d, ignoring spaces.",
+        "casiNO, BLEssed conceals NOBLE, an aristocrat."
+      ],
+      [
+        "USUAL",
+        "Customary American university with a learner",
+        "Charade",
+        "Join a nationality abbreviation, a university abbreviation, an article and a driver\u2019s plate.",
+        "US + U + A + L gives USUAL, customary."
+      ],
+      [
+        "CHEAT",
+        "Swindle church, then tuck in",
+        "Charade",
+        "Join a church abbreviation to a verb meaning tuck in.",
+        "CH + EAT gives CHEAT, swindle."
+      ],
+      [
+        "SLANG",
+        "Informal language as glands swell without doctor initially",
+        "Anagram",
+        "Remove the first letter of doctor and mix the rest.",
+        "GLANDS minus D rearranges to SLANG, informal language."
+      ],
+      [
+        "BAD",
+        "Poor start for Britain as December begins",
+        "Initials",
+        "Look at the first letters of three consecutive words.",
+        "Britain As December gives BAD, poor."
+      ],
+      [
+        "SHARE",
+        "Portion of fish are frozen",
+        "Hidden word",
+        "Read consecutive letters in \u201cfish are\u201d, ignoring spaces.",
+        "fiSH ARE conceals SHARE, a portion."
+      ],
+      [
+        "LINED",
+        "Wrinkled or furnished with an inner layer",
+        "Double definition",
+        "Think of a face and a winter coat.",
+        "A LINED face has wrinkles. A LINED coat has an inner layer."
+      ],
+      [
+        "ANGEL",
+        "Heavenly messenger seen from a different angle",
+        "Anagram",
+        "Rearrange ANGLE as signalled by \u201cdifferent\u201d.",
+        "ANGLE rearranges to ANGEL."
+      ],
+      [
+        "BLOOM",
+        "Flower or flush of youth",
+        "Double definition",
+        "Think of a rose and a healthy complexion.",
+        "A BLOOM is a flower or the fresh appearance of youth."
+      ],
+      [
+        "MUSTANG",
+        "Wild horse has to come before a northern gale starts",
+        "Charade",
+        "Combine a word of obligation with three initials.",
+        "MUST + A N G from a northern gale gives MUSTANG, a wild horse."
+      ],
+      [
+        "ORGANIC",
+        "Natural product of organ and ice cut short",
+        "Charade",
+        "Join an instrument to a shortened frozen substance.",
+        "ORGAN + IC from ICE gives ORGANIC, natural."
+      ],
+      [
+        "TABLE",
+        "Put forward a piece of furniture",
+        "Double definition",
+        "Use the British parliamentary sense of the verb.",
+        "To TABLE a motion is to put it forward. A TABLE is furniture."
+      ],
+      [
+        "WHEAT",
+        "Grain from west with warmth",
+        "Charade",
+        "Join a compass direction to high temperature.",
+        "W + HEAT gives WHEAT, grain."
+      ],
+      [
+        "YOURS",
+        "Belonging to you, rosy U in disarray",
+        "Anagram",
+        "Rearrange ROSY U as signalled by \u201cin disarray\u201d.",
+        "ROSY U rearranges to YOURS."
+      ],
+      [
+        "LAURA",
+        "Girl with learner\u2019s air",
+        "Charade",
+        "Follow a learner\u2019s plate with a distinctive atmosphere.",
+        "L + AURA gives LAURA, a girl\u2019s name."
+      ],
+      [
+        "LOG",
+        "Record a piece of timber",
+        "Double definition",
+        "Think of a captain\u2019s record and fuel for a fire.",
+        "A LOG is a record or a piece of cut wood."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".......#.....",
+      ".#.#.#.#.#.#.",
+      ".......#.....",
+      ".#.#.###.#.#.",
+      ".......#.....",
+      "######.#.#.#.",
+      "...#.....#...",
+      ".#.#.#.######",
+      ".....#.......",
+      ".#.#.###.#.#.",
+      ".....#.......",
+      ".#.#.#.#.#.#.",
+      ".....#......."
+    ],
+    "words": [
+      [
+        "REFUSAL",
+        "Rejection of fuel as right is shifted",
+        "Anagram",
+        "Mix FUEL AS with the abbreviation for right.",
+        "FUEL AS + R rearranges to REFUSAL, rejection."
+      ],
+      [
+        "MEDIA",
+        "Press me for a day in Spain",
+        "Charade",
+        "Keep the pronoun and translate day into Spanish.",
+        "ME + DIA gives MEDIA, the press."
+      ],
+      [
+        "SWALLOW",
+        "Bird one might find hard to accept",
+        "Double definition",
+        "Think of a summer visitor and believing a story.",
+        "A SWALLOW is a bird. To SWALLOW a story is to accept it."
+      ],
+      [
+        "NOVEL",
+        "Fresh work of fiction",
+        "Double definition",
+        "One reading is an adjective and the other a book.",
+        "NOVEL means new or a work of fiction."
+      ],
+      [
+        "NATURAL",
+        "Gifted person in a turn, Al, surprisingly",
+        "Anagram",
+        "Rearrange A TURN, AL as signalled by \u201csurprisingly\u201d.",
+        "A TURN, AL rearranges to NATURAL."
+      ],
+      [
+        "RADAR",
+        "Detection system that reads the same on reflection",
+        "Reversal",
+        "Look for a five-letter palindrome used to locate aircraft.",
+        "RADAR detects objects using radio waves and reads identically backwards."
+      ],
+      [
+        "SUM",
+        "Total heard by some",
+        "Homophone",
+        "Say a word for an unspecified quantity.",
+        "SOME sounds like SUM, a total."
+      ],
+      [
+        "PEACH",
+        "Fruit for quiet individual",
+        "Charade",
+        "Put the musical sign for quiet before a word meaning every one separately.",
+        "P + EACH gives PEACH, a fruit."
+      ],
+      [
+        "DRY",
+        "Witty but lacking spirit, perhaps?",
+        "Double definition",
+        "Think of deadpan humour and abstinence.",
+        "DRY describes understated wit or being free of alcohol."
+      ],
+      [
+        "RENEW",
+        "Revive wren flying over east",
+        "Anagram",
+        "Mix the bird with a compass abbreviation.",
+        "WREN + E rearranges to RENEW, revive."
+      ],
+      [
+        "NEGLECT",
+        "Ignore confused gentle Conservative",
+        "Anagram",
+        "Mix GENTLE with a political abbreviation.",
+        "GENTLE + C gives NEGLECT when rearranged, ignore."
+      ],
+      [
+        "OFFER",
+        "Proposal to take off with royal initials",
+        "Charade",
+        "Join a word meaning away to the late Queen\u2019s royal cypher.",
+        "OFF (away) + ER (Elizabeth Regina) gives OFFER, a proposal."
+      ],
+      [
+        "SAMURAI",
+        "Warrior as a rum I brewed",
+        "Anagram",
+        "Rearrange AS A RUM I as signalled by \u201cbrewed\u201d.",
+        "AS A RUM I rearranges to SAMURAI."
+      ],
+      [
+        "SOLID",
+        "Firm idols in revolution",
+        "Anagram",
+        "Rearrange IDOLS as signalled by \u201cin revolution\u201d.",
+        "IDOLS rearranges to SOLID."
+      ],
+      [
+        "PRAIRIE",
+        "Grassland where pair wander with ire",
+        "Anagram",
+        "Rearrange both short words together.",
+        "PAIR + IRE rearranges to PRAIRIE, grassland."
+      ],
+      [
+        "RESIN",
+        "Sticky stuff in fires in winter",
+        "Hidden word",
+        "Read consecutive letters in \u201cfires in\u201d, ignoring spaces.",
+        "fiRES IN conceals RESIN, a sticky substance."
+      ],
+      [
+        "FEAST",
+        "Banquet for fellow from the Orient",
+        "Charade",
+        "Use a single letter for fellow and a direction.",
+        "F + EAST gives FEAST, a banquet."
+      ],
+      [
+        "SOLAR",
+        "Of the sun, as role changes without end of June",
+        "Anagram",
+        "Remove a final letter and rearrange the remaining five.",
+        "AS ROLE minus E gives AS ROL, rearranged to SOLAR, of the sun."
+      ],
+      [
+        "LOW",
+        "Depressed sound of cattle",
+        "Double definition",
+        "Consider mood and a noise from the farm.",
+        "LOW means depressed and is the sound of cattle."
+      ],
+      [
+        "MONARCH",
+        "Sovereign seen on Monday by a curved structure",
+        "Charade",
+        "Shorten a weekday and add a feature of a bridge.",
+        "MON + ARCH gives MONARCH, a sovereign."
+      ],
+      [
+        "DIVIDED",
+        "Split dividend losing last of coin",
+        "Deletion",
+        "Remove the letter ending coin from the financial payment.",
+        "DIVIDEND loses N to give DIVIDED, split."
+      ],
+      [
+        "ALLERGY",
+        "Reaction to gallery conversion",
+        "Anagram",
+        "Rearrange GALLERY as signalled by \u201cconversion\u201d.",
+        "GALLERY rearranges to ALLERGY."
+      ],
+      [
+        "LEARN",
+        "Pick up pound and make money",
+        "Charade",
+        "Use the currency symbol as a letter, then a verb for making money.",
+        "L (pound) + EARN gives LEARN, pick up knowledge."
+      ],
+      [
+        "SERIOUS",
+        "Grave issue involving right and old, all confused",
+        "Anagram",
+        "Mix ISSUE with the abbreviations for right and old.",
+        "ISSUE + R + O rearranges to SERIOUS, grave."
+      ],
+      [
+        "MINDFUL",
+        "Attentive as fun, mild chaos erupts",
+        "Anagram",
+        "Rearrange FUN, MILD as signalled by \u201cchaos erupts\u201d.",
+        "FUN, MILD rearranges to MINDFUL."
+      ],
+      [
+        "POWERED",
+        "Driven quietly over river and weed, wildly",
+        "Anagram",
+        "Mix the musical sign for quiet with O, R and WEED.",
+        "P + O + R + WEED rearranges to POWERED, driven."
+      ],
+      [
+        "GAMMA",
+        "Greek letter from game with mother, end of game lost",
+        "Charade",
+        "Drop the last letter of game and add an informal mother.",
+        "GAM + MA gives GAMMA, a Greek letter."
+      ],
+      [
+        "ERROR",
+        "Mistake in terror after losing its head",
+        "Deletion",
+        "Remove the opening letter of intense fear.",
+        "TERROR without T gives ERROR, a mistake."
+      ],
+      [
+        "TRIBE",
+        "Clan from rite involving bishop, all dancing",
+        "Anagram",
+        "Mix RITE with a chess abbreviation.",
+        "RITE + B rearranges to TRIBE, a clan."
+      ],
+      [
+        "SAP",
+        "Drain tree fluid",
+        "Double definition",
+        "One reading means to weaken, the other flows in a trunk.",
+        "To SAP is to drain strength. SAP is a plant fluid."
+      ]
+    ]
+  }
+]
