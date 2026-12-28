@@ -1,0 +1,543 @@
+[
+  {
+    "grid": [
+      ".........",
+      ".#.#.#.#.",
+      "...#.....",
+      "####.#.#.",
+      ".........",
+      ".#.#.####",
+      ".....#...",
+      ".#.#.#.#.",
+      "........."
+    ],
+    "words": [
+      [
+        "CATHEDRAL",
+        "Church as the lad\u2019s car loses son in collision",
+        "Anagram",
+        "Remove S from THE LAD\u2019S CAR and rearrange the rest.",
+        "THE LADS CAR minus S rearranges to CATHEDRAL, a church."
+      ],
+      [
+        "PAN",
+        "Cooking vessel hidden in a pantry",
+        "Hidden word",
+        "Read consecutive letters in \u201ca pantry\u201d, ignoring spaces.",
+        "a PANtry conceals PAN, a cooking vessel."
+      ],
+      [
+        "DYING",
+        "Fading sounds like colouring cloth",
+        "Homophone",
+        "Say a verb for changing fabric colour aloud.",
+        "DYEING sounds like DYING, fading."
+      ],
+      [
+        "AFTERNOON",
+        "Part of the day following midday",
+        "Charade",
+        "Join a word meaning following to a name for midday.",
+        "AFTER + NOON gives AFTERNOON, part of the day."
+      ],
+      [
+        "SLAIN",
+        "Killed when nails scattered",
+        "Anagram",
+        "Rearrange NAILS as signalled by \u201cscattered\u201d.",
+        "NAILS rearranges to SLAIN."
+      ],
+      [
+        "POT",
+        "Container on top turned round",
+        "Reversal",
+        "Read the summit backwards.",
+        "TOP reversed gives POT, a container."
+      ],
+      [
+        "EXTREMELY",
+        "Very far out, followed by edges of lovely",
+        "Charade",
+        "Join a word meaning far out to the first and last letters of lovely.",
+        "EXTREME + LY gives EXTREMELY, very."
+      ],
+      [
+        "CUP",
+        "Trophy or drinking vessel",
+        "Double definition",
+        "Think of a final and a saucer.",
+        "A CUP is a trophy or a drinking vessel."
+      ],
+      [
+        "TON",
+        "Heavy weight hidden in stone",
+        "Hidden word",
+        "Read consecutive letters in \u201cstone\u201d, ignoring spaces.",
+        "sTONe conceals TON, a heavy weight."
+      ],
+      [
+        "ENDURANCE",
+        "Stamina as dance rune changes",
+        "Anagram",
+        "Rearrange DANCE RUNE as signalled by \u201cchanges\u201d.",
+        "DANCE RUNE rearranges to ENDURANCE."
+      ],
+      [
+        "RHINO",
+        "Animal concealed in answer, hi, no!",
+        "Hidden word",
+        "Read consecutive letters in \u201canswer, hi, no\u201d, ignoring spaces.",
+        "answeR, HI, NO conceals RHINO, a horned animal."
+      ],
+      [
+        "LOGIN",
+        "Sign-in name from record and opposite of out",
+        "Charade",
+        "Combine a written record and a preposition.",
+        "LOG + IN gives LOGIN, a sign-in name."
+      ],
+      [
+        "AISLE",
+        "Passage in church sounds like an island",
+        "Homophone",
+        "Say a short word for an island aloud.",
+        "ISLE sounds like AISLE, a passage between seats."
+      ],
+      [
+        "TOAST",
+        "Brown bread or raise a glass to",
+        "Double definition",
+        "Think of a breakfast task and a celebration.",
+        "To TOAST bread is to brown it. To TOAST someone is to drink in their honour."
+      ],
+      [
+        "PIE",
+        "Pastry dish found in magpie\u2019s nest",
+        "Hidden word",
+        "Read consecutive letters in \u201cmagpie\u2019s nest\u201d, ignoring spaces.",
+        "magPIE\u2019s nest conceals PIE, a pastry dish."
+      ],
+      [
+        "TOY",
+        "Plaything hidden in soft oysters",
+        "Hidden word",
+        "Read consecutive letters in \u201csoft oysters\u201d, ignoring spaces.",
+        "sofT OYsters conceals TOY, a plaything."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".....#.....",
+      ".#.#.#.#.#.",
+      ".....#.....",
+      ".#.#.###.##",
+      ".......#...",
+      ".###.#.###.",
+      "...#.......",
+      "##.###.#.#.",
+      ".....#.....",
+      ".#.#.#.#.#.",
+      ".....#....."
+    ],
+    "words": [
+      [
+        "THUMB",
+        "Hitch a lift with a digit",
+        "Double definition",
+        "Think of a roadside gesture and a hand.",
+        "To THUMB a lift is to hitch one. A THUMB is a digit."
+      ],
+      [
+        "OCCUR",
+        "Happen in old cricket club by ancient city",
+        "Charade",
+        "Use abbreviations for old and cricket club, then a city of Mesopotamia.",
+        "O + CC + UR gives OCCUR, happen."
+      ],
+      [
+        "OXIDE",
+        "Compound of beast and strange die",
+        "Charade",
+        "Join a farm animal to three shuffled letters.",
+        "OX + IDE from DIE gives OXIDE, a compound with oxygen."
+      ],
+      [
+        "LYING",
+        "Reclining and telling fibs",
+        "Double definition",
+        "Think of a sofa and a dishonest answer.",
+        "LYING can mean reclining or telling untruths."
+      ],
+      [
+        "BREAKER",
+        "Wave after pause with late Queen\u2019s initials",
+        "Charade",
+        "Follow a pause with Elizabeth Regina\u2019s initials.",
+        "BREAK + ER gives BREAKER, a wave."
+      ],
+      [
+        "BIB",
+        "Baby\u2019s protective wear initially brought into breakfast",
+        "Initials",
+        "Read three first letters in succession.",
+        "Brought Into Breakfast gives BIB, worn at mealtimes."
+      ],
+      [
+        "EAR",
+        "Listener getting some clear advice",
+        "Hidden word",
+        "Read consecutive letters in \u201cclear advice\u201d, ignoring spaces.",
+        "clEAR advice conceals EAR, a listener."
+      ],
+      [
+        "PLATEAU",
+        "Level ground where plate meets gold, chemically",
+        "Charade",
+        "Join a dish to the chemical symbol for gold.",
+        "PLATE + AU gives PLATEAU, elevated level ground."
+      ],
+      [
+        "DOUBT",
+        "Question raised by opening of debate and bout in turmoil",
+        "Charade",
+        "Take an initial and shuffle BOUT.",
+        "D + OUBT from BOUT gives DOUBT, question."
+      ],
+      [
+        "TREAD",
+        "Step as trade shifts",
+        "Anagram",
+        "Rearrange TRADE as signalled by \u201cshifts\u201d.",
+        "TRADE rearranges to TREAD."
+      ],
+      [
+        "DODGE",
+        "Avoid a cunning trick",
+        "Double definition",
+        "Think of evasion and a clever scheme.",
+        "To DODGE is to avoid. A DODGE is a trick."
+      ],
+      [
+        "RATED",
+        "Judged a rodent by editor",
+        "Charade",
+        "Join a rodent and a shortened newspaper job title.",
+        "RAT + ED gives RATED, judged."
+      ],
+      [
+        "TROUBLE",
+        "Bother about blue rot spreading",
+        "Anagram",
+        "Rearrange BLUE ROT as signalled by \u201cspreading\u201d.",
+        "BLUE ROT rearranges to TROUBLE."
+      ],
+      [
+        "UNITE",
+        "Join when a unit gets energy",
+        "Charade",
+        "Use UNIT and the symbol for energy.",
+        "UNIT + E gives UNITE, join."
+      ],
+      [
+        "BREAKUP",
+        "Separation as pause precedes university principal\u2019s introduction",
+        "Charade",
+        "Combine a pause, a university abbreviation and a first letter.",
+        "BREAK + U + P from principal gives BREAKUP, separation."
+      ],
+      [
+        "OIL",
+        "Lubricant inside foil",
+        "Hidden word",
+        "Read consecutive letters in \u201cfoil\u201d, ignoring spaces.",
+        "fOIL conceals OIL, a lubricant."
+      ],
+      [
+        "CLIMB",
+        "Ascend cold branch",
+        "Charade",
+        "Put a temperature abbreviation before a branch of a tree.",
+        "C + LIMB gives CLIMB, ascend."
+      ],
+      [
+        "RUG",
+        "Floor covering in drugstore",
+        "Hidden word",
+        "Read consecutive letters in \u201cdrugstore\u201d, ignoring spaces.",
+        "dRUGstore conceals RUG, a floor covering."
+      ],
+      [
+        "REACTOR",
+        "Nuclear device creator redesigned",
+        "Anagram",
+        "Rearrange CREATOR as signalled by \u201credesigned\u201d.",
+        "CREATOR rearranges to REACTOR."
+      ],
+      [
+        "BOUNDED",
+        "Leapt or set limits to",
+        "Double definition",
+        "Think of a deer jumping and a fence marking a limit.",
+        "BOUNDED means leapt or formed the limits of."
+      ],
+      [
+        "ROUND",
+        "Circular order of drinks",
+        "Double definition",
+        "Think of shape and a pub order.",
+        "ROUND means circular or drinks bought for a group."
+      ],
+      [
+        "EVENT",
+        "Occasion for opening of exhibition and outlet",
+        "Charade",
+        "Follow a first letter with an outlet.",
+        "E from exhibition + VENT gives EVENT, an occasion."
+      ],
+      [
+        "DAD",
+        "Father initially delivers a doll",
+        "Initials",
+        "Look at the starts of three words.",
+        "Delivers A Doll gives DAD, father."
+      ],
+      [
+        "TOE",
+        "Digit concealed in potato eyes",
+        "Hidden word",
+        "Read consecutive letters in \u201cpotato eyes\u201d, ignoring spaces.",
+        "potaTO Eyes conceals TOE, a digit."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".....#.......",
+      ".#.#.#.#.#.#.",
+      ".......#.....",
+      ".#.#.###.#.#.",
+      ".....#.......",
+      "####.#.###.#.",
+      "...#.....#...",
+      ".#.###.#.####",
+      ".......#.....",
+      ".#.#.###.#.#.",
+      ".....#.......",
+      ".#.#.#.#.#.#.",
+      ".......#....."
+    ],
+    "words": [
+      [
+        "CHINA",
+        "Crockery from country in the East",
+        "Double definition",
+        "Think of porcelain and a nation.",
+        "CHINA is porcelain or the country China."
+      ],
+      [
+        "INSPIRE",
+        "Encourage fashionable church feature",
+        "Charade",
+        "Join a word meaning fashionable to a church landmark.",
+        "IN + SPIRE gives INSPIRE, encourage."
+      ],
+      [
+        "EXECUTE",
+        "Carry out executive\u2019s first four, then cute without its head",
+        "Charade",
+        "Use the first four letters of executive followed by a shortened adjective.",
+        "EXEC + UTE from CUTE gives EXECUTE, carry out."
+      ],
+      [
+        "UPPER",
+        "Higher part of a shoe",
+        "Double definition",
+        "Think of relative position and footwear.",
+        "UPPER means higher and is the part of a shoe above the sole."
+      ],
+      [
+        "SHEET",
+        "Page these characters in a different order",
+        "Anagram",
+        "Rearrange THESE as signalled by \u201cin a different order\u201d.",
+        "THESE rearranges to SHEET."
+      ],
+      [
+        "BELIEVE",
+        "Accept as true that bee flies round live broadcast",
+        "Container",
+        "Put a shuffled four-letter word inside an insect.",
+        "BEE takes LIEV from LIVE after BE to form BELIEVE, accept as true."
+      ],
+      [
+        "MAN",
+        "Staff member of the human race",
+        "Double definition",
+        "Read the first word as a verb meaning provide personnel.",
+        "To MAN a desk is to staff it. A MAN is a human being."
+      ],
+      [
+        "CLOUD",
+        "Obscure cold front with noisy following",
+        "Charade",
+        "Use the opening of cold followed by an adjective meaning noisy.",
+        "C + LOUD gives CLOUD, obscure."
+      ],
+      [
+        "SET",
+        "Fixed collection",
+        "Double definition",
+        "Think of a price and a group of matching pieces.",
+        "SET means fixed or a collection."
+      ],
+      [
+        "NETWORK",
+        "System of connections that make a profit and function",
+        "Charade",
+        "Join a verb for earning after deductions to a verb for functioning.",
+        "NET + WORK gives NETWORK, a system of connections."
+      ],
+      [
+        "BASES",
+        "Foundations for military installations",
+        "Double definition",
+        "Think of supporting structures and places where troops are stationed.",
+        "BASES are foundations or military stations."
+      ],
+      [
+        "EXILE",
+        "Banish former partner to French island",
+        "Charade",
+        "Use a former partner followed by the French word for island.",
+        "EX + ILE gives EXILE, banish."
+      ],
+      [
+        "DOORWAY",
+        "Entrance to party or course of action",
+        "Charade",
+        "Join a party, a conjunction and a route.",
+        "DO + OR + WAY gives DOORWAY, an entrance."
+      ],
+      [
+        "SEGMENT",
+        "Section of men gets upset",
+        "Anagram",
+        "Rearrange MEN GETS as signalled by \u201cupset\u201d.",
+        "MEN GETS rearranges to SEGMENT."
+      ],
+      [
+        "SERVE",
+        "Wait on someone or start a tennis point",
+        "Double definition",
+        "Think of a waiter and a tennis player.",
+        "To SERVE is to wait on someone or start a point at tennis."
+      ],
+      [
+        "CHESS",
+        "Game in matches suspended briefly",
+        "Hidden word",
+        "Read consecutive letters in \u201cmatches suspended\u201d, ignoring spaces.",
+        "matCHES Suspended conceals CHESS, a board game."
+      ],
+      [
+        "IRENE",
+        "Woman in dire need",
+        "Hidden word",
+        "Read consecutive letters in \u201cdire need\u201d, ignoring spaces.",
+        "dIRE NEed conceals IRENE, a woman\u2019s name."
+      ],
+      [
+        "AQUATIC",
+        "Living in water, a question briefly followed by a twitch",
+        "Charade",
+        "Place the two-letter abbreviation for question between two articles, then add a spasm.",
+        "A + QU + A + TIC gives AQUATIC, living in water."
+      ],
+      [
+        "ICE",
+        "Diamonds from police losing first half",
+        "Deletion",
+        "Halve the word for a law enforcement body.",
+        "POLICE without POL leaves ICE, slang for diamonds."
+      ],
+      [
+        "SKULL",
+        "Brain case from small cull, we hear",
+        "Charade",
+        "Use a size abbreviation followed by a soundalike of cull.",
+        "S + KULL (sound of cull) gives SKULL, the case protecting the brain."
+      ],
+      [
+        "IMPRESS",
+        "Make an impact on one million journalists",
+        "Charade",
+        "Use a Roman one, an abbreviation for million and the collective term for journalists.",
+        "I + M + PRESS gives IMPRESS, make an impact on."
+      ],
+      [
+        "EARNEST",
+        "Serious fellow heard in Wilde\u2019s comedy",
+        "Homophone",
+        "Listen to the name assumed by Jack Worthing.",
+        "ERNEST sounds like EARNEST, serious."
+      ],
+      [
+        "BROCK",
+        "Badger British stone",
+        "Charade",
+        "Use a nationality abbreviation and a large stone.",
+        "B + ROCK gives BROCK, a badger."
+      ],
+      [
+        "MANNERS",
+        "Etiquette of man with rents unsettled, time lost",
+        "Charade",
+        "Mix RENTS without T after a fellow.",
+        "MAN + NERS from RENTS minus T gives MANNERS, etiquette."
+      ],
+      [
+        "NOTHING",
+        "Zero negative response to object",
+        "Charade",
+        "Combine a refusal with an object.",
+        "NO + THING gives NOTHING, zero."
+      ],
+      [
+        "DUBIOUS",
+        "Questionable bid, sou and university in dispute",
+        "Anagram",
+        "Mix BID and SOU with the abbreviation for university.",
+        "BID + SOU + U rearranges to DUBIOUS, questionable."
+      ],
+      [
+        "OBESE",
+        "Very overweight, old, with bees buzzing",
+        "Charade",
+        "Use an abbreviation for old before a swarm of four letters.",
+        "O + BESE from BEES gives OBESE, very overweight."
+      ],
+      [
+        "SEWER",
+        "Drain made by one stitching?",
+        "Double definition",
+        "One sense is a waste pipe, the other someone using a needle.",
+        "A SEWER carries waste. A SEWER can also be someone who sews."
+      ],
+      [
+        "STYLE",
+        "Fashion as lets swirl around end of day",
+        "Container",
+        "Mix LETS and put a final letter inside.",
+        "STLE from LETS holds Y from day after ST for STYLE, fashion."
+      ],
+      [
+        "DOT",
+        "Point of departure on time initially",
+        "Initials",
+        "Take the heads of the three words before initially.",
+        "Departure On Time gives DOT, a point."
+      ]
+    ]
+  }
+]
