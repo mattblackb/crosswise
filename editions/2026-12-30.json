@@ -1,0 +1,543 @@
+[
+  {
+    "grid": [
+      "...#.....",
+      ".#.#.#.#.",
+      ".........",
+      "####.#.#.",
+      ".........",
+      ".#.#.####",
+      ".........",
+      ".#.#.#.#.",
+      ".....#..."
+    ],
+    "words": [
+      [
+        "SAG",
+        "Droop as gas goes backwards",
+        "Reversal",
+        "Read the fuel word from right to left.",
+        "GAS reversed gives SAG, meaning droop."
+      ],
+      [
+        "IDEAL",
+        "Perfect deal after one",
+        "Charade",
+        "Put the Roman numeral for one before DEAL.",
+        "I + DEAL gives IDEAL, meaning perfect."
+      ],
+      [
+        "AESTHETIC",
+        "Artistic set I teach in disarray",
+        "Anagram",
+        "Rearrange SET I TEACH as signalled by \u201cin disarray\u201d.",
+        "SET I TEACH rearranges to AESTHETIC."
+      ],
+      [
+        "RASPBERRY",
+        "Fruit from a coarse file and a small juicy fruit",
+        "Charade",
+        "Join a rough file to a fruit such as a currant.",
+        "A RASP is a coarse file. Add BERRY for RASPBERRY, the fruit."
+      ],
+      [
+        "IDENTICAL",
+        "Exactly alike when I can edit left in a muddle",
+        "Anagram",
+        "Mix I CAN EDIT with the abbreviation for left.",
+        "I CAN EDIT + L (left) rearranges to IDENTICAL, exactly alike."
+      ],
+      [
+        "NAKED",
+        "Bare in a snake den",
+        "Hidden word",
+        "Read consecutive letters in \u201csnake den\u201d, ignoring spaces.",
+        "SNAKE DEN conceals NAKED, bare."
+      ],
+      [
+        "TAP",
+        "Water fitting or light knock",
+        "Double definition",
+        "Think plumbing and gentle blows.",
+        "A TAP controls water and a tap is a light knock."
+      ],
+      [
+        "SEA",
+        "Ocean concealed in loose ash",
+        "Hidden word",
+        "Read consecutive letters in \u201cloose ash\u201d, ignoring spaces.",
+        "LOOSE ASH conceals SEA, an ocean."
+      ],
+      [
+        "GAS",
+        "Fuel found in big asparagus",
+        "Hidden word",
+        "Read consecutive letters in \u201cbig asparagus\u201d, ignoring spaces.",
+        "BIG ASPARAGUS conceals GAS, a fuel."
+      ],
+      [
+        "INHABITED",
+        "Occupied by fashionable nun\u2019s outfit and editor",
+        "Charade",
+        "Join a word for fashionable, a nun\u2019s clothing and a short form of editor.",
+        "IN (fashionable) + HABIT (nun\u2019s outfit) + ED (editor) gives INHABITED, meaning occupied."
+      ],
+      [
+        "ENTER",
+        "Go in and register for a race",
+        "Double definition",
+        "Think of crossing a threshold and signing up.",
+        "To ENTER is to go in or to register for a race."
+      ],
+      [
+        "LUCKY",
+        "Fortunate, as revealed by a plucky team",
+        "Hidden word",
+        "Read consecutive letters in \u201ca plucky team\u201d, ignoring spaces.",
+        "A PLUCKY TEAM conceals LUCKY, fortunate."
+      ],
+      [
+        "REIGN",
+        "Rule heard in a downpour",
+        "Homophone",
+        "Say a word for wet weather aloud.",
+        "REIGN (rule) sounds like rain."
+      ],
+      [
+        "SPEAK",
+        "Talk of southern mountain top",
+        "Charade",
+        "Put the abbreviation for southern before a summit.",
+        "S + PEAK gives SPEAK, meaning talk."
+      ],
+      [
+        "COT",
+        "Small bed hidden in apricot jam",
+        "Hidden word",
+        "Read consecutive letters in \u201capricot jam\u201d, ignoring spaces.",
+        "APRICOT JAM conceals COT, a small bed."
+      ],
+      [
+        "LIP",
+        "Cheek or part of the mouth",
+        "Double definition",
+        "The first meaning is impudence.",
+        "LIP means cheek or impudence and is also part of the mouth."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".......#...",
+      ".#.#.#.#.#.",
+      ".......#...",
+      "##.#.###.#.",
+      "...#.......",
+      ".###.#.###.",
+      ".......#...",
+      ".#.###.#.##",
+      "...#.......",
+      ".#.#.#.#.#.",
+      "...#......."
+    ],
+    "words": [
+      [
+        "FOUNDER",
+        "Establisher of a business to sink",
+        "Double definition",
+        "Read the first four words as a noun phrase and the last two as a verb.",
+        "A FOUNDER starts a business. To founder is to sink."
+      ],
+      [
+        "PAD",
+        "Cushion in a bachelor\u2019s flat",
+        "Double definition",
+        "Think of a soft support and an informal name for a home.",
+        "A PAD is a cushion or, informally, a flat."
+      ],
+      [
+        "TRAINED",
+        "Taught to start trading before it poured",
+        "Charade",
+        "Take the first letter of trading, then a verb for wet weather.",
+        "T + RAINED (poured) gives TRAINED, meaning taught."
+      ],
+      [
+        "INN",
+        "Pub reportedly fashionable",
+        "Homophone",
+        "Say a short word meaning fashionable.",
+        "INN (pub) sounds like in (fashionable)."
+      ],
+      [
+        "ACE",
+        "Expert pilot concealed in space",
+        "Hidden word",
+        "Read consecutive letters in \u201cspace\u201d, ignoring spaces.",
+        "SPACE conceals ACE, an expert pilot."
+      ],
+      [
+        "SUPREME",
+        "Highest power with me sure to change",
+        "Anagram",
+        "Combine the abbreviation for power with ME SURE and shuffle.",
+        "P (power) + ME SURE rearranges to SUPREME, meaning highest."
+      ],
+      [
+        "ANALYST",
+        "Data specialist confused by salty Ian without one",
+        "Anagram",
+        "Remove Roman one from SALTY IAN and shuffle.",
+        "SALTY IAN minus I rearranges to ANALYST, a data specialist."
+      ],
+      [
+        "BUN",
+        "Roll of hair or bread",
+        "Double definition",
+        "Look for a hairstyle and a bakery item.",
+        "A BUN is a roll of hair or a bread roll."
+      ],
+      [
+        "NUT",
+        "Enthusiast turning barrel over",
+        "Reversal",
+        "Read a large cask backwards.",
+        "TUN (barrel) reversed gives NUT, an enthusiast."
+      ],
+      [
+        "THINNER",
+        "Less stout solvent",
+        "Double definition",
+        "Read this as a comparison followed by a paint product.",
+        "THINNER means less stout and is a solvent for paint."
+      ],
+      [
+        "TAR",
+        "Rodent turned up for sailor",
+        "Reversal",
+        "Read a three-letter rodent upwards.",
+        "RAT reversed gives TAR, a sailor."
+      ],
+      [
+        "PATTERN",
+        "Design a light touch followed by seabird",
+        "Charade",
+        "Join a gentle stroke to a seabird.",
+        "PAT + TERN gives PATTERN, a design."
+      ],
+      [
+        "FAT",
+        "Plump, initially, from afternoon teas",
+        "Initial letters",
+        "Read the initials of the last three words.",
+        "From Afternoon Teas gives FAT, meaning plump."
+      ],
+      [
+        "USAGE",
+        "Custom of American married to time",
+        "Charade",
+        "Put a two-letter abbreviation for American before a period of time.",
+        "US + AGE gives USAGE, a custom."
+      ],
+      [
+        "DYNASTY",
+        "Ruling family from day gutted and nasty",
+        "Charade",
+        "Keep the outside letters of DAY and append NASTY.",
+        "DY + NASTY gives DYNASTY, a ruling family."
+      ],
+      [
+        "RID",
+        "Free ride cut short",
+        "Deletion",
+        "Drop the final letter of the last noun.",
+        "RIDE without E gives RID, meaning free."
+      ],
+      [
+        "PRIDE",
+        "Lions collectively show self-esteem",
+        "Double definition",
+        "Think of a collective noun and a feeling.",
+        "PRIDE is a group of lions or self-esteem."
+      ],
+      [
+        "DUNGEON",
+        "Prison gun done over",
+        "Anagram",
+        "Rearrange GUN DONE as signalled by \u201cover\u201d.",
+        "GUN DONE rearranges to DUNGEON."
+      ],
+      [
+        "AGAINST",
+        "Opposed to a profit on street",
+        "Charade",
+        "Follow A with a profit and the abbreviation for street.",
+        "A + GAIN + ST gives AGAINST, meaning opposed to."
+      ],
+      [
+        "PATRIOT",
+        "Lover of country quiet at scene of violent disorder",
+        "Charade",
+        "Put the musical sign for quiet before AT and a violent disturbance.",
+        "P + AT + RIOT gives PATRIOT, a lover of country."
+      ],
+      [
+        "ALTER",
+        "Change later broadcast",
+        "Anagram",
+        "Rearrange LATER as signalled by \u201cbroadcast\u201d.",
+        "LATER rearranges to ALTER."
+      ],
+      [
+        "BINGE",
+        "Spree as being tipsy",
+        "Anagram",
+        "Rearrange BEING as signalled by \u201ctipsy\u201d.",
+        "BEING rearranges to BINGE."
+      ],
+      [
+        "TOP",
+        "Spinning toy at summit",
+        "Double definition",
+        "Think of a toy and a high point.",
+        "A TOP is a spinning toy or a summit."
+      ],
+      [
+        "RAN",
+        "Managed or raced on foot",
+        "Double definition",
+        "Think of directing a business and competing on a track.",
+        "RAN means managed or raced on foot."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".....#.......",
+      ".#.#.#.#.#.#.",
+      ".......#.....",
+      ".#.#.###.#.#.",
+      ".....#.......",
+      "##.###.#.###.",
+      "...#.....#...",
+      ".###.#.###.##",
+      ".......#.....",
+      ".#.#.###.#.#.",
+      ".....#.......",
+      ".#.#.#.#.#.#.",
+      ".......#....."
+    ],
+    "words": [
+      [
+        "MACRO",
+        "Computer routine mother and black bird cut short",
+        "Charade",
+        "Follow a familiar name for mother with a bird missing its tail.",
+        "MA + CRO(W) gives MACRO, a computer routine."
+      ],
+      [
+        "ATTRACT",
+        "Draw at length of prose",
+        "Charade",
+        "Follow AT with a pamphlet.",
+        "AT + TRACT gives ATTRACT, meaning draw."
+      ],
+      [
+        "GENUINE",
+        "Real engine rebuilt around university",
+        "Container",
+        "Rearrange ENGINE and put the abbreviation for university inside.",
+        "GENINE from ENGINE surrounds U to give GENUINE, real."
+      ],
+      [
+        "EMPTY",
+        "Vacant territory\u2019s borders following European politician",
+        "Charade",
+        "Start with the abbreviation for European and a Westminster representative, then the edges of territory.",
+        "E + MP + TY (edges of territory) gives EMPTY, vacant."
+      ],
+      [
+        "TRUCE",
+        "Ceasefire when true admits Conservative",
+        "Container",
+        "Put the abbreviation for Conservative inside TRUE.",
+        "TRU(C)E gives TRUCE, a ceasefire."
+      ],
+      [
+        "BUFFALO",
+        "Bison enthusiast with a cry of surprise",
+        "Charade",
+        "Join a keen fan, A and an old exclamation.",
+        "BUFF + A + LO gives BUFFALO, a bison."
+      ],
+      [
+        "HIT",
+        "Success found in which item",
+        "Hidden word",
+        "Read consecutive letters in \u201cwhich item\u201d, ignoring spaces.",
+        "WHICH ITEM conceals HIT, a success."
+      ],
+      [
+        "EARTH",
+        "Ground the air disturbed after losing one",
+        "Anagram",
+        "Remove Roman one from THE AIR and mix the rest.",
+        "THE AIR minus I rearranges to EARTH, ground."
+      ],
+      [
+        "OLD",
+        "Aged gold stripped of its first letter",
+        "Deletion",
+        "Remove the opening letter of a precious metal.",
+        "GOLD loses G to leave OLD, aged."
+      ],
+      [
+        "ARTICLE",
+        "Piece of writing on skill and frozen water swallowing pound",
+        "Container",
+        "Follow a creative skill with frozen water enclosing the symbol for a pound in weight.",
+        "ART + IC(L)E gives ARTICLE, a piece of writing."
+      ],
+      [
+        "CLIFF",
+        "Precipice about lake, one very loud",
+        "Charade",
+        "Combine abbreviations for circa and lake with Roman one and a musical marking.",
+        "C + L + I + FF (fortissimo) gives CLIFF, a precipice."
+      ],
+      [
+        "INNER",
+        "Private dinner without starter",
+        "Deletion",
+        "Drop the first letter of a meal.",
+        "DINNER without D gives INNER, private."
+      ],
+      [
+        "ABILITY",
+        "Talent for financial obligation less fifty-one",
+        "Deletion",
+        "Remove the Roman numeral for fifty-one from a financial obligation.",
+        "LIABILITY without LI gives ABILITY, talent."
+      ],
+      [
+        "GREATER",
+        "Larger kitchen utensil holding last of cheese",
+        "Container",
+        "Insert the final letter of cheese into a shredding tool.",
+        "GR(E)ATER puts E in GRATER to give GREATER, larger."
+      ],
+      [
+        "DONOR",
+        "Benefactor to put on gold",
+        "Charade",
+        "Combine a verb meaning put on with heraldic gold.",
+        "DON + OR gives DONOR, a benefactor."
+      ],
+      [
+        "MIGHT",
+        "Power that could be expressed by \u201cmay\u201d",
+        "Double definition",
+        "Look for strength and a verb indicating possibility.",
+        "MIGHT is power and can replace \u201cmay\u201d to express possibility."
+      ],
+      [
+        "CONSULT",
+        "Seek advice from prisoner replacing fashionable opening of insult",
+        "Substitution",
+        "Replace the two-letter word for fashionable at the start of INSULT with a prisoner.",
+        "Replace IN in INSULT with CON to get CONSULT, seek advice from."
+      ],
+      [
+        "OLIVE",
+        "Fruit I love stewed",
+        "Anagram",
+        "Rearrange I LOVE as signalled by \u201cstewed\u201d.",
+        "I LOVE rearranges to OLIVE."
+      ],
+      [
+        "ALE",
+        "Drink served in formal evening wear",
+        "Hidden word",
+        "Read consecutive letters in \u201cformal evening\u201d, ignoring spaces.",
+        "FORMAL EVENING conceals ALE, a drink."
+      ],
+      [
+        "TWELFTH",
+        "Last in a dozen, two briefly followed by sprite and Thursday\u2019s opening pair",
+        "Charade",
+        "Shorten TWO by one letter and append a sprite and the first two letters of Thursday.",
+        "TW + ELF + TH gives TWELFTH, last in a dozen."
+      ],
+      [
+        "ALPHA",
+        "Greek character in local pharmacy",
+        "Hidden word",
+        "Read consecutive letters in \u201clocal pharmacy\u201d, ignoring spaces.",
+        "LOCAL PHARMACY conceals ALPHA, the first Greek letter."
+      ],
+      [
+        "THYROID",
+        "Gland affected by hot, dry air lacking a right",
+        "Anagram",
+        "Remove A and R from HOT DRY AIR and shuffle.",
+        "HOT DRY AIR minus A and R (right) rearranges to THYROID, a gland."
+      ],
+      [
+        "BORNE",
+        "Carried in airborne craft",
+        "Hidden word",
+        "Read consecutive letters in \u201cairborne craft\u201d, ignoring spaces.",
+        "AIRBORNE CRAFT conceals BORNE, carried."
+      ],
+      [
+        "HEATING",
+        "Warming food consumption after start of holiday",
+        "Charade",
+        "Start with the first of holiday and add a word for consuming food.",
+        "H + EATING gives HEATING, warming."
+      ],
+      [
+        "EXCERPT",
+        "Extract from former partner, about queen and part",
+        "Charade",
+        "Follow a former partner with abbreviations for circa, Queen Elizabeth and part.",
+        "EX + C + ER + PT gives EXCERPT, an extract."
+      ],
+      [
+        "OPINION",
+        "View ring with small mechanical gear",
+        "Charade",
+        "Use the shape of a ring followed by a small gear.",
+        "O + PINION gives OPINION, a view."
+      ],
+      [
+        "TENSE",
+        "Strained time in grammar",
+        "Double definition",
+        "Think of taut muscles and verb forms.",
+        "TENSE means strained and is a grammatical category expressing time."
+      ],
+      [
+        "CRIED",
+        "Wept when cold and tired out without time",
+        "Anagram",
+        "Follow the abbreviation for cold with a rearrangement of TIRED minus T.",
+        "C + RIED (TIRED minus T, rearranged) gives CRIED, wept."
+      ],
+      [
+        "FLYER",
+        "Leaflet for someone taking a plane",
+        "Double definition",
+        "Think publicity and aviation.",
+        "A FLYER is a leaflet or someone travelling by air."
+      ],
+      [
+        "AIR",
+        "Broadcast tune",
+        "Double definition",
+        "Read the first word as a verb and the second as a noun.",
+        "To AIR is to broadcast. An air is a tune."
+      ]
+    ]
+  }
+]
