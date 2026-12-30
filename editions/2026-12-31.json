@@ -1,0 +1,543 @@
+[
+  {
+    "grid": [
+      ".....#...",
+      ".#.#.#.#.",
+      ".....#...",
+      ".###.#.#.",
+      ".........",
+      ".#.#.###.",
+      "...#.....",
+      ".#.#.#.#.",
+      "...#....."
+    ],
+    "words": [
+      [
+        "UNFIT",
+        "Unsuitable if nut is cracked",
+        "Anagram",
+        "Rearrange IF NUT as signalled by \u201ccracked\u201d.",
+        "IF NUT rearranges to UNFIT."
+      ],
+      [
+        "ADD",
+        "Total up, hidden in address",
+        "Hidden word",
+        "Read consecutive letters in \u201caddress\u201d, ignoring spaces.",
+        "ADDRESS conceals ADD, to total up."
+      ],
+      [
+        "PANEL",
+        "Board from wrecked plane",
+        "Anagram",
+        "Rearrange PLANE as signalled by \u201cwrecked\u201d.",
+        "PLANE rearranges to PANEL."
+      ],
+      [
+        "BUS",
+        "Vehicle hidden in a busy street",
+        "Hidden word",
+        "Read consecutive letters in \u201ca busy street\u201d, ignoring spaces.",
+        "A BUSY STREET conceals BUS, a vehicle."
+      ],
+      [
+        "PORTRAYAL",
+        "Depiction of harbour by beam of light and Albert briefly",
+        "Charade",
+        "Join a harbour, a beam and a short form of Albert.",
+        "PORT + RAY + AL gives PORTRAYAL, a depiction."
+      ],
+      [
+        "LAG",
+        "Fall behind a former prisoner",
+        "Double definition",
+        "Think of trailing and a slang term for a convict.",
+        "To LAG is to fall behind. An old lag is a former prisoner."
+      ],
+      [
+        "NEEDS",
+        "Requires seed scattered with nitrogen",
+        "Anagram",
+        "Mix SEED with the chemical symbol for nitrogen.",
+        "SEED + N rearranges to NEEDS, meaning requires."
+      ],
+      [
+        "RAT",
+        "Rodent from tar spelt backwards",
+        "Reversal",
+        "Read TAR from right to left.",
+        "TAR reversed gives RAT, a rodent."
+      ],
+      [
+        "EDGED",
+        "Bordered by hedge dropping its head and adding daughter",
+        "Charade",
+        "Drop the first letter of HEDGE and add the abbreviation for daughter.",
+        "EDGE + D gives EDGED, meaning bordered."
+      ],
+      [
+        "UNPOPULAR",
+        "Disliked by United Nations and well liked",
+        "Charade",
+        "Join the initials of United Nations to a word for well liked.",
+        "UN + POPULAR gives UNPOPULAR, disliked."
+      ],
+      [
+        "FUN",
+        "Enjoyment found in staff uniforms",
+        "Hidden word",
+        "Read consecutive letters in \u201cstaff uniforms\u201d, ignoring spaces.",
+        "STAFF UNIFORMS conceals FUN, enjoyment."
+      ],
+      [
+        "TOLERANCE",
+        "Patience or permitted margin of error",
+        "Double definition",
+        "Look for forbearance and an engineering allowance.",
+        "TOLERANCE means patience or an acceptable margin of error."
+      ],
+      [
+        "ABBEY",
+        "Monastery heard to be a girl called Abby",
+        "Homophone",
+        "Say the girl\u2019s name aloud.",
+        "ABBEY sounds like Abby and means a monastery."
+      ],
+      [
+        "DISCLOSED",
+        "Revealed insult followed by shut",
+        "Charade",
+        "Combine a slang put-down with a word for shut.",
+        "DIS (a put-down) + CLOSED (shut) gives DISCLOSED, revealed."
+      ],
+      [
+        "RIGHT",
+        "Correct direction opposite to left",
+        "Double definition",
+        "Think of accuracy and direction.",
+        "RIGHT means correct and is the opposite of left."
+      ],
+      [
+        "EGG",
+        "Breakfast food hidden in veggie burger",
+        "Hidden word",
+        "Read consecutive letters in \u201cveggie burger\u201d, ignoring spaces.",
+        "VEGGIE BURGER conceals EGG, a breakfast food."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      "...#.......",
+      ".#.#.#.#.#.",
+      ".......#...",
+      ".#.#.###.#.",
+      "...#.......",
+      "####.#.####",
+      ".......#...",
+      ".#.###.#.#.",
+      "...#.......",
+      ".#.#.#.#.#.",
+      ".......#..."
+    ],
+    "words": [
+      [
+        "TIP",
+        "Gratuity for a useful suggestion",
+        "Double definition",
+        "Think of a reward for service and a piece of advice.",
+        "A TIP is a gratuity or a useful suggestion."
+      ],
+      [
+        "DEFAULT",
+        "Fail to pay Frenchman\u2019s \u201cof\u201d followed by mistake",
+        "Charade",
+        "Use French for \u201cof\u201d and a word for an error.",
+        "DE + FAULT gives DEFAULT, to fail to pay."
+      ],
+      [
+        "ROUTING",
+        "Sending by a particular path or thrashing soundly",
+        "Double definition",
+        "Think of directing traffic and defeating an opponent.",
+        "ROUTING can mean directing along a route or defeating utterly."
+      ],
+      [
+        "DIE",
+        "Expire in medieval times",
+        "Hidden word",
+        "Read consecutive letters in \u201cmedieval\u201d, ignoring spaces.",
+        "MEDIEVAL conceals DIE, to expire."
+      ],
+      [
+        "ONE",
+        "Single uncovered in stonework",
+        "Hidden word",
+        "Read consecutive letters in \u201cstonework\u201d, ignoring spaces.",
+        "STONEWORK conceals ONE, a single unit."
+      ],
+      [
+        "INJURED",
+        "Hurt at home, judge and umpire initially scarlet",
+        "Charade",
+        "Join a word for at home, the initials of judge and umpire, and a colour associated with anger.",
+        "IN + JU + RED gives INJURED, hurt."
+      ],
+      [
+        "DAMAGES",
+        "Harms or compensation for harm",
+        "Double definition",
+        "Read the first as a verb and the second as a legal award.",
+        "DAMAGES means harms or money awarded for injury."
+      ],
+      [
+        "DAM",
+        "Barrier made by reversing crazy",
+        "Reversal",
+        "Reverse a three-letter word for crazy.",
+        "MAD reversed gives DAM, a barrier."
+      ],
+      [
+        "NOD",
+        "Sign of agreement from academic in reverse",
+        "Reversal",
+        "Read a university teacher backwards.",
+        "DON reversed gives NOD, a sign of agreement."
+      ],
+      [
+        "PRIVACY",
+        "Seclusion as piracy and five go astray",
+        "Anagram",
+        "Mix PIRACY with Roman five.",
+        "PIRACY + V rearranges to PRIVACY, seclusion."
+      ],
+      [
+        "METHANE",
+        "Gas from yours truly and Macbeth, for one",
+        "Charade",
+        "Follow a pronoun for the speaker with a Scottish nobleman.",
+        "ME + THANE (Macbeth was Thane of Glamis) gives METHANE, a gas."
+      ],
+      [
+        "FUR",
+        "Animal coat reportedly evergreen",
+        "Homophone",
+        "Say the name of a conifer.",
+        "FUR, an animal\u2019s coat, sounds like fir."
+      ],
+      [
+        "TURBO",
+        "Engine booster from flatfish losing its tail",
+        "Deletion",
+        "Remove the final letter of a flatfish.",
+        "TURBOT without its final T gives TURBO, an engine booster."
+      ],
+      [
+        "PAUSE",
+        "Break sounds like animal feet",
+        "Homophone",
+        "Say a word for a dog\u2019s feet.",
+        "PAUSE (break) sounds like paws."
+      ],
+      [
+        "DRIVING",
+        "Motoring doctor with one and five, gin all mixed up",
+        "Anagram",
+        "Mix DR, Roman one and five, and GIN.",
+        "DR + I + V + GIN rearranges to DRIVING, motoring."
+      ],
+      [
+        "FIG",
+        "Fruit in a leaf I gathered",
+        "Hidden word",
+        "Read consecutive letters in \u201cleaf i gathered\u201d, ignoring spaces.",
+        "LEAF I GATHERED conceals FIG, a fruit."
+      ],
+      [
+        "UNDER",
+        "Below, in thunderstorm",
+        "Hidden word",
+        "Read consecutive letters in \u201cthunderstorm\u201d, ignoring spaces.",
+        "THUNDERSTORM conceals UNDER, below."
+      ],
+      [
+        "TREND",
+        "Fashion to tear after start of term",
+        "Charade",
+        "Put the first of term before a verb meaning tear apart.",
+        "T + REND gives TREND, a fashion."
+      ],
+      [
+        "JASMINE",
+        "Flower from James in a whirl",
+        "Anagram",
+        "Rearrange JAMES IN as signalled by \u201ca whirl\u201d.",
+        "JAMES IN rearranges to JASMINE."
+      ],
+      [
+        "DENIM",
+        "Fabric extracted from the ground and turned up",
+        "Reversal",
+        "Read a verb meaning extracted from the ground upwards.",
+        "MINED reversed gives DENIM, a fabric."
+      ],
+      [
+        "MIDST",
+        "Centre of timid student uncovered",
+        "Hidden word",
+        "Read consecutive letters in \u201ctimid student\u201d, ignoring spaces.",
+        "TIMID STUDENT conceals MIDST, the centre."
+      ],
+      [
+        "DWARF",
+        "Small person to overshadow",
+        "Double definition",
+        "One meaning is a noun and the other a verb.",
+        "A DWARF is a person of very short stature. To dwarf is to overshadow."
+      ],
+      [
+        "MAYOR",
+        "Civic leader in May or June, partly",
+        "Hidden word",
+        "Read consecutive letters in \u201cmay or june\u201d, ignoring spaces.",
+        "MAY OR JUNE conceals MAYOR, a civic leader."
+      ],
+      [
+        "PEA",
+        "Vegetable with a place in European cooking",
+        "Hidden word",
+        "Read consecutive letters in \u201ceuropean\u201d, ignoring spaces.",
+        "EUROPEAN conceals PEA, a vegetable."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".......#.....",
+      ".#.#.#.#.#.#.",
+      ".....#.......",
+      ".#.#.###.#.#.",
+      ".....#.......",
+      "##.#.#.#####.",
+      "...#.....#...",
+      ".#####.#.#.##",
+      ".......#.....",
+      ".#.#.###.#.#.",
+      ".......#.....",
+      ".#.#.#.#.#.#.",
+      ".....#......."
+    ],
+    "words": [
+      [
+        "HOLIDAY",
+        "Break as sacred day loses last of February and gains one instead",
+        "Substitution",
+        "Replace the last letter of February in HOLY DAY with Roman one.",
+        "HOLY DAY with its first Y replaced by I gives HOLIDAY, a break."
+      ],
+      [
+        "PLANT",
+        "Factory spy secretly installed",
+        "Double definition",
+        "Think of industrial premises and a person placed undercover.",
+        "A PLANT is a factory or someone planted as a spy."
+      ],
+      [
+        "MANGA",
+        "Japanese comics depicting fellow with Georgia",
+        "Charade",
+        "Combine a male adult and the US postal abbreviation for Georgia.",
+        "MAN + GA gives MANGA, Japanese comics."
+      ],
+      [
+        "KILLING",
+        "Making a fortune or taking a life",
+        "Double definition",
+        "Think of a windfall and an act of homicide.",
+        "A KILLING is a large profit or an act of taking life."
+      ],
+      [
+        "DRIFT",
+        "General meaning of daughter\u2019s split",
+        "Charade",
+        "Follow the abbreviation for daughter with a breach.",
+        "D + RIFT gives DRIFT, the general meaning."
+      ],
+      [
+        "RETREAT",
+        "Withdraw to treat again",
+        "Charade",
+        "Use a prefix for again with TREAT.",
+        "RE + TREAT gives RETREAT, to withdraw."
+      ],
+      [
+        "HUG",
+        "Embrace concealed in rich ugly tapestry",
+        "Hidden word",
+        "Read consecutive letters in \u201crich ugly\u201d, ignoring spaces.",
+        "RICH UGLY conceals HUG, an embrace."
+      ],
+      [
+        "CUBIC",
+        "Like a die cut up initially by pen maker",
+        "Charade",
+        "Take the first letters of cut up and add a pen brand.",
+        "C + U + BIC gives CUBIC, shaped like a die."
+      ],
+      [
+        "TIN",
+        "Can first of tenants be indoors?",
+        "Charade",
+        "Follow the first of tenants with a word for indoors.",
+        "T + IN gives TIN, a can."
+      ],
+      [
+        "PURSUIT",
+        "Chase cat\u2019s contented sound cut short before legal action",
+        "Charade",
+        "Shorten a feline sound by one letter and add a court case.",
+        "PUR(R) + SUIT gives PURSUIT, a chase."
+      ],
+      [
+        "MOUNT",
+        "Climb or steed",
+        "Double definition",
+        "Think of getting higher and a horse for riding.",
+        "MOUNT means climb or a horse for riding."
+      ],
+      [
+        "FEATHER",
+        "Plume from father embracing European",
+        "Container",
+        "Insert the abbreviation for European in a male parent.",
+        "F(E)ATHER gives FEATHER, a plume."
+      ],
+      [
+        "ALARM",
+        "Warning from a left limb",
+        "Charade",
+        "Combine A, the abbreviation for left and a limb.",
+        "A + L + ARM gives ALARM, a warning."
+      ],
+      [
+        "LATER",
+        "Afterwards, judge switching right to left at first",
+        "Substitution",
+        "Change the first R of a person who rates things to L.",
+        "RATER with initial R replaced by L gives LATER, afterwards."
+      ],
+      [
+        "DESTINY",
+        "Fate of dye tins in transit",
+        "Anagram",
+        "Rearrange DYE TINS as signalled by \u201cin transit\u201d.",
+        "DYE TINS rearranges to DESTINY."
+      ],
+      [
+        "HUMID",
+        "Close, with drone identification",
+        "Charade",
+        "Join a low continuous sound to proof of identity.",
+        "HUM + ID gives HUMID, close or muggy."
+      ],
+      [
+        "LANDING",
+        "Touchdown on staircase platform",
+        "Double definition",
+        "Think of a plane arriving and the space between flights of stairs.",
+        "A LANDING is a touchdown or a staircase platform."
+      ],
+      [
+        "DRASTIC",
+        "Radical cards it dealt",
+        "Anagram",
+        "Rearrange CARDS IT as signalled by \u201cdealt\u201d.",
+        "CARDS IT rearranges to DRASTIC."
+      ],
+      [
+        "YAK",
+        "Chat endlessly about Tibetan ox",
+        "Double definition",
+        "Think of informal talk and a shaggy bovine.",
+        "To YAK is to talk at length. A yak is a Tibetan ox."
+      ],
+      [
+        "PILOT",
+        "Guide given irrational number and fortune",
+        "Charade",
+        "Combine a mathematical constant and a word for one\u2019s fate.",
+        "PI + LOT gives PILOT, a guide."
+      ],
+      [
+        "ARISE",
+        "Come up for air, moving south before east",
+        "Anagram",
+        "Rearrange AIR and add compass points for south and east.",
+        "ARI + S + E gives ARISE, come up."
+      ],
+      [
+        "TIGHTEN",
+        "Make taut, as found in tight ends",
+        "Hidden word",
+        "Read consecutive letters in \u201ctight ends\u201d, ignoring spaces.",
+        "TIGHT ENDS conceals TIGHTEN, to make taut."
+      ],
+      [
+        "ROBOT",
+        "Machine to steal overtime",
+        "Charade",
+        "Put a verb meaning steal before the abbreviation for overtime.",
+        "ROB + OT gives ROBOT, a machine."
+      ],
+      [
+        "HOPEFUL",
+        "Optimistic candidate",
+        "Double definition",
+        "Read this as an adjective and a noun.",
+        "HOPEFUL means optimistic and a hopeful is a candidate."
+      ],
+      [
+        "COMPASS",
+        "Range of company with million for Alpine crossing",
+        "Charade",
+        "Use a two-letter abbreviation for company, the abbreviation for million and a mountain crossing.",
+        "CO + M + PASS gives COMPASS, range."
+      ],
+      [
+        "TSUNAMI",
+        "Wave as unit moves with millions",
+        "Anagram",
+        "Mix AS UNIT and the abbreviation for million.",
+        "AS UNIT + M rearranges to TSUNAMI, a huge sea wave."
+      ],
+      [
+        "ROAST",
+        "Cook meat or criticise severely",
+        "Double definition",
+        "Look for an oven technique and a verbal attack.",
+        "To ROAST is to cook by dry heat or criticise severely."
+      ],
+      [
+        "USHER",
+        "Escort American woman",
+        "Charade",
+        "Join an abbreviation for American to a female object pronoun.",
+        "US + HER gives USHER, to escort."
+      ],
+      [
+        "TOMMY",
+        "British soldier with cat of mine",
+        "Charade",
+        "Put a male cat before a possessive determiner.",
+        "TOM + MY gives TOMMY, an informal name for a British soldier."
+      ],
+      [
+        "ROD",
+        "Pole in metro development",
+        "Hidden word",
+        "Read consecutive letters in \u201cmetro development\u201d, ignoring spaces.",
+        "METRO DEVELOPMENT conceals ROD, a pole."
+      ]
+    ]
+  }
+]
