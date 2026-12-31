@@ -1,0 +1,543 @@
+[
+  {
+    "grid": [
+      ".....#...",
+      ".#.#.#.#.",
+      ".........",
+      ".#.#.####",
+      ".........",
+      "####.#.#.",
+      ".........",
+      ".#.#.#.#.",
+      "...#....."
+    ],
+    "words": [
+      [
+        "BASIC",
+        "Fundamental bias corrected with a touch of caution",
+        "Anagram",
+        "Rearrange BIAS and add the first letter of caution.",
+        "BASI from BIAS plus C gives BASIC, fundamental."
+      ],
+      [
+        "JET",
+        "Fast aircraft or deep black",
+        "Double definition",
+        "Think of a plane and a shade of black.",
+        "A JET is an aircraft. Jet also means deep black."
+      ],
+      [
+        "COLLEAGUE",
+        "Workmate from company left in sporting competition",
+        "Charade",
+        "Join the abbreviation for company, L for left and a sporting division.",
+        "CO + L + LEAGUE gives COLLEAGUE, a workmate."
+      ],
+      [
+        "NONPROFIT",
+        "Charitable organisation with no northern gain",
+        "Charade",
+        "Put NO and the abbreviation for northern before a financial gain.",
+        "NO + N + PROFIT gives NONPROFIT, an organisation such as a charity."
+      ],
+      [
+        "BILINGUAL",
+        "Speaking two languages, I gain bull in translation",
+        "Anagram",
+        "Rearrange I GAIN BULL as signalled by \u201cin translation\u201d.",
+        "I GAIN BULL rearranges to BILINGUAL."
+      ],
+      [
+        "EAT",
+        "Consume scrambled tea",
+        "Anagram",
+        "Rearrange TEA as signalled by \u201cscrambled\u201d.",
+        "TEA rearranges to EAT."
+      ],
+      [
+        "EVERY",
+        "Each evening shortly before railway",
+        "Charade",
+        "Join a three-letter short form of evening to the abbreviation for railway.",
+        "EVE + RY gives EVERY, meaning each."
+      ],
+      [
+        "BACON",
+        "Breakfast meat hidden in a cab a conductor hired",
+        "Hidden word",
+        "Read consecutive letters in \u201ccab a conductor\u201d, ignoring spaces.",
+        "CAB A CONDUCTOR conceals BACON, breakfast meat."
+      ],
+      [
+        "SALON",
+        "Hairdresser\u2019s premises also renovated with new entrance",
+        "Anagram",
+        "Mix ALSO and add the first letter of new.",
+        "SALO from ALSO plus N gives SALON, a hairdresser\u2019s premises."
+      ],
+      [
+        "CLEARANCE",
+        "Permission or sale to empty the shelves",
+        "Double definition",
+        "Think of official approval and getting rid of stock.",
+        "CLEARANCE means permission or the selling off of stock."
+      ],
+      [
+        "JOG",
+        "Run slowly or nudge",
+        "Double definition",
+        "Think of gentle exercise and a slight push.",
+        "To JOG is to run slowly or to nudge."
+      ],
+      [
+        "TIE",
+        "Draw or item of neckwear",
+        "Double definition",
+        "Think of a level score and an accessory.",
+        "A TIE is a draw or a strip of fabric worn round the neck."
+      ],
+      [
+        "FLUTE",
+        "Wind instrument or champagne glass",
+        "Double definition",
+        "Think of an orchestral instrument and a tall narrow glass.",
+        "A FLUTE is a woodwind instrument or a glass for champagne."
+      ],
+      [
+        "TALLY",
+        "Count the first of tourists with a friend",
+        "Charade",
+        "Put the initial letter of tourists before a word for a friend.",
+        "T + ALLY gives TALLY, a count."
+      ],
+      [
+        "BEE",
+        "Insect heard to exist",
+        "Homophone",
+        "Say the verb meaning exist aloud.",
+        "BEE, an insect, sounds like be."
+      ],
+      [
+        "LOT",
+        "Fate of a group of auction items",
+        "Double definition",
+        "Think of destiny and things sold together.",
+        "A LOT is one\u2019s fate or a group sold together at auction."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".......#...",
+      ".#.#.#.#.#.",
+      "...#.......",
+      "##.###.###.",
+      "...#.......",
+      ".#.#.#.#.#.",
+      ".......#...",
+      ".###.###.##",
+      ".......#...",
+      ".#.#.#.#.#.",
+      "...#......."
+    ],
+    "words": [
+      [
+        "OUTWARD",
+        "External hospital department following dismissal",
+        "Charade",
+        "Combine a cricket term for dismissed with a hospital division.",
+        "OUT + WARD gives OUTWARD, external."
+      ],
+      [
+        "SON",
+        "Boy reportedly a star",
+        "Homophone",
+        "Say the name of our nearest star.",
+        "SON sounds like sun."
+      ],
+      [
+        "NET",
+        "Catch remaining after deductions",
+        "Double definition",
+        "Look for a verb meaning catch and an adjective used of pay.",
+        "To NET is to catch. Net pay remains after deductions."
+      ],
+      [
+        "EMPOWER",
+        "Authorise me to return with authority",
+        "Charade",
+        "Reverse ME and add a noun meaning authority.",
+        "EM + POWER gives EMPOWER, authorise."
+      ],
+      [
+        "BAN",
+        "Forbid bishop followed by heart of bank",
+        "Charade",
+        "Join the chess abbreviation for bishop to the inside of BANK.",
+        "B + AN gives BAN, forbid."
+      ],
+      [
+        "RESERVE",
+        "Book substitute player",
+        "Double definition",
+        "Consider a verb for booking and a player on the bench.",
+        "To RESERVE is to book. A reserve is a substitute."
+      ],
+      [
+        "COCKPIT",
+        "Pilot\u2019s compartment with male bird over hole",
+        "Charade",
+        "Join a male chicken and a deep hole.",
+        "COCK + PIT gives COCKPIT, a pilot\u2019s compartment."
+      ],
+      [
+        "BUY",
+        "Purchase reportedly close to",
+        "Homophone",
+        "Say a preposition meaning beside.",
+        "BUY sounds like by, meaning close to."
+      ],
+      [
+        "CYCLIST",
+        "Rider in city dropping IT for clubs and a register",
+        "Charade",
+        "Remove IT from CITY and append the card abbreviation for clubs and a register.",
+        "CY + C + LIST gives CYCLIST, a rider."
+      ],
+      [
+        "EEL",
+        "Fish concealed by wheelhouse",
+        "Hidden word",
+        "Read consecutive letters in \u201cwheelhouse\u201d, ignoring spaces.",
+        "WHEELHOUSE conceals EEL, a fish."
+      ],
+      [
+        "END",
+        "Finish concealed in splendid style",
+        "Hidden word",
+        "Read consecutive letters in \u201csplendid\u201d, ignoring spaces.",
+        "SPLENDID conceals END, the finish."
+      ],
+      [
+        "ANALYSE",
+        "Examine closely a sly Anne going astray without second name",
+        "Anagram",
+        "Remove one N from A SLY ANNE and mix the letters.",
+        "A SLY ANNE minus N (name) rearranges to ANALYSE, examine closely."
+      ],
+      [
+        "OWN",
+        "Won unexpectedly to possess",
+        "Anagram",
+        "Rearrange WON as signalled by \u201cunexpectedly\u201d.",
+        "WON rearranges to OWN."
+      ],
+      [
+        "TITANIC",
+        "Huge vessel that struck an iceberg",
+        "Double definition",
+        "Look for a word meaning enormous and the name of a liner.",
+        "TITANIC means huge and was the name of the liner lost in 1912."
+      ],
+      [
+        "AGE",
+        "Grow old in a generation",
+        "Hidden word",
+        "Read consecutive letters in \u201ca generation\u201d, ignoring spaces.",
+        "A GENERATION conceals AGE, to grow old."
+      ],
+      [
+        "DEPOSIT",
+        "Put down part payment",
+        "Double definition",
+        "Read the opening as a verb and the ending as a noun.",
+        "To DEPOSIT is to put down. A deposit is a part payment."
+      ],
+      [
+        "SOW",
+        "Plant seed for a female pig",
+        "Double definition",
+        "The two readings have different vowel sounds.",
+        "SOW meaning plant rhymes with go. A sow is a female pig and rhymes with how."
+      ],
+      [
+        "NURSERY",
+        "Children\u2019s room where seedlings grow",
+        "Double definition",
+        "Think of young children and young plants.",
+        "A NURSERY is a room for children or a place for growing plants."
+      ],
+      [
+        "BICYCLE",
+        "Two-wheeler with two-part prefix before recurring sequence",
+        "Charade",
+        "Start with a prefix meaning two and add a recurring sequence.",
+        "BI + CYCLE gives BICYCLE, a two-wheeler."
+      ],
+      [
+        "REPLICA",
+        "Copy of clip ear distorted",
+        "Anagram",
+        "Rearrange CLIP EAR as signalled by \u201cdistorted\u201d.",
+        "CLIP EAR rearranges to REPLICA."
+      ],
+      [
+        "ROBBERY",
+        "Theft as Bob takes fruit",
+        "Charade",
+        "Use another short form of Robert, followed by a small juicy fruit.",
+        "ROB + BERRY gives ROBBERY, theft."
+      ],
+      [
+        "COD",
+        "Fish or hoax",
+        "Double definition",
+        "Think of a North Atlantic fish and an informal word for a trick.",
+        "COD is a fish and a cod can be a hoax."
+      ],
+      [
+        "TEA",
+        "Drink from white apron",
+        "Hidden word",
+        "Read consecutive letters in \u201cwhite apron\u201d, ignoring spaces.",
+        "WHITE APRON conceals TEA, a drink."
+      ],
+      [
+        "LIE",
+        "Untruth about position of golf ball",
+        "Double definition",
+        "Think of dishonesty and where a ball has come to rest.",
+        "A LIE is a falsehood or the position of a golf ball."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".....#.......",
+      ".#.#.#.#.#.#.",
+      ".......#.....",
+      ".#.#.###.#.#.",
+      ".......#.....",
+      ".###.#.###.##",
+      "...#.....#...",
+      "##.###.#.###.",
+      ".....#.......",
+      ".#.#.###.#.#.",
+      ".....#.......",
+      ".#.#.#.#.#.#.",
+      ".......#....."
+    ],
+    "words": [
+      [
+        "CASTE",
+        "Social class heard to throw",
+        "Homophone",
+        "Say a verb meaning throw.",
+        "CASTE sounds like cast, to throw."
+      ],
+      [
+        "ACQUIRE",
+        "Obtain a hundred and a bundle of paper",
+        "Charade",
+        "Follow A with Roman one hundred and a word for a bundle of paper.",
+        "A + C + QUIRE gives ACQUIRE, obtain."
+      ],
+      [
+        "RELIEVE",
+        "Ease for engineers with fifty and beheaded sieve",
+        "Charade",
+        "Use the Royal Engineers, Roman fifty and SIEVE minus its first letter.",
+        "RE + L + IEVE gives RELIEVE, ease."
+      ],
+      [
+        "OPERA",
+        "Musical work found in piano per actor",
+        "Hidden word",
+        "Read consecutive letters in \u201cpiano per actor\u201d, ignoring spaces.",
+        "PIANO PER ACTOR conceals OPERA, a musical drama."
+      ],
+      [
+        "MADNESS",
+        "Folly of furious headland",
+        "Charade",
+        "Follow an adjective meaning furious with a geographical term for a promontory.",
+        "MAD + NESS gives MADNESS, folly."
+      ],
+      [
+        "AWARE",
+        "Conscious of a conflict on eastern border",
+        "Charade",
+        "Use A, a conflict and the abbreviation for east.",
+        "A + WAR + E gives AWARE, conscious."
+      ],
+      [
+        "COP",
+        "Officer caught by work",
+        "Charade",
+        "Use the cricket abbreviation for caught and a musical abbreviation for work.",
+        "C + OP gives COP, an officer."
+      ],
+      [
+        "THIEF",
+        "Crook if the order changes",
+        "Anagram",
+        "Rearrange IF THE as signalled by \u201corder changes\u201d.",
+        "IF THE rearranges to THIEF."
+      ],
+      [
+        "DIM",
+        "Faint one in outskirts of Durham",
+        "Container",
+        "Put Roman one inside the outer letters of Durham.",
+        "D(I)M gives DIM, faint."
+      ],
+      [
+        "BASIS",
+        "Foundation provided by graduate and female sibling",
+        "Charade",
+        "Use a first arts degree and a short family term.",
+        "BA + SIS gives BASIS, foundation."
+      ],
+      [
+        "SINGLES",
+        "Records or one-on-one tennis",
+        "Double definition",
+        "Consider vinyl releases and a match with two players.",
+        "SINGLES are individual records. Singles is a tennis event for two opponents."
+      ],
+      [
+        "AMINO",
+        "Kind of acid concealed in vitamin ointment",
+        "Hidden word",
+        "Read consecutive letters in \u201cvitamin ointment\u201d, ignoring spaces.",
+        "VITAMIN OINTMENT conceals AMINO, a type of acid when followed by \u201cacid\u201d."
+      ],
+      [
+        "GRANDPA",
+        "Relative with a thousand a year",
+        "Charade",
+        "Join a slang term for a thousand to the initials of per annum.",
+        "GRAND + PA gives GRANDPA, a relative."
+      ],
+      [
+        "OVERLAP",
+        "Share ground with six balls and a circuit",
+        "Charade",
+        "Combine a completed sequence of six legal deliveries with one trip round a track.",
+        "OVER + LAP gives OVERLAP, share ground."
+      ],
+      [
+        "DENSE",
+        "Thick animal shelter facing south-east",
+        "Charade",
+        "Follow a wild animal\u2019s home with a compass direction.",
+        "DEN + SE gives DENSE, thick."
+      ],
+      [
+        "CERAMIC",
+        "Pottery from cream I churned with a dash of cinnamon",
+        "Anagram",
+        "Mix CREAM I and the first letter of cinnamon.",
+        "CREAM I + C rearranges to CERAMIC, pottery."
+      ],
+      [
+        "SALAD",
+        "Cold dish of a boy following South African initials",
+        "Charade",
+        "Use the initials of South African and a boy.",
+        "SA + LAD gives SALAD, a cold dish."
+      ],
+      [
+        "ELEMENT",
+        "Factor in settlement stripped of its opening and both consecutive tons",
+        "Deletion",
+        "Drop the initial letter of SETTLEMENT and the adjacent pair of Ts.",
+        "SETTLEMENT minus S and TT gives ELEMENT, a factor."
+      ],
+      [
+        "ATE",
+        "Consumed contents of plate eventually",
+        "Hidden word",
+        "Read consecutive letters in \u201cplate eventually\u201d, ignoring spaces.",
+        "PLATE EVENTUALLY conceals ATE, consumed."
+      ],
+      [
+        "QUOTA",
+        "Allowance from quotation with last four letters struck off",
+        "Deletion",
+        "Cut the final four letters from QUOTATION.",
+        "QUOTATION without TION gives QUOTA, an allowance."
+      ],
+      [
+        "ICELAND",
+        "Country where diamonds meet the shore",
+        "Charade",
+        "Follow a slang word for diamonds with solid ground.",
+        "ICE + LAND gives ICELAND, a country."
+      ],
+      [
+        "ERASE",
+        "Delete period before extremes of silence",
+        "Charade",
+        "Put a historical period before the outer letters of silence.",
+        "ERA + SE gives ERASE, delete."
+      ],
+      [
+        "SKIES",
+        "Heavens, skis circling east!",
+        "Container",
+        "Insert the abbreviation for east into SKIS.",
+        "SKI(E)S gives SKIES, heavens."
+      ],
+      [
+        "PASSIVE",
+        "Inactive voice in which the subject is acted upon",
+        "Double definition",
+        "Think of inactivity and a grammatical voice.",
+        "PASSIVE means inactive and names the voice used in \u201cit was found\u201d."
+      ],
+      [
+        "FINLAND",
+        "Country where swimmer\u2019s appendage reaches shore",
+        "Charade",
+        "Combine a fish\u2019s steering appendage and dry ground.",
+        "FIN + LAND gives FINLAND, a country."
+      ],
+      [
+        "MISTAKE",
+        "Error in fog over a couple of final strokes of rake",
+        "Charade",
+        "Join fog, A and the last two letters of rake.",
+        "MIST + A + KE gives MISTAKE, an error."
+      ],
+      [
+        "BRAVO",
+        "Well done, courageous man losing last bit of nerve for nothing",
+        "Substitution",
+        "Replace the last letter of a word for courageous with O.",
+        "BRAVE becomes BRAVO when E is replaced by O, meaning well done."
+      ],
+      [
+        "SPOIL",
+        "Ruin a child by excessive indulgence",
+        "Double definition",
+        "Read the first word alone, then consider overindulgence.",
+        "SPOIL means ruin or pamper excessively."
+      ],
+      [
+        "LADEN",
+        "Loaded boy with ends of eleven",
+        "Charade",
+        "Append the outside letters of eleven to a boy.",
+        "LAD + EN gives LADEN, loaded."
+      ],
+      [
+        "GAP",
+        "Opening page torn, losing end of tale",
+        "Anagram",
+        "Remove the last letter of tale from PAGE and rearrange.",
+        "PAGE minus E gives PAG, rearranged to GAP, an opening."
+      ]
+    ]
+  }
+]
