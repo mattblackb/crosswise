@@ -1,0 +1,543 @@
+[
+  {
+    "grid": [
+      "...#.....",
+      ".#.#.#.#.",
+      "...#.....",
+      "##.#.#.#.",
+      ".........",
+      ".#.#.#.##",
+      ".....#...",
+      ".#.#.#.#.",
+      ".....#..."
+    ],
+    "words": [
+      [
+        "BAR",
+        "Pub or forbid entry to",
+        "Double definition",
+        "Think of a drinking place and a verb meaning exclude.",
+        "A BAR serves drinks. To bar someone is to exclude them."
+      ],
+      [
+        "IDIOT",
+        "Fool confused as I do it",
+        "Anagram",
+        "Rearrange I DO IT as signalled by \u201cconfused\u201d.",
+        "I DO IT rearranges to IDIOT."
+      ],
+      [
+        "TUB",
+        "Bath hidden in what Uber driver said",
+        "Hidden word",
+        "Read consecutive letters in \u201cwhat uber\u201d, ignoring spaces.",
+        "WHAT UBER conceals TUB, a bath."
+      ],
+      [
+        "LOTUS",
+        "Flower from lost university in turmoil",
+        "Anagram",
+        "Mix LOST and the abbreviation for university.",
+        "LOST + U rearranges to LOTUS, a flower."
+      ],
+      [
+        "DILIGENCE",
+        "Careful work as I decline, getting confused with good",
+        "Anagram",
+        "Mix I DECLINE with G for good.",
+        "I DECLINE + G rearranges to DILIGENCE, careful work."
+      ],
+      [
+        "TRIAL",
+        "Test of trail running",
+        "Anagram",
+        "Rearrange TRAIL as signalled by \u201crunning\u201d.",
+        "TRAIL rearranges to TRIAL."
+      ],
+      [
+        "INK",
+        "Writing fluid in pink bottle",
+        "Hidden word",
+        "Read consecutive letters in \u201cpink bottle\u201d, ignoring spaces.",
+        "PINK BOTTLE conceals INK, writing fluid."
+      ],
+      [
+        "HONEY",
+        "Sweet food or affectionate name for a loved one",
+        "Double definition",
+        "Think of bees and a term of endearment.",
+        "HONEY is made by bees and is also a pet name."
+      ],
+      [
+        "GUT",
+        "Instinct from tug going up",
+        "Reversal",
+        "Read TUG upwards.",
+        "TUG reversed gives GUT, instinct."
+      ],
+      [
+        "BAT",
+        "Flying mammal or cricket equipment",
+        "Double definition",
+        "Think of a nocturnal creature and a piece of willow.",
+        "A BAT is a flying mammal or a cricket implement."
+      ],
+      [
+        "REBELLION",
+        "Uprising of rebel and lion together",
+        "Charade",
+        "Join the last two nouns in the clue.",
+        "REBEL + LION gives REBELLION, an uprising."
+      ],
+      [
+        "ILLEGALLY",
+        "Unlawfully sick, for example, with a friend",
+        "Charade",
+        "Join a word for sick, the Latin abbreviation for \u201cfor example\u201d and a friend.",
+        "ILL + EG + ALLY gives ILLEGALLY, unlawfully."
+      ],
+      [
+        "INTENDING",
+        "Planning fashionable nursing",
+        "Charade",
+        "Follow a word for fashionable with one for caring for.",
+        "IN + TENDING gives INTENDING, planning."
+      ],
+      [
+        "TASTE",
+        "Flavour of state in turmoil",
+        "Anagram",
+        "Rearrange STATE as signalled by \u201cin turmoil\u201d.",
+        "STATE rearranges to TASTE."
+      ],
+      [
+        "DUTCH",
+        "Language from daughter and cut up with hot ending",
+        "Anagram",
+        "Start with D, rearrange CUT and append H for hot.",
+        "D + UTC + H gives DUTCH, a language."
+      ],
+      [
+        "KIT",
+        "Equipment for a young fox",
+        "Double definition",
+        "Think of gear and a baby animal.",
+        "KIT means equipment and is also a young fox."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      "...#.......",
+      ".#.#.#.#.#.",
+      ".....#.....",
+      "##.###.#.#.",
+      "...#.......",
+      ".###.#.###.",
+      ".......#...",
+      ".#.#.###.##",
+      ".....#.....",
+      ".#.#.#.#.#.",
+      ".......#..."
+    ],
+    "words": [
+      [
+        "PAW",
+        "Foot concealed by cheap awning",
+        "Hidden word",
+        "Read consecutive letters in \u201ccheap awning\u201d, ignoring spaces.",
+        "CHEAP AWNING conceals PAW, an animal\u2019s foot."
+      ],
+      [
+        "OUTCOME",
+        "Result when dismissed players arrive",
+        "Charade",
+        "Combine a cricket dismissal status with a verb meaning arrive.",
+        "OUT + COME gives OUTCOME, a result."
+      ],
+      [
+        "TRADE",
+        "Business upset dater",
+        "Anagram",
+        "Rearrange DATER as signalled by \u201cupset\u201d.",
+        "DATER rearranges to TRADE."
+      ],
+      [
+        "CHILD",
+        "Youngster caught by mountain without its last letter, then daughter",
+        "Charade",
+        "Combine the cricket abbreviation for caught, a shortened hill and D.",
+        "C + HIL(L) + D gives CHILD, a youngster."
+      ],
+      [
+        "ASH",
+        "Tree reduced to powder after burning",
+        "Double definition",
+        "Think of a species of tree and the residue of a fire.",
+        "ASH is a tree or powder left after burning."
+      ],
+      [
+        "TRIGGER",
+        "Set off with first of team and one who fixes the ropes",
+        "Charade",
+        "Take the initial of team and add a worker who fits rigging.",
+        "T + RIGGER gives TRIGGER, set off."
+      ],
+      [
+        "TOWARDS",
+        "In the direction of hospital units after to",
+        "Charade",
+        "Follow TO with hospital divisions.",
+        "TO + WARDS gives TOWARDS, in the direction of."
+      ],
+      [
+        "AXE",
+        "Cut tax exemptions in part",
+        "Hidden word",
+        "Read consecutive letters in \u201ctax exemptions\u201d, ignoring spaces.",
+        "TAX EXEMPTIONS conceals AXE, to cut."
+      ],
+      [
+        "EXTRA",
+        "Additional actor in the background",
+        "Double definition",
+        "Read the first word as an adjective and the rest as a film role.",
+        "EXTRA means additional and an extra plays a background role."
+      ],
+      [
+        "STORM",
+        "Tempest as most run wild",
+        "Anagram",
+        "Mix MOST with R for run.",
+        "MOST + R rearranges to STORM, a tempest."
+      ],
+      [
+        "STRANGE",
+        "Odd tangles round river with lake drained away",
+        "Anagram",
+        "Replace L in TANGLES with R and shuffle.",
+        "TANGLES minus L (lake) plus R (river) rearranges to STRANGE, odd."
+      ],
+      [
+        "GOD",
+        "Deity in dog returning",
+        "Reversal",
+        "Read DOG backwards.",
+        "DOG reversed gives GOD, a deity."
+      ],
+      [
+        "PET",
+        "Favourite animal companion",
+        "Double definition",
+        "Think of a teacher\u2019s favourite and a domestic animal.",
+        "PET can mean a favourite or a companion animal."
+      ],
+      [
+        "WRATH",
+        "Anger as what goes wrong around river",
+        "Container",
+        "Mix WHAT around the abbreviation for river.",
+        "W(R)ATH inserts R into WATH, an anagram of WHAT, giving WRATH, anger."
+      ],
+      [
+        "ORE",
+        "Mineral reportedly an alternative",
+        "Homophone",
+        "Say the conjunction offering a choice.",
+        "ORE sounds like or, introducing an alternative."
+      ],
+      [
+        "TACTICS",
+        "Plans as cats act up with one missing ace",
+        "Anagram",
+        "Mix CATS ACT and I after dropping one A.",
+        "CATS ACT minus A plus I rearranges to TACTICS, plans."
+      ],
+      [
+        "OWING",
+        "Outstanding duck on flank",
+        "Charade",
+        "Put a cricket duck before a side of a building.",
+        "O + WING gives OWING, outstanding."
+      ],
+      [
+        "ENDORSE",
+        "Back finish with rose in uproar",
+        "Anagram",
+        "Follow a word for finish with a rearranged ROSE.",
+        "END + ORSE from ROSE gives ENDORSE, back."
+      ],
+      [
+        "ACTRESS",
+        "Performer in recast with son moving about",
+        "Anagram",
+        "Mix RECAST with S for son.",
+        "RECAST + S rearranges to ACTRESS, a performer."
+      ],
+      [
+        "TERRAIN",
+        "Ground unusually rare in time",
+        "Anagram",
+        "Mix RARE IN with T for time.",
+        "RARE IN + T rearranges to TERRAIN, ground."
+      ],
+      [
+        "WATER",
+        "Liquid from tap initially in damaged ware",
+        "Container",
+        "Put the initial of tap inside an anagram of WARE.",
+        "WA(T)ER puts T in WAER to make WATER, a liquid."
+      ],
+      [
+        "AMONG",
+        "In the midst of ham on grill, partly",
+        "Hidden word",
+        "Read consecutive letters in \u201cham on grill\u201d, ignoring spaces.",
+        "HAM ON GRILL conceals AMONG, in the midst of."
+      ],
+      [
+        "SEE",
+        "Observe bishop\u2019s domain",
+        "Double definition",
+        "Consider a verb for looking and an ecclesiastical territory.",
+        "SEE means observe or a bishop\u2019s jurisdiction."
+      ],
+      [
+        "MAD",
+        "Furious as barrier goes up",
+        "Reversal",
+        "Read a river barrier upwards.",
+        "DAM reversed gives MAD, furious."
+      ]
+    ]
+  },
+  {
+    "grid": [
+      ".......#.....",
+      ".#.#.#.#.#.#.",
+      ".....#.......",
+      ".#.#.###.#.#.",
+      ".....#.......",
+      "####.#.###.#.",
+      "...#.....#...",
+      ".#.###.#.####",
+      ".......#.....",
+      ".#.#.###.#.#.",
+      ".......#.....",
+      ".#.#.#.#.#.#.",
+      ".....#......."
+    ],
+    "words": [
+      [
+        "ASPHALT",
+        "Road surface as quiet stop follows",
+        "Charade",
+        "Use AS, a musical instruction for quiet and a command to stop.",
+        "AS + P + HALT gives ASPHALT, a road surface."
+      ],
+      [
+        "TEETH",
+        "Bite from the changing set without its head",
+        "Anagram",
+        "Mix THE with SET minus its first letter.",
+        "THE + ET rearranges to TEETH, bite or effective power."
+      ],
+      [
+        "HANNA",
+        "Girl concealed in Afghan narrative",
+        "Hidden word",
+        "Read consecutive letters in \u201cafghan narrative\u201d, ignoring spaces.",
+        "AFGHAN NARRATIVE conceals HANNA, a girl\u2019s name."
+      ],
+      [
+        "NEAREST",
+        "Closest to a stern east wind initially?",
+        "Anagram",
+        "Mix A STERN with the first letter of east.",
+        "A STERN + E rearranges to NEAREST, closest."
+      ],
+      [
+        "START",
+        "Begin with celebrity and last of concert",
+        "Charade",
+        "Add the last letter of concert to a famous person.",
+        "STAR + T gives START, begin."
+      ],
+      [
+        "SHERIFF",
+        "Lawman quiet before hesitation, one very loud",
+        "Charade",
+        "Join a call for silence, a hesitation, Roman one and a musical dynamic.",
+        "SH + ER + I + FF gives SHERIFF, a lawman."
+      ],
+      [
+        "WEB",
+        "Network spun by spider",
+        "Double definition",
+        "Think of connections and a spider\u2019s trap.",
+        "A WEB is a network or a spider\u2019s creation."
+      ],
+      [
+        "RADIO",
+        "Receiver of aid or redistributed",
+        "Anagram",
+        "Rearrange AID OR as signalled by \u201credistributed\u201d.",
+        "AID OR rearranges to RADIO."
+      ],
+      [
+        "GEL",
+        "Set leg up",
+        "Reversal",
+        "Read LEG backwards.",
+        "LEG reversed gives GEL, set."
+      ],
+      [
+        "RELATED",
+        "Connected and told a story",
+        "Double definition",
+        "Consider kinship and narration.",
+        "RELATED means connected or recounted."
+      ],
+      [
+        "TURNS",
+        "Changes direction in short performances",
+        "Double definition",
+        "Think of cornering and variety acts.",
+        "TURNS means changes direction or short acts on stage."
+      ],
+      [
+        "INVALID",
+        "Not binding on a sick person",
+        "Double definition",
+        "Consider a defective contract and an old term for a patient.",
+        "INVALID means not legally effective and can also mean a sick person."
+      ],
+      [
+        "COBRA",
+        "Snake caught by round bar twisting",
+        "Anagram",
+        "Follow C for caught with a rearrangement of O and BAR.",
+        "C + OBRA from O BAR gives COBRA, a snake."
+      ],
+      [
+        "GLASS",
+        "Mirror good young woman",
+        "Charade",
+        "Put the abbreviation for good before a Scottish girl.",
+        "G + LASS gives GLASS, a mirror."
+      ],
+      [
+        "YELLING",
+        "Shouting as telling changes its opening from time to year",
+        "Substitution",
+        "Replace the abbreviation for time in TELLING with that for year.",
+        "TELLING with T replaced by Y gives YELLING, shouting."
+      ],
+      [
+        "ASHES",
+        "Remains of a Test series?",
+        "Double definition",
+        "Think of a fire\u2019s residue and England playing Australia.",
+        "ASHES are the remains of a fire and the Ashes is a cricket series."
+      ],
+      [
+        "PANDA",
+        "Bear cooking vessel with daughter and first of April",
+        "Charade",
+        "Combine a kitchen vessel, D and the opening letter of April.",
+        "PAN + D + A gives PANDA, a bear."
+      ],
+      [
+        "ADAPTER",
+        "Converter made from a pet rat dropping tail and daughter in a spin",
+        "Anagram",
+        "Remove the final T of A PET RAT and mix in D.",
+        "A PET RA + D rearranges to ADAPTER, a converter."
+      ],
+      [
+        "TEN",
+        "Number from net rising",
+        "Reversal",
+        "Read NET upwards.",
+        "NET reversed gives TEN, a number."
+      ],
+      [
+        "TEASE",
+        "Mock drink before south-east",
+        "Charade",
+        "Join a hot drink and a compass bearing.",
+        "TEA + SE gives TEASE, mock."
+      ],
+      [
+        "EVENING",
+        "Dusk making things level",
+        "Double definition",
+        "One meaning is a time of day, the other an action.",
+        "EVENING is dusk or the act of making things even."
+      ],
+      [
+        "HATEFUL",
+        "Odious headgear with fuel going astray",
+        "Charade",
+        "Append scrambled FUEL to something worn on the head.",
+        "HAT + EFUL from FUEL gives HATEFUL, odious."
+      ],
+      [
+        "SIDED",
+        "Took part with opposing team and daughter",
+        "Charade",
+        "Join a team to the abbreviation for daughter.",
+        "SIDE + D gives SIDED, took part with someone."
+      ],
+      [
+        "WORDING",
+        "Phrasing promise before current and no good",
+        "Charade",
+        "Start with a promise, then symbols for electric current and no good.",
+        "WORD + I + NG gives WORDING, phrasing."
+      ],
+      [
+        "BOLIVIA",
+        "Country in which Bob initially meets Olivia",
+        "Charade",
+        "Use the first of Bob and a girl\u2019s name.",
+        "B + OLIVIA gives BOLIVIA, a country."
+      ],
+      [
+        "OPTICAL",
+        "Visual topic confusing a learner too",
+        "Anagram",
+        "Mix TOPIC, A and the abbreviation for learner.",
+        "TOPIC + A + L rearranges to OPTICAL, visual."
+      ],
+      [
+        "TALES",
+        "Stories from stale letters reshuffled",
+        "Anagram",
+        "Rearrange STALE as signalled by \u201creshuffled\u201d.",
+        "STALE rearranges to TALES."
+      ],
+      [
+        "RABBI",
+        "Religious teacher taking tail off rabbit",
+        "Deletion",
+        "Drop the final letter of a long-eared animal.",
+        "RABBIT minus T gives RABBI, a Jewish religious teacher."
+      ],
+      [
+        "SLANG",
+        "Informal speech as southern language cut short",
+        "Charade",
+        "Follow S with the first four letters of language.",
+        "S + LANG gives SLANG, informal speech."
+      ],
+      [
+        "DRY",
+        "Arid yard losing a in upheaval",
+        "Anagram",
+        "Remove A from YARD and reorder.",
+        "YARD minus A rearranges to DRY, arid."
+      ]
+    ]
+  }
+]
